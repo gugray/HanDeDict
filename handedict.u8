@@ -1,7 +1,7 @@
 ﻿# HanDeDict
 # Kollaborativ entwickeltes, freies chinesisch-deutsches Wörterbuch
 # Veröffentlicht von Gábor L Ugray
-# Datenstand: 2026-11-28T02:30:01Z
+# Datenstand: 2026-11-29T02:30:01Z
 #
 # Lizenz: CC-BY-SA 3.0
 # https://creativecommons.org/licenses/by-sa/3.0/deed.de
@@ -20555,7 +20555,9 @@ PC機 PC机 [P C ji1] /PC (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 期望值 期望值 [qi1 wang4 zhi2] /Grad der Hoffnung/Erwartungswert (S, Math)/
 # Ver 2022-01-01T12:23:18Z nikolaus Stat-New >Wortart
-期望值 期望值 [qi1 wang4 zhi2] /Grad der Hoffnung (S)/Erwartungswert (S, Math)/
+# 期望值 期望值 [qi1 wang4 zhi2] /Grad der Hoffnung (S)/Erwartungswert (S, Math)/
+# Ver 2026-11-28T20:22:03Z nikolaus Stat-New >Verbesserung 
+期望值 期望值 [qi1 wang4 zhi2] /Grad der Hoffnung (S)/Erwartungswert (Symbol µ) (S, Math)/
 
 # ID-a28wv0S
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -93298,6 +93300,10 @@ X線 X线 [X xian4] /Röntgenstrahl, Röntgenstrahlung (S, Med)/
 # 光亮 光亮 [guang1 liang4] /klar, aufgeweckt/Hochglanz (S)/Leuchte (S)/Leuchten (S)/scheinen (V)/
 # Ver 2021-12-16T08:26:53Z nikolaus Stat-New >Wortart
 光亮 光亮 [guang1 liang4] /klar, aufgeweckt (Adj)/Hochglanz (S)/Leuchte (S)/Leuchten (S)/scheinen (V)/
+
+# ID-b31EB2h
+# Ver 2026-11-28T07:45:12Z nikolaus Stat-New >Neu
+錯誤概率 错误概率 [cuo4 wu4 gai4 lü4] /Irrtumswahrscheinlichkeit (Symbol α) (S, Math)/
 
 # ID-b31Gc6r
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -183777,7 +183783,9 @@ y坐標 y坐标 [y zuo4 biao1] /y-Koordinate (S, Math)/
 # Ver 2025-12-10T06:45:12Z nikolaus Stat-New >Verbesserung
 # 下三賴 下三赖 [xia4 san1 lai4] /Pöbel (S, Soz)/Unterklasse (S, Soz)/
 # Ver 2026-11-26T08:20:22Z nikolaus Stat-New >Verbesserung
-下三賴 下三赖 [xia4 san1 lai4] /Pöbel, Pack  (S, Soz)/Unterklasse (S, Soz)/
+# 下三賴 下三赖 [xia4 san1 lai4] /Pöbel, Pack  (S, Soz)/Unterklasse (S, Soz)/
+# Ver 2026-11-28T07:01:37Z nikolaus Stat-New >SpaceX
+下三賴 下三赖 [xia4 san1 lai4] /Pöbel, Pack (S, Soz)/Unterklasse (S, Soz)/
 
 # ID-c60yH9j
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -407937,7 +407945,9 @@ Ct機 Ct机 [C t ji1] /Computertomograph, CT (S, Med, Tech)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 期待值 期待值 [qi1 dai4 zhi2] /Erwartungswert (S)/
 # Ver 2021-12-03T21:34:32Z nikolaus Stat-New >Verbesserung
-期待值 期待值 [qi1 dai4 zhi2] /Erwartungswert (µ) (S, Math)/
+# 期待值 期待值 [qi1 dai4 zhi2] /Erwartungswert (µ) (S, Math)/
+# Ver 2026-11-28T20:21:04Z nikolaus Stat-New >Verbesserung 
+期待值 期待值 [qi1 dai4 zhi2] /Erwartungswert (Symbol µ) (S, Math)/
 
 # ID-f75rW2K
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -762869,6 +762879,10 @@ A大調 A大调 [A da4 diao4] /A-Dur (S, Mus)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 預售 预售 [yu4 shou4] /Vorverkauf (S)/
 
+# ID-k72Kt3h
+# Ver 2026-11-28T17:24:44Z nikolaus Stat-New >Neu
+第一類錯誤概率 第一类错误概率 [di4 yi1 lei4 cuo4 wu4 gai4 lü4] /Alpha-Fehler (Wahrscheinlichkeit für einen Fehler 1. Art) (S, Math)/
+
 # ID-k72Kz4H
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 頌歌 颂歌 [song4 ge1] /Lobgesang (u.E.) (S)/Loblied (u.E.) (S)/Weihnachtslied (u.E.) (S)/
@@ -898720,7 +898734,9 @@ CCD電荷耦合器件照相機 CCD电荷耦合器件照相机 [C C D dian4 he2 o
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
 # 前列 前列 [qian2 lie4] /erste Reihe (S)/vorderste Front (S)/
 # Ver 2026-11-27T08:45:05Z nikolaus Stat-Verif >Verbesserung 
-前列 前列 [qian2 lie4] /erste Reihe, Vorderreihe  (S)/vorderste Front (S)/
+# 前列 前列 [qian2 lie4] /erste Reihe, Vorderreihe  (S)/vorderste Front (S)/
+# Ver 2026-11-28T07:03:35Z nikolaus Stat-Verif >SpaceX
+前列 前列 [qian2 lie4] /erste Reihe, Vorderreihe (S)/vorderste Front (S)/
 
 # ID-m65nI2p
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -1073882,6 +1073898,10 @@ B超檢查 B超检查 [B chao1 jian3 cha2] /Ultraschall-Untersuchung (S, Med)/
 # ID-p12gP2v
 # Ver 2024-05-24T17:53:02Z nikolaus Stat-New >Neu
 鄧寧剋魯格效應 邓宁克鲁格效应 [deng4 ning2 ke4 lu3 ge2 xiao4 ying1] /Dunning-Kruger-Effekt (S, Psych)/
+
+# ID-p12gU9Y
+# Ver 2026-11-28T17:22:35Z nikolaus Stat-New >Neu
+第二類錯誤概率 第二类错误概率 [di4 er4 lei4 cuo4 wu4 gai4 lü4] /Beta-Fehler (Wahrscheinlichkeit für einen Fehler 2. Art) (S, Math)/
 
 # ID-p12hs5J
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
