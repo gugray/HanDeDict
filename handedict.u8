@@ -1,7 +1,7 @@
 ﻿# HanDeDict
 # Kollaborativ entwickeltes, freies chinesisch-deutsches Wörterbuch
 # Veröffentlicht von Gábor L Ugray
-# Datenstand: 2026-11-29T02:30:01Z
+# Datenstand: 2026-11-30T02:30:01Z
 #
 # Lizenz: CC-BY-SA 3.0
 # https://creativecommons.org/licenses/by-sa/3.0/deed.de
@@ -5561,6 +5561,10 @@ DNA測試 DNA测试 [D N A ce4 shi4] /DNA-Test (S, Med)/
 # 阿爾貝特薩羅 阿尔贝特萨罗 [a1 er3 bei4 te4 sa4 luo2] /Albert Sarraut (u.E.) (Eig, Pers, 1872 - 1962)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 阿爾貝特薩羅 阿尔贝特萨罗 [a1 er3 bei4 te4 sa4 luo2] /Albert Sarraut (Eig, Pers, 1872 - 1962)/
+
+# ID-a07OS7z
+# Ver 2026-11-29T07:47:08Z nikolaus Stat-New >Neu
+基希海姆博蘭登 基希海姆博兰登 [ji1 xi1 hai3 mu3 bo2 lan2 deng1] /Kirchheimbolanden (Stadt in Deutschland) (Geo)/
 
 # ID-a07Pv8Z
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -50670,6 +50674,10 @@ U盤 U盘 [U pan2] /Memory stick (S, EDV)/USB-Stick (S, EDV)/
 # Ver 2020-06-02T15:44:53Z nikolaus Stat-New >Verbesserung 
 山葦羚 山苇羚 [shan1 wei3 ling2] /Bergriedbock (S, Zool)/
 
+# ID-a70Lc1v
+# Ver 2026-11-29T21:38:39Z nikolaus Stat-New >Neu
+粒子吸收 粒子吸收 [li4 zi3 xi1 shou1] /Teilchenabsorption (S, Phys)/
+
 # ID-a70Lu9T
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 三千二百六十五 三千二百六十五 [san1 qian1 er4 bai3 liu4 shi2 wu3] /3265 (dreitausendzweihundertfünfundsechzig) (u.E.)/
@@ -65813,6 +65821,10 @@ KZ紀念廣場 KZ纪念广场 [K Z ji4 nian4 guang3 chang3] /KZ-Gedenkstätte (S
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 郵包炸彈 邮包炸弹 [you2 bao1 zha4 dan4] /Briefbombe (S)/
 
+# ID-a92jE7i
+# Ver 2026-11-29T06:42:55Z nikolaus Stat-New >Neu
+殆素數 殆素数 [dai4 su4 shu4] /Fastprimzahl (S, Math)/
+
 # ID-a92kM1h
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 詢問者 询问者 [xun2 wen4 zhe3] /Frager (u.E.) (S)/Fragesteller (u.E.) (S)/
@@ -75613,7 +75625,9 @@ DE匯流排關閉 DE汇流排关闭 [D E hui4 liu2 pai2 guan1 bi4] /DE-Schiene g
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 掃描器 扫描器 [sao3 miao2 qi4] /Abtaster, Blattabtaster (u.E.) (S)/Scanner (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-掃描器 扫描器 [sao3 miao2 qi4] /Abtaster, Blattabtaster (S)/Scanner (S)/
+# 掃描器 扫描器 [sao3 miao2 qi4] /Abtaster, Blattabtaster (S)/Scanner (S)/
+# Ver 2026-11-29T17:39:17Z nikolaus Stat-New >Verbesserung 
+掃描器 扫描器 [sao3 miao2 qi4] /Abtaster, Blattabtaster (S)/Scanner (S, EDV)/
 
 # ID-b06jF4b
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -153250,6 +153264,10 @@ CNN國際新聞網絡 CNN国际新闻网络 [C N N guo2 ji4 xin1 wen2 wang3 luo4
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 休假津貼 休假津贴 [xiu1 jia4 jin1 tie1] /Urlaubsgeld (S)/
 
+# ID-c17CU5r
+# Ver 2026-11-29T17:54:07Z nikolaus Stat-New >Neu
+手持掃描儀 手持扫描仪 [shou3 chi2 sao3 miao2 yi2] /Handscanner (S, EDV)/
+
 # ID-c17Do1X
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 八千八百十六 八千八百十六 [ba1 qian1 ba1 bai3 shi2 liu4] /8816 (achttausendachthundertsechzehn) (u.E.)/
@@ -161469,7 +161487,9 @@ mm地面以上 mm地面以上 [m m di4 mian4 yi3 shang4] /mm Höhe über Boden (
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 掃描 扫描 [sao3 miao2] /abtasten, scannen, einscannen (u.E.) (V)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-掃描 扫描 [sao3 miao2] /abtasten, scannen, einscannen (V)/
+# 掃描 扫描 [sao3 miao2] /abtasten, scannen, einscannen (V)/
+# Ver 2026-11-29T17:37:28Z nikolaus Stat-New >Verbesserung 
+掃描 扫描 [sao3 miao2] /abtasten, scannen, einscannen (V, EDV)/Scan (S, EDV)/
 
 # ID-c29to3o
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -215082,6 +215102,10 @@ CCI計算機控制油墨裝置 CCI计算机控制油墨装置 [C C I ji4 suan4 j
 # Ver 2023-10-31T08:54:03Z nikolaus Stat-New >Wortart
 淡光 淡光 [dan4 guang1] /schimmern (V)/
 
+# ID-d04Pa2O
+# Ver 2026-11-29T14:48:46Z nikolaus Stat-New >Neu
+同倫 同伦 [tong2 lun2] /Homotopie (S, Math)/
+
 # ID-d04Pq2u
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 輕歌劇 轻歌剧 [qing1 ge1 ju4] /Operette (u.E.) (S)/
@@ -256383,7 +256407,9 @@ US地產抵押危機 US地产抵押危机 [U S di4 chan3 di3 ya1 wei1 ji1] /US-H
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 掃描儀 扫描仪 [sao4 miao2 yi2] /Scanner (u.E.) (S)/Abtaster (u.E.) (S)/Lesegerät (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-掃描儀 扫描仪 [sao4 miao2 yi2] /Scanner (S)/Abtaster (S)/Lesegerät (S)/
+# 掃描儀 扫描仪 [sao4 miao2 yi2] /Scanner (S)/Abtaster (S)/Lesegerät (S)/
+# Ver 2026-11-29T17:38:52Z nikolaus Stat-New >Verbesserung 
+掃描儀 扫描仪 [sao4 miao2 yi2] /Scanner (S, EDV)/Abtaster (S)/Lesegerät (S)/
 
 # ID-d62Vz7k
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -362656,7 +362682,9 @@ A柱 A柱 [A zhu4] /A-Säule (S, Kfz)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 分析學 分析学 [fen1 xi1 xue2] /höhere Mathematik, Rechenart (S)/
 # Ver 2020-03-25T13:38:17Z nikolaus Stat-New >Verbesserung
-分析學 分析学 [fen1 xi1 xue2] /höhere Mathematik, Rechenart, Analytik (S)/
+# 分析學 分析学 [fen1 xi1 xue2] /höhere Mathematik, Rechenart, Analytik (S)/
+# Ver 2026-11-29T22:01:11Z nikolaus Stat-New >Verbesserung
+分析學 分析学 [fen1 xi1 xue2] /höhere Mathematik, Analysis (S, Math)/Analytik (S, Philos)/
 
 # ID-f11KY3L
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -411591,7 +411619,9 @@ Ct機 Ct机 [C t ji1] /Computertomograph, CT (S, Med, Tech)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 殺毒軟件 杀毒软件 [sha1 du2 ruan3 jian4] /Antivirenprogramm (EDV)/
 # Ver 2026-02-02T17:32:25Z nikolaus Stat-New >Verbesserung
-殺毒軟件 杀毒软件 [sha1 du2 ruan3 jian4] /Antivirenprogramm (S, EDV)/
+# 殺毒軟件 杀毒软件 [sha1 du2 ruan3 jian4] /Antivirenprogramm (S, EDV)/
+# Ver 2026-11-29T17:45:42Z nikolaus Stat-New >Verbesserung 
+殺毒軟件 杀毒软件 [sha1 du2 ruan3 jian4] /Antivirenprogramm, Virenscanner (S, EDV)/
 
 # ID-f80mG5a
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -524638,6 +524668,10 @@ B級 B级 [B ji2] /B-Klasse (S)/
 # Ver 2025-09-14T09:27:32Z nikolaus Stat-New >Verbesserung
 抗壞血酸鈣 抗坏血酸钙 [kang4 huai4 xie3 suan1 gai4] /Calciumascorbat (S, Chem)/
 
+# ID-h38pm5t
+# Ver 2026-11-29T07:53:45Z nikolaus Stat-New >Neu
+唐納山郡 唐纳山郡 [tang2 na4 shan1 jun4] /Donnersbergkreis (Landkreis in Deutschland) (Geo)/
+
 # ID-h38pn3I
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 一千二百六十五 一千二百六十五 [yi1 qian1 er4 bai3 liu4 shi2 wu3] /1265 (tausendzweihundertfünfundsechzig) (u.E.)/
@@ -560366,6 +560400,10 @@ BB型捲筒紙膠印機 BB型卷筒纸胶印机 [B B xing2 juan3 tong3 zhi3 jiao
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 機械雜質 机械杂质 [ji1 xie4 za2 zhi2] /mechanische Verunreinigungen (S)/
 
+# ID-h88pd8R
+# Ver 2026-11-29T07:50:53Z nikolaus Stat-New >Neu
+唐納山 唐纳山 [tang2 na4 shan1] /Donnersberg (Berg in Deutschland) (Geo)/
+
 # ID-h88pw8N
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 八千五百零八 八千五百零八 [ba1 qian1 wu3 bai3 ling2 ba1] /8508 (achttausendfünfhundertacht) (u.E.)/
@@ -590163,7 +590201,9 @@ Y染色體 Y染色体 [Y ran3 se4 ti3] /Y-Chromosom (S, Bio)/
 # Ver 2020-06-16T12:12:56Z nikolaus Stat-New >Verbesserung 
 # 半正矢公式 半正矢公式 [ban4 zheng4 shi3 gong1 shi4] /Haversine-Formel , (hav Nautik) (S, Math)/
 # Ver 2022-10-31T19:40:57Z BiGF00T Stat-New >Kein Komma vor Leerzeichen.
-半正矢公式 半正矢公式 [ban4 zheng4 shi3 gong1 shi4] /Haversine-Formel, (hav Nautik) (S, Math)/
+# 半正矢公式 半正矢公式 [ban4 zheng4 shi3 gong1 shi4] /Haversine-Formel, (hav Nautik) (S, Math)/
+# Ver 2026-11-29T10:02:40Z nikolaus Stat-New >Verbesserung
+半正矢公式 半正矢公式 [ban4 zheng4 shi3 gong1 shi4] /Haversine-Formel (Symbol hav, Nautik) (S, Math)/
 
 # ID-i30pZ3z
 # Ver 2022-09-19T09:38:58Z nikolaus Stat-New >Neu
@@ -613067,7 +613107,9 @@ ccd電荷耦合器件照相機 CCD电荷耦合器件照相机 [c c d dian4 he2 o
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 等値 等值 [deng3 zhi2] /Gleichwertigkeit, Äquivalent (S)/gegenwertigen (Adj)/
 # Ver 2024-08-05T21:12:36Z eingu Stat-New >值
-等值 等值 [deng3 zhi2] /Gleichwertigkeit, Äquivalent (S)/gegenwertigen (Adj)/
+# 等值 等值 [deng3 zhi2] /Gleichwertigkeit, Äquivalent (S)/gegenwertigen (Adj)/
+# Ver 2026-11-29T21:51:02Z nikolaus Stat-New >Verbesserung
+等值 等值 [deng3 zhi2] /Gleichwertigkeit, Äquivalent (S, Math)/gleichwertigen, äquivalent (Adj, Math)/
 
 # ID-i61Cg1N
 # Ver 2023-01-01T19:07:52Z nikolaus Stat-New >Neu
@@ -630903,7 +630945,9 @@ CAS號 CAS号 [C A S hao4] /CAS-Nummer (S, Chem)/Chemical Abstract Services Chem
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 掃描件 扫描件 [sao4 miao2 jian4] /Scan (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-掃描件 扫描件 [sao4 miao2 jian4] /Scan (S)/
+# 掃描件 扫描件 [sao4 miao2 jian4] /Scan (S)/
+# Ver 2026-11-29T17:35:58Z nikolaus Stat-New >Verbesserung 
+掃描件 扫描件 [sao4 miao2 jian4] /Scan (S, EDV)/
 
 # ID-i87ke0q
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -649567,7 +649611,9 @@ IT系統經紀師 IT系统经纪师 [I T xi4 tong3 jing1 ji4 shi1] /IT-Systemkau
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 電子分色機 电子分色机 [dian4 zi3 fen1 se4 ji1] /Scanner, Abtastscanner (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-電子分色機 电子分色机 [dian4 zi3 fen1 se4 ji1] /Scanner, Abtastscanner (S)/
+# 電子分色機 电子分色机 [dian4 zi3 fen1 se4 ji1] /Scanner, Abtastscanner (S)/
+# Ver 2026-11-29T17:40:11Z nikolaus Stat-New >Verbesserung 
+電子分色機 电子分色机 [dian4 zi3 fen1 se4 ji1] /Scanner, Abtastscanner (S, EDV)/
 
 # ID-j13jq0M
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -703597,6 +703643,10 @@ AD轉換器 AD转换器 [A D zhuan3 huan4 qi4] /AD-Wandler (S, Tech)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 自白者 自白者 [zi4 bai2 zhe3] /Beichtvater (S)/Bekenner (S)/
 
+# ID-j87TK9z
+# Ver 2026-11-29T17:28:55Z nikolaus Stat-New >Neu
+骨密度檢查 骨密度检查 [gu3 mi4 du4 jian3 cha2] /Knochendichtemessung (S, Med)/
+
 # ID-j87Uu4h
 # Ver 2025-08-08T17:55:39Z nikolaus Stat-New >Neu
 維也納人 维也纳人 [wei2 ye3 na4 ren2] /Wiener, Wienerin (S, Ethn)/
@@ -756032,7 +756082,9 @@ ANSI標準代號 ANSI标准代号 [A N S I biao1 zhun3 dai4 hao4] /ANSI-Code (S,
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 掃描機 扫描机 [sao3 miao2 ji1] /Scanner, Abtastscanner (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-掃描機 扫描机 [sao3 miao2 ji1] /Scanner, Abtastscanner (S)/
+# 掃描機 扫描机 [sao3 miao2 ji1] /Scanner, Abtastscanner (S)/
+# Ver 2026-11-29T17:39:45Z nikolaus Stat-New >Verbesserung 
+掃描機 扫描机 [sao3 miao2 ji1] /Scanner, Abtastscanner (S, EDV)/
 
 # ID-k62Us3q
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -866936,6 +866988,10 @@ D日 D日 [D ri4] /D-Day (S, temp)/
 # Ver 2020-09-23T15:36:57Z nikolaus Stat-New >Verbesserung 
 往昔 往昔 [wang3 xi2] /ehemals (Adv), früher (Adj)/Vergangenheit (S)/
 
+# ID-m19pO0S
+# Ver 2026-11-29T17:51:27Z nikolaus Stat-New >Neu
+條碼掃描器 条码扫描器 [tiao2 ma3 sao3 miao2 qi4] /Barcode-Scanner, Strichcode-Scanner, Strichkode-Scanner (S, EDV)/
+
 # ID-m19qO3S
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 木衛十一 木卫十一 [mu4 wei4 shi2 yi1] /Carme, Jupiter XI (ein Mond des Planeten Jupiter) (u.E.) (Eig, Astron)/
@@ -970008,6 +970064,10 @@ delta變種病毒 delta变种病毒 [bian4 zhong3 bing4 du2] /Delta Variante (B.
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 頸巾 颈巾 [jing3 jin1] /Halstuch (S)/
 
+# ID-n64Vz5H
+# Ver 2026-11-29T17:32:30Z nikolaus Stat-New >Neu
+虹膜掃描 虹膜扫描 [hong2 mo2 sao3 miao2] /Irisscan, Iris-Scan (S, EDV)/
+
 # ID-n64VD6W
 # Ver 2022-11-15T13:42:39Z nikolaus Stat-New >Neu Mathematik
 稜錐 稜锥 [leng2 zhui1] /Pyramide (S, Math)/
@@ -1006326,7 +1006386,9 @@ X射線天文學 X射线天文学 [X she4 xian4 tian1 wen2 xue2] /Röntgenastron
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 骨密度 骨密度 [gu3 mi4 du4] /Knochendichte (u.E.) (S, Phys)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-骨密度 骨密度 [gu3 mi4 du4] /Knochendichte (S, Phys)/
+# 骨密度 骨密度 [gu3 mi4 du4] /Knochendichte (S, Phys)/
+# Ver 2026-11-29T17:26:20Z nikolaus Stat-New >Verbesserung 
+骨密度 骨密度 [gu3 mi4 du4] /Knochendichte (S, Med)/
 
 # ID-o16Qk4w
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
