@@ -1,7 +1,7 @@
 ﻿# HanDeDict
 # Kollaborativ entwickeltes, freies chinesisch-deutsches Wörterbuch
 # Veröffentlicht von Gábor L Ugray
-# Datenstand: 2026-11-30T02:30:01Z
+# Datenstand: 2026-12-01T02:30:02Z
 #
 # Lizenz: CC-BY-SA 3.0
 # https://creativecommons.org/licenses/by-sa/3.0/deed.de
@@ -60750,6 +60750,10 @@ U盤 U盘 [U pan2] /Memory stick (S, EDV)/USB-Stick (S, EDV)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 平等化 平等化 [ping2 deng3 hua4] /Entzerrung (S)/
 
+# ID-a84ZM4L
+# Ver 2026-11-30T17:30:07Z nikolaus Stat-New >Neu
+痛覺測量 痛觉测量 [tong4 jue2 ce4 liang4] /Algometrie, Schmerzmessung (S, Med)/
+
 # ID-a84ZW4r
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 六千八百九十三 六千八百九十三 [liu4 qian1 ba1 bai3 jiu3 shi2 san1] /6893 (sechstausendachthundertdreiundneunzig) (u.E.)/
@@ -110937,7 +110941,9 @@ AA制 AA制 [A A zhi4] /Jeder zahlt für sich selbst (Redew)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 重力區 重力区 [zhong4 li4 qu1] /Gravitationsfeld (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-重力區 重力区 [zhong4 li4 qu1] /Gravitationsfeld (S)/
+# 重力區 重力区 [zhong4 li4 qu1] /Gravitationsfeld (S)/
+# Ver 2026-11-30T07:08:38Z nikolaus Stat-New >Verbesserung 
+重力區 重力区 [zhong4 li4 qu1] /Gravitationsfeld (S, Phys)/
 
 # ID-b57fK6L
 # Ver 2025-05-31T15:47:47Z nikolaus Stat-New >Neu
@@ -135223,7 +135229,9 @@ IT人才 IT人才 [I T ren2 cai2] /IT-Personal (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 牛頓運動定律 牛顿运动定律 [niu2 dun4 yun4 dong4 ding4 lü4] /Newtonsche Axiome (Phys)/
 # Ver 2024-07-20T08:08:52Z nikolaus Stat-New >Wortart 
-牛頓運動定律 牛顿运动定律 [niu2 dun4 yun4 dong4 ding4 lü4] /Newtonsche Axiome (S, Phys)/
+# 牛頓運動定律 牛顿运动定律 [niu2 dun4 yun4 dong4 ding4 lü4] /Newtonsche Axiome (S, Phys)/
+# Ver 2026-11-30T11:21:37Z nikolaus Stat-New >Verbesserung 
+牛頓運動定律 牛顿运动定律 [niu2 dun4 yun4 dong4 ding4 lü4] /Newtonsche Axiome (S, Phys)/Newtonsche Gesetze (S, Phys)/
 
 # ID-b91Ll4z
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -163088,7 +163096,9 @@ mm地面以上 mm地面以上 [m m di4 mian4 yi3 shang4] /mm Höhe über Boden (
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 作用力與反作用力 作用力与反作用力 [zuo4 yong4 li4 yu3 fan3 zuo4 yong4 li4] /Wirkung und Gegenwirkung/
 # Ver 2023-11-26T22:03:17Z nikolaus Stat-New >Wortart 
-作用力與反作用力 作用力与反作用力 [zuo4 yong4 li4 yu3 fan3 zuo4 yong4 li4] /Wirkung und Gegenwirkung (S)/
+# 作用力與反作用力 作用力与反作用力 [zuo4 yong4 li4 yu3 fan3 zuo4 yong4 li4] /Wirkung und Gegenwirkung (S)/
+# Ver 2026-11-30T11:18:52Z nikolaus Stat-New >Verbesserung 
+作用力與反作用力 作用力与反作用力 [zuo4 yong4 li4 yu3 fan3 zuo4 yong4 li4] /Wirkung und Gegenwirkung (S, Phys)/
 
 # ID-c31tZ1m
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -169530,7 +169540,9 @@ mm地面以上 mm地面以上 [m m di4 mian4 yi3 shang4] /mm Höhe über Boden (
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 離散性 离散性 [li2 san4 xing4] /Unbeständigkeit (S)/
 # Ver 2022-12-04T21:37:28Z nikolaus Stat-New >Verbesserung 
-離散性 离散性 [li2 san4 xing4] /Diskretheit (S)/
+# 離散性 离散性 [li2 san4 xing4] /Diskretheit (S)/
+# Ver 2026-11-30T13:15:49Z nikolaus Stat-New >Verbesserung 
+離散性 离散性 [li2 san4 xing4] /Diskretheit (S, Math)/
 
 # ID-c40wi6P
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -172329,6 +172341,10 @@ mm地面以上 mm地面以上 [m m di4 mian4 yi3 shang4] /mm Höhe über Boden (
 # 澎湖群島 澎湖群岛 [peng2 hu2 qun2 dao3] /Pescadoren-Inseln, Penghu-Inseln (Taiwan) (u.E.) (Eig, Geo)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 澎湖群島 澎湖群岛 [peng2 hu2 qun2 dao3] /Pescadoren-Inseln, Penghu-Inseln (Taiwan) (Eig, Geo)/
+
+# ID-c44oA1E
+# Ver 2026-11-30T13:13:47Z nikolaus Stat-New >Neu
+離散函數 离散函数 [li2 san4 han2 shu4] /diskrete Funktion (S, Math)/
 
 # ID-c44pS5l
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -186421,7 +186437,9 @@ y坐標 y坐标 [y zuo4 biao1] /y-Koordinate (S, Math)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 費馬原理 费马原理 [fei4 ma3 yuan2 li3] /Fermatsches Prinzip (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-費馬原理 费马原理 [fei4 ma3 yuan2 li3] /Fermatsches Prinzip (S)/
+# 費馬原理 费马原理 [fei4 ma3 yuan2 li3] /Fermatsches Prinzip (S)/
+# Ver 2026-11-30T07:28:44Z nikolaus Stat-New >Verbesserung 
+費馬原理 费马原理 [fei4 ma3 yuan2 li3] /Fermatsches Prinzip (S, Phys)/
 
 # ID-c64fZ2Y
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -209152,6 +209170,10 @@ CCI計算機控制油墨裝置 CCI计算机控制油墨装置 [C C I ji4 suan4 j
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 居家男人 居家男人 [ju1 jia1 nan2 ren2] /Hausmann (S)/
 
+# ID-c96tC6z
+# Ver 2026-11-30T13:53:58Z nikolaus Stat-New >Nez
+親密關係障礙 亲密关系障碍 [qin1 mi4 guan1 xi4 zhang4 ai4] /Intimitätsstörung (S, Psych/
+
 # ID-c96tI5x
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 考慮週到 考虑周到 [kao3 lü4 zhou1 dao4] /Umsicht (u.E.) (S)/rücksichtsvoll (u.E.) (Adj)/umsichtig (u.E.) (Adj)/
@@ -212186,7 +212208,9 @@ CCI計算機控制油墨裝置 CCI计算机控制油墨装置 [C C I ji4 suan4 j
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 感光度 感光度 [gan3 guang1 du4] /Lichtempfindlichkeit (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-感光度 感光度 [gan3 guang1 du4] /Lichtempfindlichkeit (S)/
+# 感光度 感光度 [gan3 guang1 du4] /Lichtempfindlichkeit (S)/
+# Ver 2026-11-30T20:09:50Z nikolaus Stat-New >Verbesserung 
+感光度 感光度 [gan3 guang1 du4] /Lichtempfindlichkeit, Photophobie (S)/
 
 # ID-d00Jl2l
 # Ver 2025-01-08T21:43:21Z nikolaus Stat-New >Neu
@@ -220952,7 +220976,9 @@ CCI計算機控制油墨裝置 CCI计算机控制油墨装置 [C C I ji4 suan4 j
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 離散 离散 [li2 san3] /getrennt (u.E.) (Adj)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-離散 离散 [li2 san3] /getrennt (Adj)/
+# 離散 离散 [li2 san3] /getrennt (Adj)/
+# Ver 2026-11-30T13:12:43Z nikolaus Stat-New >Verbesserung 
+離散 离散 [li2 san3] /getrennt (Adj)/diskret (Adj, Math)/
 
 # ID-d12Mq9b
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -222094,7 +222120,11 @@ CCI計算機控制油墨裝置 CCI计算机控制油墨装置 [C C I ji4 suan4 j
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 重力加速度 重力加速度 [zhong4 li4 jia1 su4 du4] /Fallbeschleunigung (S)/
 # Ver 2021-03-15T13:45:16Z yxonsozomber Stat-New >Verbesserung/Ergänzung
-重力加速度 重力加速度 [zhong4 li4 jia1 su4 du4] /Fallbeschleunigung (S, Phys)/
+# 重力加速度 重力加速度 [zhong4 li4 jia1 su4 du4] /Fallbeschleunigung (S, Phys)/
+# Ver 2026-11-30T07:17:27Z nikolaus Stat-New >Verbesserung 
+# 重力加速度 重力加速度 [zhong4 li4 jia1 su4 du4] /Fallbeschleunigung, Erdbeschleunigung (S, Phys)/
+# Ver 2026-11-30T08:00:51Z nikolaus Stat-New >Verbesserung 
+重力加速度 重力加速度 [zhong4 li4 jia1 su4 du4] /Fallbeschleunigung, Erdbeschleunigung (Symbol g) (S, Phys)/
 
 # ID-d14zX4I
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -259111,7 +259141,9 @@ US地產抵押危機 US地产抵押危机 [U S di4 chan3 di3 ya1 wei1 ji1] /US-H
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 畏光 畏光 [wei4 guang1] /Lichtscheu (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-畏光 畏光 [wei4 guang1] /Lichtscheu (S)/
+# 畏光 畏光 [wei4 guang1] /Lichtscheu (S)/
+# Ver 2026-11-30T20:08:37Z nikolaus Stat-New >Verbesserung 
+畏光 畏光 [wei4 guang1] /Lichtscheu, Photophobie (S)/lichtscheu (Adj)/
 
 # ID-d67aD8J
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -282443,6 +282475,10 @@ n階行列式 n阶行列式 [n jie1 hang2 lie4 shi4] /Determinante der Ordnung n
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
 馬紹爾群島共和國 马绍尔群岛共和国 [ma3 shao4 er3 qun2 dao3 gong4 he2 guo2] /Republik Marshallinseln (Eig, Geo)/
 
+# ID-d99iJ1K
+# Ver 2026-11-30T16:14:37Z nikolaus Stat-New >Neu
+衚貝圖斯 胡贝图斯 [hu2 bei4 tu2 si1] /Hubertus (S, Vorn)/
+
 # ID-d99iP3q
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 車厂 车厂 [che1 chang3] /Autowerk (u.E.) (S)/
@@ -290499,7 +290535,9 @@ n階行列式 n阶行列式 [n jie1 hang2 lie4 shi4] /Determinante der Ordnung n
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 磁法勘探 磁法勘探 [ci2 fa3 kan1 tan4] /magnetisches Schürfen (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-磁法勘探 磁法勘探 [ci2 fa3 kan1 tan4] /magnetisches Schürfen (S)/
+# 磁法勘探 磁法勘探 [ci2 fa3 kan1 tan4] /magnetisches Schürfen (S)/
+# Ver 2026-11-30T08:31:15Z nikolaus Stat-New >Verbesserung
+磁法勘探 磁法勘探 [ci2 fa3 kan1 tan4] /magnetisches Schürfen, Geomagnetik (S, Geol)/
 
 # ID-e10nD2Y
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -305077,7 +305115,9 @@ GOOGLE的容量為1G的郵箱 GOOGLE的容量为1G的邮箱 [G O O G L E de5 ron
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 量化 量化 [liang4 hua4] /quantifizieren, quanteln (S)/Quantisierung (S)/Quantitätsbestimmung (S)/
 # Ver 2022-12-07T13:19:54Z nikolaus Stat-New >Verbesserung
-量化 量化 [liang4 hua4] /quantifizieren, quanteln (V)/Quantisierung (S)/Quantitätsbestimmung (S)/
+# 量化 量化 [liang4 hua4] /quantifizieren, quanteln (V)/Quantisierung (S)/Quantitätsbestimmung (S)/
+# Ver 2026-11-30T13:27:56Z nikolaus Stat-New >Verbesserung 
+量化 量化 [liang4 hua4] /quantifizieren, quanteln (V, Phys)/Quantifizierung, Quantitätsbestimmung (S, Phys)/
 
 # ID-e30Ww2M
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
@@ -343657,6 +343697,10 @@ A柱 A柱 [A zhu4] /A-Säule (S, Kfz)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 些微 些微 [xie1 wei2] /geringfügig (Adj)/
 
+# ID-e85ag2s
+# Ver 2026-11-30T10:07:12Z nikolaus Stat-New >Neu
+大霹靂理論 大霹雳理论 [da4 pi1 li4 li3 lun4] /Urknalltheorie (S, Phys)/
+
 # ID-e85aB9D
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 冥頑 冥顽 [ming2 wan2] /blödsinnig (u.E.)/
@@ -357369,6 +357413,10 @@ A柱 A柱 [A zhu4] /A-Säule (S, Kfz)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 類篇 类篇 [lei4 pian1] /Leipian (ein Zeichenlexikon der chinesischen Sprache) (Eig, Werk)/
 
+# ID-f04kB8P
+# Ver 2026-11-30T15:38:16Z nikolaus Stat-New >Neu
+加密算法 加密算法 [jia1 mi4 suan4 fa3] /Verschlüsselungsalgorithmus (S, Math)/
+
 # ID-f04kE2M
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 七千八百三十七 七千八百三十七 [qi1 qian1 ba1 bai3 san1 shi2 qi1] /7837 (siebentausendachthundertsiebenunddreißig) (u.E.)/
@@ -358097,7 +358145,9 @@ A柱 A柱 [A zhu4] /A-Säule (S, Kfz)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 倉鴞 仓鸮 [cang1 xiao1] /Schleiereule (S)/
 # Ver 2024-11-28T18:31:26Z nikolaus Stat-New >Verbesserung 
-倉鴞 仓鸮 [cang1 xiao1] /Schleiereule (S, Zool)/
+# 倉鴞 仓鸮 [cang1 xiao1] /Schleiereule (S, Zool)/
+# Ver 2026-11-30T20:42:51Z nikolaus Stat-New >Verbesserung 
+倉鴞 仓鸮 [cang1 xiao1] /Schleiereule (lat: Tyto alba) (S, Zool)/
 
 # ID-f05jW5X
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -359148,6 +359198,10 @@ A柱 A柱 [A zhu4] /A-Säule (S, Kfz)/
 # 河床 河床 [he2 chuang2] /Flussbett (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 河床 河床 [he2 chuang2] /Flussbett (S)/
+
+# ID-f06Nx5P
+# Ver 2026-11-30T17:44:42Z nikolaus Stat-New >Neu
+正交多項式 正交多项式 [zheng4 jiao1 duo1 xiang4 shi4] /Orthogonalpolynom (S, Math)/
 
 # ID-f06OM1x
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -382875,6 +382929,10 @@ US房地產危機 US房地产危机 [U S fang2 di4 chan3 wei1 ji1] /US-Immobilie
 # ID-f39Kj2c
 # Ver 2021-10-31T12:06:55Z nikolaus Stat-Verif 004>4000+ neue Einträge
 玔 玔 [chuan4] /Jadering (S)/
+
+# ID-f39KN1u
+# Ver 2026-11-30T15:44:44Z nikolaus Stat-New >Neu
+搜索算法 搜索算法 [sou1 suo3 suan4 fa3] /Suchalgorithmus (S, EDV)/
 
 # ID-f39LB0O
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -471186,6 +471244,10 @@ O型密封圈 O型密封圈 [O xing2 mi4 feng1 quan1] /O-Ring, o-förmiger Dicht
 # Ver 2025-04-25T18:08:24Z nikolaus Stat-New >Verbesserung 
 美麗女妖 美丽女妖 [mei3 li4 nü3 yao1] /Fee (S, Myth)/
 
+# ID-g62YR3l
+# Ver 2026-11-30T11:29:42Z nikolaus Stat-New >Neu
+作用量原理 作用量原理 [zuo4 yong4 liang4 yuan2 li3] /Aktionsprinzip, Wirkungsprinzip (S, Phys)/
+
 # ID-g62Zo6h
 # Ver 2021-10-31T12:06:55Z nikolaus Stat-Verif 004>4000+ neue Einträge
 # 菪 菪 [dang4] /Bilsenkraut (S, Bio)/
@@ -478923,7 +478985,9 @@ T恤衫 T恤衫 [T xu4 shan1] /T-Shirt (S)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 磁力勘探 磁力勘探 [ci2 li4 kan1 tan4] /magnetische Erkundung (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-磁力勘探 磁力勘探 [ci2 li4 kan1 tan4] /magnetische Erkundung (S)/
+# 磁力勘探 磁力勘探 [ci2 li4 kan1 tan4] /magnetische Erkundung (S)/
+# Ver 2026-11-30T08:26:41Z nikolaus Stat-New >Verbesserung
+磁力勘探 磁力勘探 [ci2 li4 kan1 tan4] /magnetische Erkundung (S, Geol)/
 
 # ID-g73Yz9F
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -517744,7 +517808,9 @@ B級 B级 [B ji2] /B-Klasse (S)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 法律原理 法律原理 [fa3 lü4 yuan2 li3] /Rechtsgrundsatz (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-法律原理 法律原理 [fa3 lü4 yuan2 li3] /Rechtsgrundsatz (S)/
+# 法律原理 法律原理 [fa3 lü4 yuan2 li3] /Rechtsgrundsatz (S)/
+# Ver 2026-11-30T07:27:24Z nikolaus Stat-New >Verbesserung 
+法律原理 法律原理 [fa3 lü4 yuan2 li3] /Rechtsgrundsatz (S, Rechtsw)/
 
 # ID-h28jo0d
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -525280,7 +525346,9 @@ B級 B级 [B ji2] /B-Klasse (S)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 杠杆定理 杠杆定理 [gang1 gan3 ding4 li3] /Hebelgesetz (u.E.) (S, Tech)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-杠杆定理 杠杆定理 [gang1 gan3 ding4 li3] /Hebelgesetz (S, Tech)/
+# 杠杆定理 杠杆定理 [gang1 gan3 ding4 li3] /Hebelgesetz (S, Tech)/
+# Ver 2026-11-30T07:25:13Z nikolaus Stat-New >Verbesserung 
+杠杆定理 杠杆定理 [gang1 gan3 ding4 li3] /Hebelgesetz (S, Phys)/
 
 # ID-h39hv1L
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -526606,7 +526674,9 @@ B級 B级 [B ji2] /B-Klasse (S)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 磁性材料 磁性材料 [ci2 xing4 cai2 liao4] /magnetische Werkstoffe (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-磁性材料 磁性材料 [ci2 xing4 cai2 liao4] /magnetische Werkstoffe (S)/
+# 磁性材料 磁性材料 [ci2 xing4 cai2 liao4] /magnetische Werkstoffe (S)/
+# Ver 2026-11-30T08:26:59Z nikolaus Stat-New >Verbesserung
+磁性材料 磁性材料 [ci2 xing4 cai2 liao4] /magnetische Werkstoffe (S, Tech)/
 
 # ID-h40TX7S
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -554940,7 +555010,9 @@ SIM卡 SIM卡 [S I M ka3] /SIM-Karte (Lehnwort) (S, EDV)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 惠更斯原理 惠更斯原理 [hui4 geng4 si1 yuan2 li3] /Huygenssches Prinzip (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-惠更斯原理 惠更斯原理 [hui4 geng4 si1 yuan2 li3] /Huygenssches Prinzip (S)/
+# 惠更斯原理 惠更斯原理 [hui4 geng4 si1 yuan2 li3] /Huygenssches Prinzip (S)/
+# Ver 2026-11-30T07:29:55Z nikolaus Stat-New >Verbesserung 
+惠更斯原理 惠更斯原理 [hui4 geng4 si1 yuan2 li3] /Huygenssches Prinzip (S, Phys)/
 
 # ID-h80sc4e
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -622960,6 +623032,10 @@ CD刻錄機 CD刻录机 [C D ke4 lu4 ji1] /CD-Brenner (S, EDV)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 雙曲線 双曲线 [shuang1 qu1 xian4] /Hyperbel (S, Math)/
 
+# ID-i75EF4F
+# Ver 2026-11-30T17:25:45Z nikolaus Stat-New >Neu
+疼痛恐懼癥 疼痛恐惧症 [teng2 tong4 kong3 ju4 zheng1] /Algophobie (krankhafte Angst vor Schmerzen) (S, Psych)/
+
 # ID-i75EO9H
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 女民警 女民警 [nü3 min2 jing3] /Volkspolizistin (u.E.) (S)/
@@ -630615,7 +630691,9 @@ CAS號 CAS号 [C A S hao4] /CAS-Nummer (S, Chem)/Chemical Abstract Services Chem
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 重力場 重力场 [zhong4 li4 chang3] /Schwerefeld (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-重力場 重力场 [zhong4 li4 chang3] /Schwerefeld (S)/
+# 重力場 重力场 [zhong4 li4 chang3] /Schwerefeld (S)/
+# Ver 2026-11-30T07:10:06Z nikolaus Stat-New >Verbesserung 
+重力場 重力场 [zhong4 li4 chang3] /Schwerefeld (S, Phys)/
 
 # ID-i86Ia9N
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -634368,6 +634446,10 @@ T形頭 T形头 [T xing2 tou2] /Hammerkopf (S)/
 # 亞洲冬季運動會 亚洲冬季运动会 [ya4 zhou1 dong1 ji4 yun4 dong4 hui4] /Asienwinterspiele (Sport, Org)/
 # Ver 2026-04-12T15:09:28Z nikolaus Stat-New >Verbesserung
 亞洲冬季運動會 亚洲冬季运动会 [ya4 zhou1 dong1 ji4 yun4 dong4 hui4] /Asienwinterspiele (S, Sport)/
+
+# ID-i91QR5M
+# Ver 2026-11-30T11:01:56Z nikolaus Stat-New >Neu
+徑曏力 径向力 [jing4 xiang4 li4] /Radialkraft (S, Phys)/
 
 # ID-i91RX4o
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -646883,7 +646965,9 @@ IT系統經紀師 IT系统经纪师 [I T xi4 tong3 jing1 ji4 shi1] /IT-Systemkau
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 大爆炸 大爆炸 [da4 bao4 zha4] /Urknall (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-大爆炸 大爆炸 [da4 bao4 zha4] /Urknall (S)/
+# 大爆炸 大爆炸 [da4 bao4 zha4] /Urknall (S)/
+# Ver 2026-11-30T09:55:59Z nikolaus Stat-New >Verbesserung
+大爆炸 大爆炸 [da4 bao4 zha4] /Urknall (S, Phys)/Riesenexplosion (S, Tech)/
 
 # ID-j09rE1c
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -656681,7 +656765,9 @@ V型腱鞘炎 V型腱鞘炎 [V xing2 jian4 qiao4 yan2] /V-Phlegmone (eitrische E
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 革新精神 革新精神 [ge2 xin1 jing1 shen2] /Innovationskraft (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-革新精神 革新精神 [ge2 xin1 jing1 shen2] /Innovationskraft (S)/
+# 革新精神 革新精神 [ge2 xin1 jing1 shen2] /Innovationskraft (S)/
+# Ver 2026-11-30T07:06:02Z nikolaus Stat-New >Verbesserung 
+革新精神 革新精神 [ge2 xin1 jing1 shen2] /Innovationskraft (S)/Erfindungskraft (S)/
 
 # ID-j22Gm7s
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -673566,6 +673652,10 @@ X光照片 X光照片 [X guang1 zhao4 pian4] /Röntgenaufnahme (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 二千七百十三 二千七百十三 [er4 qian1 qi1 bai3 shi2 san1] /2713 (zweitausendsiebenhundertdreizehn)/
 
+# ID-j46bg1e
+# Ver 2026-11-30T07:22:18Z nikolaus Stat-New >Neu
+杠桿作用 杠杆作用 [gang1 gan3 zuo4 yong4] /Hebelwirkung (S, Phys)/
+
 # ID-j46bt4P
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 斯海爾託亨博斯 斯海尔托亨博斯 [si1 hai3 er3 tuo1 heng1 bo2 si1] /’s-Hertogenbosch (u.E.) (Geo)/
@@ -679068,7 +679158,9 @@ X光照片 X光照片 [X guang1 zhao4 pian4] /Röntgenaufnahme (S)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
 # 量子化 量子化 [liang4 zi3 hua4] /Quantelung (S)/Quantifizierung (S)/Quantisierung/
 # Ver 2022-02-03T10:17:02Z nikolaus Stat-Verif >Wortart
-量子化 量子化 [liang4 zi3 hua4] /Quantelung (S)/Quantifizierung (S)/Quantisierung (S)/
+# 量子化 量子化 [liang4 zi3 hua4] /Quantelung (S)/Quantifizierung (S)/Quantisierung (S)/
+# Ver 2026-11-30T13:25:48Z nikolaus Stat-Verif >Verbesserung 
+量子化 量子化 [liang4 zi3 hua4] /Quantelung (S, Phys)/Quantisierung (S, Phys)/
 
 # ID-j53IW4p
 # Ver 2025-10-30T16:48:18Z nikolaus Stat-New >Neu
@@ -687616,7 +687708,9 @@ X光照片 X光照片 [X guang1 zhao4 pian4] /Röntgenaufnahme (S)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 大爆炸理論 大爆炸理论 [da4 bao4 zha4 li3 lun4] /Urknall (u.E.) (S, Phys)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-大爆炸理論 大爆炸理论 [da4 bao4 zha4 li3 lun4] /Urknall (S, Phys)/
+# 大爆炸理論 大爆炸理论 [da4 bao4 zha4 li3 lun4] /Urknall (S, Phys)/
+# Ver 2026-11-30T10:05:14Z nikolaus Stat-New >Verbesserung
+大爆炸理論 大爆炸理论 [da4 bao4 zha4 li3 lun4] /Urknalltheorie (S, Phys)/
 
 # ID-j65iA4j
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -705469,7 +705563,9 @@ AD轉換器 AD转换器 [A D zhuan3 huan4 qi4] /AD-Wandler (S, Tech)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 臨時工 临时工 [lin2 shi2 gong1] /Leiharbeiter (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-臨時工 临时工 [lin2 shi2 gong1] /Leiharbeiter (S)/
+# 臨時工 临时工 [lin2 shi2 gong1] /Leiharbeiter (S)/
+# Ver 2026-11-30T07:01:56Z nikolaus Stat-New >Verbesserung 
+臨時工 临时工 [lin2 shi2 gong1] /Leiharbeiter (S, Wirtsch)/Aushilfe, Aushilfskraft (S, Wirtsch)/
 
 # ID-j90uN4d
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -712995,7 +713091,9 @@ I型印刷機組 I型印刷机组 [I xing2 yin4 shua4 ji1 zu3] /I-Druckwerk (S, 
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 重量 重量 [zhong4 liang4] /Gewicht, Masse (u.E.) (S, Phys)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-重量 重量 [zhong4 liang4] /Gewicht, Masse (S, Phys)/
+# 重量 重量 [zhong4 liang4] /Gewicht, Masse (S, Phys)/
+# Ver 2026-11-30T07:13:39Z nikolaus Stat-New >Verbesserung 
+重量 重量 [zhong4 liang4] /Gewicht, Masse, Gewichtskraft (S, Phys)/
 
 # ID-k01yR7L
 # Ver 2026-06-06T18:06:24Z nikolaus Stat-New >Neu
@@ -793456,7 +793554,9 @@ U池 U池 [U chi2] /Halfpipe (S)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
 # 算法 算法 [suan4 fa3] /Algorithmus (S)/
 # Ver 2024-12-02T16:18:33Z nikolaus Stat-Verif >Verbesserung 
-算法 算法 [suan4 fa3] /Algorithmus (S, Math)/
+# 算法 算法 [suan4 fa3] /Algorithmus (S, Math)/
+# Ver 2026-11-30T17:27:26Z nikolaus Stat-Verif >Verbesserung 
+算法 算法 [suan4 fa3] /Algorithmus, Algorithmen (S, Math)/
 
 # ID-l15RM2t
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -831914,6 +832014,10 @@ n次方根 n次方根 [n ci4 fang1 gen1] /n-te Wurzel (S, Math)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 麵食 面食 [mian4 shi2] /Lebensmittel aus Weizen (S, Ess)/Mehlspeise (S, Ess)/Teigwaren (S, Ess)/
 
+# ID-l69BV6Z
+# Ver 2026-11-30T07:26:29Z nikolaus Stat-New >Neu
+杠桿原理 杠杆原理 [gang1 gan3 yuan2 li3] /Hebelgesetz (S, Phys)/
+
 # ID-l69BZ0T
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 妥協 妥协 [tuo3 xie2] /Entgegenkommen (u.E.) (S)/Kompromiss (u.E.) (S)/Konzession (u.E.) (S)/einlenken (u.E.) (V)/
@@ -832056,7 +832160,9 @@ n次方根 n次方根 [n ci4 fang1 gen1] /n-te Wurzel (S, Math)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 磁力分離滾筒 磁力分离滚筒 [ci2 li4 fen1 li2 gun3 tong2] /Magnettrommel (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-磁力分離滾筒 磁力分离滚筒 [ci2 li4 fen1 li2 gun3 tong2] /Magnettrommel (S)/
+# 磁力分離滾筒 磁力分离滚筒 [ci2 li4 fen1 li2 gun3 tong2] /Magnettrommel (S)/
+# Ver 2026-11-30T08:21:32Z nikolaus Stat-New >Verbesserung 
+磁力分離滾筒 磁力分离滚筒 [ci2 li4 fen1 li2 gun3 tong2] /Magnettrommel (S, Tech)/
 
 # ID-l69MA3Y
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -844589,7 +844695,9 @@ DE匯流排開啟 DE汇流排开启 [D E hui4 liu2 pai2 kai1 qi3] /DE-Schiene of
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 生人恐怖症 生人恐怖症 [sheng1 ren2 kong3 bu4 zheng4] /Fremdenfeindlichkeit (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-生人恐怖症 生人恐怖症 [sheng1 ren2 kong3 bu4 zheng4] /Fremdenfeindlichkeit (S)/
+# 生人恐怖症 生人恐怖症 [sheng1 ren2 kong3 bu4 zheng4] /Fremdenfeindlichkeit (S)/
+# Ver 2026-11-30T20:16:15Z nikolaus Stat-New >Verbesserung 
+生人恐怖症 生人恐怖症 [sheng1 ren2 kong3 bu4 zheng4] /Fremdenangst (S)/
 
 # ID-l87jY7v
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
@@ -864084,6 +864192,10 @@ DAX指數 DAX指数 [D A X zhi3 shu4] /DAX (S)/Deutsche Aktienindex (S, Wirtsch)
 # Ver 2025-12-10T09:49:00Z nikolaus Stat-New >Verbesserung
 反動派 反动派 [fan3 dong4 pai4] /Reaktion, Reaktionäre, reaktionäre Partei (S, Pol)/
 
+# ID-m15hU8l
+# Ver 2026-11-30T15:41:01Z nikolaus Stat-New >Neu
+解碼算法 解码算法 [jie3 ma3 suan4 fa3] /Decodieralgorithmus (S, Math)/
+
 # ID-m15il7C
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 有威力 有威力 [you3 wei1 li4] /mächtig (u.E.) (Adj)/
@@ -866256,7 +866368,9 @@ CT機 CT机 [C T ji1] /Computertomograf (S)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 色彩原理 色彩原理 [se4 cai3 yuan2 li3] /Farblehre (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-色彩原理 色彩原理 [se4 cai3 yuan2 li3] /Farblehre (S)/
+# 色彩原理 色彩原理 [se4 cai3 yuan2 li3] /Farblehre (S)/
+# Ver 2026-11-30T07:32:51Z nikolaus Stat-New >Verbesserung 
+色彩原理 色彩原理 [se4 cai3 yuan2 li3] /Farblehre (S, Phys)/
 
 # ID-m18lJ1z
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -887001,6 +887115,10 @@ EP油脂 EP油脂 [E P you2 zhi1] /EP-Fett (EP extreme pressure) (S)/
 # 共和制 共和制 [gong4 he2 zhi4] /Republik (S)/
 # Ver 2020-05-19T07:14:38Z nikolaus Stat-New >Verbesserung 
 共和制 共和制 [gong4 he2 zhi4] /Republik (S, Pol)/
+
+# ID-m48Lc3r
+# Ver 2026-11-30T07:21:30Z nikolaus Stat-New >Neu
+杠桿力 杠杆力 [gang1 gan3 li4] /Hebelkraft (S, Phys)/
 
 # ID-m48Li4h
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -918607,7 +918725,9 @@ B小調 B小调 [B xiao3 diao4] /H-Moll (S, Mus)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 反作用力 反作用力 [fan3 zuo4 yong4 li4] /Reaktionskraft (u.E.) (S, Tech)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-反作用力 反作用力 [fan3 zuo4 yong4 li4] /Reaktionskraft (S, Tech)/
+# 反作用力 反作用力 [fan3 zuo4 yong4 li4] /Reaktionskraft (S, Tech)/
+# Ver 2026-11-30T11:15:27Z nikolaus Stat-New >Verbesserung 
+反作用力 反作用力 [fan3 zuo4 yong4 li4] /Reaktionskraft, Gegenkraft (S, Phys)/
 
 # ID-m93bK5w
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -975841,6 +975961,8 @@ delta變種病毒 delta变种病毒 [bian4 zhong3 bing4 du2] /Delta Variante (B.
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 觀念 观念 [guan1 nian4] /Vorstellung, Idee/
 # Ver 2023-11-11T09:03:42Z nikolaus Stat-New >Verbesserung 
+# 觀念 观念 [guan1 nian4] /Vorstellung, Idee (S)/
+# Ver 2026-11-30T12:11:56Z zydeo.bibi Stat-New >观念：Gesinnunng, als geistige und sittliche Grundhaltung des Menschen
 觀念 观念 [guan1 nian4] /Vorstellung, Idee (S)/
 
 # ID-n72PG9S
@@ -989539,6 +989661,10 @@ DA匯流排閉合 DA汇流排闭合 [D A hui4 liu2 pai2 bi4 he2] /DA-Schiene ges
 # 主教練 主教练 [zhu3 jiao4 lian4] /Cheftrainer (u.E.) (S, Sport)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 主教練 主教练 [zhu3 jiao4 lian4] /Cheftrainer (S, Sport)/
+
+# ID-n92xx9x
+# Ver 2026-11-30T20:20:10Z nikolaus Stat-New >Neu 
+人類恐懼癥 人类恐惧症 [ren2 lei4 kong3 ju4 zheng1] /Anthropophobie, Menschenscheu (S, Psych)/
 
 # ID-n92yf0L
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -1005465,7 +1005591,9 @@ X射線天文學 X射线天文学 [X she4 xian4 tian1 wen2 xue2] /Röntgenastron
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 鉛垂線 铅垂线 [qian1 chui2 xian4] /lotrechte Linie, Lotlinie, im Lot stehende Linie (u.E.) (S, Math)/senkrechte Linie, Senkrechte (u.E.) (S, Math)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-鉛垂線 铅垂线 [qian1 chui2 xian4] /lotrechte Linie, Lotlinie, im Lot stehende Linie (S, Math)/senkrechte Linie, Senkrechte (S, Math)/
+# 鉛垂線 铅垂线 [qian1 chui2 xian4] /lotrechte Linie, Lotlinie, im Lot stehende Linie (S, Math)/senkrechte Linie, Senkrechte (S, Math)/
+# Ver 2026-11-30T17:42:58Z nikolaus Stat-New >Verbesserung
+鉛垂線 铅垂线 [qian1 chui2 xian4] /lotrechte Linie, Lotlinie, im Lot stehende Linie (S, Math)/senkrechte Linie, Senkrechte, Orthogonale (S, Math)/
 
 # ID-o15yA4D
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -1021774,7 +1021902,9 @@ DE匯流排張緊 DE汇流排张紧 [D E hui4 liu2 pai2 zhang1 jin3] /DE-Schiene
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 微重力 微重力 [wei1 zhong4 li4] /Mikrogravität (Schwerelosigkeit) (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-微重力 微重力 [wei1 zhong4 li4] /Mikrogravität (Schwerelosigkeit) (S)/
+# 微重力 微重力 [wei1 zhong4 li4] /Mikrogravität (Schwerelosigkeit) (S)/
+# Ver 2026-11-30T07:09:10Z nikolaus Stat-New >Verbesserung 
+微重力 微重力 [wei1 zhong4 li4] /Mikrogravität (Schwerelosigkeit) (S, Phys)/
 
 # ID-o38Fr1g
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -1070369,7 +1070499,9 @@ IBM敷設電纜系統 IBM敷设电缆系统 [I B M fu1 she4 dian4 lan3 xi4 tong3
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 懼外 惧外 [ju4 wai4] /Fremdenfeindlichkeit (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-懼外 惧外 [ju4 wai4] /Fremdenfeindlichkeit (S)/
+# 懼外 惧外 [ju4 wai4] /Fremdenfeindlichkeit (S)/
+# Ver 2026-11-30T20:14:17Z nikolaus Stat-New >Verbesserung 
+懼外 惧外 [ju4 wai4] /Fremdenfeindlichkeit, Xenophobie (S)/
 
 # ID-p07rv7O
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
@@ -1082767,6 +1082899,10 @@ NPD禁止程序 NPD禁止程序 [N P D jin4 zhi3 cheng2 xu4] /NPD-Verbotsverfahr
 # 杸 杸 [shu1] /löschen, töten/
 # Ver 2023-10-21T12:55:14Z nikolaus Stat-New >Verbesserung 
 杸 杸 [shu1] /löschen, töten (V)/
+
+# ID-p25gd6P
+# Ver 2026-11-30T17:48:45Z nikolaus Stat-New >Neu
+正交法 正交法 [zheng4 jiao1 fa3] /Orthogonalmethode, orthogonales Verfahren (S, Math)/
 
 # ID-p25gs0s
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
