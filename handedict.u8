@@ -1,7 +1,7 @@
 ﻿# HanDeDict
 # Kollaborativ entwickeltes, freies chinesisch-deutsches Wörterbuch
 # Veröffentlicht von Gábor L Ugray
-# Datenstand: 2026-12-01T02:30:02Z
+# Datenstand: 2026-12-02T02:30:02Z
 #
 # Lizenz: CC-BY-SA 3.0
 # https://creativecommons.org/licenses/by-sa/3.0/deed.de
@@ -1892,7 +1892,9 @@
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 海膽綱 海胆纲 [hai3 dan3 gang1] /Seeigel (S, Bio)/
 # Ver 2020-02-10T21:43:20Z nikolaus Stat-New >Verbesserung
-海膽綱 海胆纲 [hai3 dan3 gang1] /Seeigel (S, Zool)/
+# 海膽綱 海胆纲 [hai3 dan3 gang1] /Seeigel (S, Zool)/
+# Ver 2026-12-01T10:45:08Z nikolaus Stat-New >Verbesserung
+海膽綱 海胆纲 [hai3 dan3 gang1] /Echiniden, Seeigel (lat: Echinoidea) (S, Zool)/
 
 # ID-a02HM7B
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -61813,6 +61815,10 @@ U盤 U盘 [U pan2] /Memory stick (S, EDV)/USB-Stick (S, EDV)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 九千零五十六 九千零五十六 [jiu3 qian1 ling2 wu3 shi2 liu4] /9056 (neuntausendsechsundfünfzig)/
 
+# ID-a86uQ9X
+# Ver 2026-12-01T10:38:16Z nikolaus Stat-New >Neu
+外部帶 外部带 [wai4 bu4 dai4] /Externiden (S, Geol)/
+
 # ID-a86uY9g
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 集中精力 集中精力 [ji2 zhong1 jing1 li4] /sich intensiv mit etwas befassen, alle Kräfte konzentrieren (u.E.) (V)/
@@ -83601,7 +83607,9 @@ IP地址 IP地址 [I P di4 zhi3] /IP-Adresse (S, EDV)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 黑鸝 黑鹂 [hei1 li2] /Blackbird (Fam)/
 # Ver 2021-11-10T18:05:01Z nikolaus Stat-New >Verbesserung 
-黑鸝 黑鹂 [hei1 li2] /schwarze Oriole (S, Zool)/
+# 黑鸝 黑鹂 [hei1 li2] /schwarze Oriole (S, Zool)/
+# Ver 2026-12-01T10:30:59Z nikolaus Stat-New >Verbesserung
+黑鸝 黑鹂 [hei1 li2] /Agelaius (Vogelart) (S, Zool)/
 
 # ID-b17yH5L
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -121523,7 +121531,9 @@ X光吸收光譜 X光吸收光谱 [X guang1 xi1 shou1 guang1 pu3] /Röntgenabsor
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 朔 朔 [suo4] /= 朔shuo4/
 # Ver 2020-07-06T07:43:40Z nikolaus Stat-New >Neu
-鳎 鳎 [ta3] /Seezunge (Solea solea) (S, Zool)/
+# 鳎 鳎 [ta3] /Seezunge (Solea solea) (S, Zool)/
+# Ver 2026-12-01T12:22:20Z nikolaus Stat-New >Verbesserung 
+鳎 鳎 [ta3] /Seezunge (lat: Solea solea) (S, Zool)/
 
 # ID-b72hu6Q
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -153572,7 +153582,9 @@ CNN國際新聞網絡 CNN国际新闻网络 [C N N guo2 ji4 xin1 wen2 wang3 luo4
 # Ver 2023-12-09T12:14:06Z nikolaus Stat-New >Wortart 
 # 遠洋船 远洋船 [yuan3 yang2 chuan2] /Hochseeschiff (S, Infra)/
 # Ver 2026-02-12T09:17:46Z nikolaus Stat-New >Verbesserung 
-遠洋船 远洋船 [yuan3 yang2 chuan2] /Hochseeschiff (S, Naut)/
+# 遠洋船 远洋船 [yuan3 yang2 chuan2] /Hochseeschiff (S, Naut)/
+# Ver 2026-12-01T11:04:23Z nikolaus Stat-New >Verbesserung
+遠洋船 远洋船 [yuan3 yang2 chuan2] /Hochseeschiff, Seeschiff (S, Naut)/
 
 # ID-c17VZ7y
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -209172,7 +209184,9 @@ CCI計算機控制油墨裝置 CCI计算机控制油墨装置 [C C I ji4 suan4 j
 
 # ID-c96tC6z
 # Ver 2026-11-30T13:53:58Z nikolaus Stat-New >Nez
-親密關係障礙 亲密关系障碍 [qin1 mi4 guan1 xi4 zhang4 ai4] /Intimitätsstörung (S, Psych/
+# 親密關係障礙 亲密关系障碍 [qin1 mi4 guan1 xi4 zhang4 ai4] /Intimitätsstörung (S, Psych/
+# Ver 2026-12-01T06:40:42Z nikolaus Stat-New >Formatfehler, könnte durch Plausibilitätsprüfung verhindert werden!
+親密關係障礙 亲密关系障碍 [qin1 mi4 guan1 xi4 zhang4 ai4] /Intimitätsstörung (S, Psych)/
 
 # ID-c96tI5x
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -282477,7 +282491,9 @@ n階行列式 n阶行列式 [n jie1 hang2 lie4 shi4] /Determinante der Ordnung n
 
 # ID-d99iJ1K
 # Ver 2026-11-30T16:14:37Z nikolaus Stat-New >Neu
-衚貝圖斯 胡贝图斯 [hu2 bei4 tu2 si1] /Hubertus (S, Vorn)/
+# 衚貝圖斯 胡贝图斯 [hu2 bei4 tu2 si1] /Hubertus (S, Vorn)/
+# Ver 2026-12-01T06:34:28Z nikolaus Stat-New >Fehler
+衚貝圖斯 胡贝图斯 [hu2 bei4 tu2 si1] /Hubertus (Eig, Vorn)/
 
 # ID-d99iP3q
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -408301,7 +408317,9 @@ Ct機 Ct机 [C t ji1] /Computertomograph, CT (S, Med, Tech)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 海盤車 海盘车 [hai3 pan2 che1] /Seestern (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-海盤車 海盘车 [hai3 pan2 che1] /Seestern (S)/
+# 海盤車 海盘车 [hai3 pan2 che1] /Seestern (S)/
+# Ver 2026-12-01T12:11:42Z nikolaus Stat-New >Verbesserung 
+海盤車 海盘车 [hai3 pan2 che1] /Seestern (lat: Asteroidea) (S, Zool)/
 
 # ID-f75LI8u
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -420452,6 +420470,10 @@ A計劃 A计划 [A ji4 hua4] /Der Superfighter (Film)/
 # 正定 正定 [zheng4 ding4] /Zhengding (Ort in Hebei) (u.E.) (Eig, Geo)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 正定 正定 [zheng4 ding4] /Zhengding (Ort in Hebei) (Eig, Geo)/
+
+# ID-f93cE3Y
+# Ver 2026-12-01T12:44:52Z nikolaus Stat-New >Neu
+須鴷 须䴕 [xu1 lie4] /Bartvogel (S, Zool)/
 
 # ID-f93db6A
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -445964,7 +445986,9 @@ v形皮帶 V形皮带 [v xing2 pi2 dai4] /Keilriemen (S, Tech)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 參宿四 参宿四 [can1 xiu4 si4] /Beteigeuze (S, Astron)/
 # Ver 2025-08-19T16:00:01Z nikolaus Stat-New >Verbesserung 
-參宿四 参宿四 [can1 xiu4 si4] /Beteigeuze (Eig, Astron)/
+# 參宿四 参宿四 [can1 xiu4 si4] /Beteigeuze (Eig, Astron)/
+# Ver 2026-12-01T09:47:49Z nikolaus Stat-New >Verbesserung 
+參宿四 参宿四 [can1 xiu4 si4] /Beteigeuze (Alpha Orionis) ( Eig, Astron)/
 
 # ID-g28gX2d
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -457385,7 +457409,9 @@ H型印刷機組 H型印刷机组 [H xing2 yin4 shua4 ji1 zu3] /H-Druckwerk (S, 
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 鶇 鸫 [dong1] /Drossel (S)/
 # Ver 2024-11-28T14:48:39Z nikolaus Stat-New >Verbesserung 
-鶇 鸫 [dong1] /Drossel (S, Zool)/
+# 鶇 鸫 [dong1] /Drossel (S, Zool)/
+# Ver 2026-12-01T10:25:36Z nikolaus Stat-New >Verbesserung
+鶇 鸫 [dong1] /Drossel (lat: Turdidae) (S, Zool)/
 
 # ID-g44iA1S
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -477113,7 +477139,9 @@ DNA分析 DNA分析 [D N A fen1 xi1] /DNA-Analyse (S, Med)/
 # Ver 2022-04-12T08:34:02Z nikolaus Stat-New >Verbesserung ????
 # 舌鰨魚 舌鳎鱼 [she2 ta3 yu2] /Schwarze Seezunge (Eig, Zool); Bsp.: 箬鰨魚就是舌鰨魚 箬鳎鱼就是舌鳎鱼 -- Der 箬鳎鱼ruo4ta4yu2 ist dasselbe wie eine Seezunge./Paraplagusia japonica (Eig, Zool)/
 # Ver 2025-01-10T20:47:15Z nikolaus Stat-New >Verbesserung 
-舌鰨魚 舌鳎鱼 [she2 ta3 yu2] /Schwarze Seezunge (D, Zool); Bsp.: 箬鰨魚就是舌鰨魚 箬鳎鱼就是舌鳎鱼 -- Der 箬鳎鱼ruo4ta4yu2 ist dasselbe wie eine Seezunge./Paraplagusia japonica (S, Zool)/
+# 舌鰨魚 舌鳎鱼 [she2 ta3 yu2] /Schwarze Seezunge (D, Zool); Bsp.: 箬鰨魚就是舌鰨魚 箬鳎鱼就是舌鳎鱼 -- Der 箬鳎鱼ruo4ta4yu2 ist dasselbe wie eine Seezunge./Paraplagusia japonica (S, Zool)/
+# Ver 2026-12-01T12:20:59Z nikolaus Stat-New >Verbesserung 
+舌鰨魚 舌鳎鱼 [she2 ta3 yu2] /Schwarze Seezunge (S, Zool); Bsp.: 箬鰨魚就是舌鰨魚 箬鳎鱼就是舌鳎鱼 -- Der 箬鳎鱼ruo4ta4yu2 ist dasselbe wie eine Seezunge./Paraplagusia japonica (S, Zool)/
 
 # ID-g71sJ8I
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -499616,6 +499644,10 @@ UV幅射器 UV幅射器 [U V fu2 she4 qi4] /UV-Strahler (S, Tech)/
 # 負責的精神 负责的精神 [fu4 ze2 de5 jing1 shen2] /Verantwortungsbewusstsein (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 負責的精神 负责的精神 [fu4 ze2 de5 jing1 shen2] /Verantwortungsbewusstsein (S)/
+
+# ID-h02wZ1e
+# Ver 2026-12-01T10:40:49Z nikolaus Stat-New >Neu
+內帶 内带 [nei4 dai4] /Interniden (S, Geol)/
 
 # ID-h02xd8U
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -536312,7 +536344,9 @@ B級 B级 [B ji2] /B-Klasse (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 鬚鴷科 须鴷科 [xu1 lie4 ke1] /Bartvögel/
 # Ver 2020-06-02T20:12:47Z nikolaus Stat-New >Verbesserung 
-鬚鴷科 须鴷科 [xu1 lie4 ke1] /Bartvögel (S, Zool)/
+# 鬚鴷科 须鴷科 [xu1 lie4 ke1] /Bartvögel (S, Zool)/
+# Ver 2026-12-01T12:48:13Z nikolaus Stat-New >Verbesserung 
+鬚鴷科 须鴷科 [xu1 lie4 ke1] /Bartvögel (Tiergruppe) (S, Zool)/
 
 # ID-h54JS9a
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -611779,7 +611813,9 @@ X射線譜學 X射线谱学 [X she4 xian4 pu3 xue2] /Röntgenspektroskopie (S, P
 
 # ID-i59Co2D
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
-破傷風 破伤风 [po4 shang1 feng1] /Tetanus (S, Med)/
+# 破傷風 破伤风 [po4 shang1 feng1] /Tetanus (S, Med)/
+# Ver 2026-12-01T08:11:06Z nikolaus Stat-Verif >Verbesserung 
+破傷風 破伤风 [po4 shang1 feng1] /Tetanus, Wundstarrkrampf (S, Med)/
 
 # ID-i59Cx1m
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -673674,7 +673710,9 @@ X光照片 X光照片 [X guang1 zhao4 pian4] /Röntgenaufnahme (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 海軍 海军 [hai3 jun1] /Marine, Flotte (S)/
 # Ver 2020-05-26T15:18:45Z nikolaus Stat-New >Verbesserung 
-海軍 海军 [hai3 jun1] /Marine, Flotte (S, Mil)/
+# 海軍 海军 [hai3 jun1] /Marine, Flotte (S, Mil)/
+# Ver 2026-12-01T12:33:02Z nikolaus Stat-New >Verbesserung 
+海軍 海军 [hai3 jun1] /Marine, Seestreitkräfte (S, Mil)/
 
 # ID-j46cP1O
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -681011,6 +681049,10 @@ X光照片 X光照片 [X guang1 zhao4 pian4] /Röntgenaufnahme (S)/
 # 七千七百五十八 七千七百五十八 [qi1 qian1 qi1 bai3 wu3 shi2 ba1] /7758 (siebentausendsiebenhundertachtundfünfzig) (u.E.)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 七千七百五十八 七千七百五十八 [qi1 qian1 qi1 bai3 wu3 shi2 ba1] /7758 (siebentausendsiebenhundertachtundfünfzig)/
+
+# ID-j56lT1b
+# Ver 2026-12-01T12:59:25Z nikolaus Stat-New >Neu
+藍帶翠鳥 蓝带翠鸟 [lan2 dai4 cui4 niao3] /Brustband-Eisvogel (lat: Alcedo euryzona) (S, Zool)/
 
 # ID-j56me7t
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -740681,6 +740723,10 @@ DA轉換器 DA转换器 [D A zhuan3 huan4 qi4] /Digital-Analog-Wandler (S, Phys)
 # Ver 2021-02-17T08:51:56Z nikolaus Stat-New >Verbesserung
 盼 盼 [pan4] /annehmen, erwarten (V)/ersehnen, verlangen nach (V)/erhoffen (V)/
 
+# ID-k40Pi1m
+# Ver 2026-12-01T08:33:51Z 博安德 Stat-New >汉德熟语词典; ISBN: 978-7-5135-0127-9
+暴殄天物 暴殄天物 [bao4 tian3 tian1 wu4] /rücksichtslos mit den Gaben des Himmels umgehen 1. Lebewesen leichtsinnig töten 2. Lebensmittel vergeuden 3. Brauchbare Dinge ungenutzt vernichten/
+
 # ID-k40Po2L
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 而下 而下 [er2 xia4] /absteigend (u.E.)/
@@ -741846,7 +741892,9 @@ DA轉換器 DA转换器 [D A zhuan3 huan4 qi4] /Digital-Analog-Wandler (S, Phys)
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 海參 海参 [hai3 shen1] /Seegurke (S, Ess)/Seegurken Seewalzen (lat: Holothuroidea) (Eig, Bio)/
 # Ver 2025-04-07T15:41:52Z nikolaus Stat-New >Verbesserung 
-海參 海参 [hai3 shen1] /Seegurke (S, Ess)/Seegurken, Seewalzen (lat: Holothuroidea) (S, Bot)/
+# 海參 海参 [hai3 shen1] /Seegurke (S, Ess)/Seegurken, Seewalzen (lat: Holothuroidea) (S, Bot)/
+# Ver 2026-12-01T10:48:49Z nikolaus Stat-New >Verbesserung
+海參 海参 [hai3 shen1] /Seegurke (S, Zool)/Seegurken, Seewalzen (lat: Holothuroidea) (S, Zool)/
 
 # ID-k42zG2z
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -810244,6 +810292,10 @@ DVD驅動器 DVD驱动器 [D V D qu1 dong4 qi4] /DVD-Laufwerk (S, EDV)/
 # 北京週報 北京周报 [bei3 jing1 zhou1 bao4] /Beijing Review (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 北京週報 北京周报 [bei3 jing1 zhou1 bao4] /Beijing Review (S)/
+
+# ID-l38XA6P
+# Ver 2026-12-01T10:23:31Z nikolaus Stat-New >Neu
+歐烏鶇 欧乌鸫 [ou1 wu1 dong1] /Schwarzdrossel, Amsel (lat: Turdus merula) (S, Zool)/
 
 # ID-l38Yx1p
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -967206,7 +967258,9 @@ delta變種病毒 delta变种病毒 [bian4 zhong3 bing4 du2] /Delta Variante (B.
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 鮃 鲆 [ping2] /Seezunge (S, Bio)/
 # Ver 2020-02-10T21:59:10Z nikolaus Stat-New >Verbesserung
-鮃 鲆 [ping2] /Seezunge (S, Zool)/
+# 鮃 鲆 [ping2] /Seezunge (S, Zool)/
+# Ver 2026-12-01T12:26:25Z nikolaus Stat-New >Verbesserung 
+鮃 鲆 [ping2] /Plattfische (lat: Pleuronectoideo) (S, Zool)/
 
 # ID-n60GB1j
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -969700,7 +969754,9 @@ delta變種病毒 delta变种病毒 [bian4 zhong3 bing4 du2] /Delta Variante (B.
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 星星魚 星星鱼 [xing1 xing5 yu2] /Seestern (S)/
 # Ver 2020-02-15T14:53:21Z nikolaus Stat-New >Verbesserung
-星星魚 星星鱼 [xing1 xing5 yu2] /Seestern (S, Zool)/
+# 星星魚 星星鱼 [xing1 xing5 yu2] /Seestern (S, Zool)/
+# Ver 2026-12-01T12:12:33Z nikolaus Stat-New >Verbesserung 
+星星魚 星星鱼 [xing1 xing5 yu2] /Seestern (lat: Asteroidea) (S, Zool)/
 
 # ID-n64or4i
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -978341,7 +978397,9 @@ X光檢查 X光检查 [X guang1 jian3 cha2] /Durchleuchtung (S)/röntgen (V)/
 
 # ID-n76eF0F
 # Ver 2021-10-31T12:06:55Z nikolaus Stat-Verif 004>4000+ neue Einträge
-鰈 鲽 [die2] /Plattfisch, Flunder, Seezunge (S, Zool)/
+# 鰈 鲽 [die2] /Plattfisch, Flunder, Seezunge (S, Zool)/
+# Ver 2026-12-01T12:28:32Z nikolaus Stat-Verif >Verbesserung 
+鰈 鲽 [die2] /Plattfisch (Flunder, Seezunge) (S, Zool)/
 
 # ID-n76eH6s
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -984242,7 +984300,9 @@ X光檢查 X光检查 [X guang1 jian3 cha2] /Durchleuchtung (S)/röntgen (V)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 海鳥 海鸟 [hai3 niao3] /Meeresvogel/
 # Ver 2020-02-16T21:55:09Z nikolaus Stat-New >Verbesserung
-海鳥 海鸟 [hai3 niao3] /Meeresvogel (S, Zool)/
+# 海鳥 海鸟 [hai3 niao3] /Meeresvogel (S, Zool)/
+# Ver 2026-12-01T12:16:29Z nikolaus Stat-New >Verbesserung 
+海鳥 海鸟 [hai3 niao3] /Meeresvogel, Meeresvögel (S, Zool) /Seevogel, Seevögel (S, Zool)/
 
 # ID-n84vL3i
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -1002893,7 +1002953,9 @@ X射線天文學 X射线天文学 [X she4 xian4 tian1 wen2 xue2] /Röntgenastron
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 畫眉鳥 画眉鸟 [hua4 mei2 niao3] /Drossel (S)/
 # Ver 2020-02-14T16:35:09Z nikolaus Stat-New >Verbesserung
-畫眉鳥 画眉鸟 [hua4 mei2 niao3] /Drossel (S, Zool)/
+# 畫眉鳥 画眉鸟 [hua4 mei2 niao3] /Drossel (S, Zool)/
+# Ver 2026-12-01T10:27:41Z nikolaus Stat-New >Verbesserung
+畫眉鳥 画眉鸟 [hua4 mei2 niao3] /Augenbrauenhäherling (lat: Garrulax canorus) (S, Zool)/
 
 # ID-o11IT7h
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -1023179,6 +1023241,10 @@ DNA檢驗 DNA检验 [D N A jian3 yan4] /Gentest (S, Bio)/
 # 奪去 夺去 [duo2 qu4] /entziehen (u.E.) (V)/zerstören, wegnehmen (u.E.) (V)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 奪去 夺去 [duo2 qu4] /entziehen (V)/zerstören, wegnehmen (V)/
+
+# ID-o40hR6P
+# Ver 2026-12-01T13:03:38Z nikolaus Stat-New >Neu
+乳房外科 乳房外科 [ru3 fang2 wai4 ke1] /Brustchirurgie (S, Med)/
 
 # ID-o40iQ3L
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -1084142,7 +1084208,9 @@ X光機 X光机 [X guang1 ji1] /Röntgengerät (S)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 海拔 海拔 [hai3 ba2] /(Höhe) über dem Meeresspiegel (u.E.) (S, Geo)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-海拔 海拔 [hai3 ba2] /(Höhe) über dem Meeresspiegel (S, Geo)/
+# 海拔 海拔 [hai3 ba2] /(Höhe) über dem Meeresspiegel (S, Geo)/
+# Ver 2026-12-01T10:53:08Z nikolaus Stat-New >Verbesserung
+海拔 海拔 [hai3 ba2] /(Höhe) über dem Meeresspiegel, Seehöhe (S, Geo)/
 
 # ID-p26VN8c
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
