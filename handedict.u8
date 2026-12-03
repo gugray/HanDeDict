@@ -1,7 +1,7 @@
 ﻿# HanDeDict
 # Kollaborativ entwickeltes, freies chinesisch-deutsches Wörterbuch
 # Veröffentlicht von Gábor L Ugray
-# Datenstand: 2026-12-02T02:30:02Z
+# Datenstand: 2026-12-03T02:30:01Z
 #
 # Lizenz: CC-BY-SA 3.0
 # https://creativecommons.org/licenses/by-sa/3.0/deed.de
@@ -74339,6 +74339,12 @@ DE匯流排關閉 DE汇流排关闭 [D E hui4 liu2 pai2 guan1 bi4] /DE-Schiene g
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 開拓性工作 开拓性工作 [kai1 tuo4 xing4 gong1 zuo4] /Pionierarbeit (S)/
 
+# ID-b04hA9s
+# Ver 2026-12-02T12:20:05Z nikolaus Stat-New >Neu
+# 部分責任 部分责任 [bu4 fen1 ze2 ren4] /Teilschuld (S  Rechtsw)/
+# Ver 2026-12-02T16:28:34Z nikolaus Stat-New >Formatfehler
+部分責任 部分责任 [bu4 fen1 ze2 ren4] /Teilschuld (S, Rechtsw)/
+
 # ID-b04ia2x
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 徘徊 徘徊 [pai2 huai2] / schwanken (u.E.) (V)/fluktuieren (u.E.)/
@@ -83444,6 +83450,10 @@ IP地址 IP地址 [I P di4 zhi3] /IP-Adresse (S, EDV)/
 # ID-b17kf8m
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
 工作小組 工作小组 [gong1 zuo4 xiao3 zu3] /Arbeitsgruppe (S)/
+
+# ID-b17lc1s
+# Ver 2026-12-02T19:50:21Z nikolaus Stat-New >Neu
+直塞球 直塞球 [zhi2 sai1 qiu2] /Steilpass (S, Sport)/
 
 # ID-b17lq0r
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -98867,6 +98877,10 @@ X線 X线 [X xian4] /Röntgenstrahl, Röntgenstrahlung (S, Med)/
 # Ver 2022-03-26T20:52:34Z nikolaus Stat-New >Verbesserung
 他力 他力 [ta1 li4] /Andere Kraft, Kraft des Anderen (S, Buddh)/
 
+# ID-b39vs8p
+# Ver 2026-12-02T07:43:52Z nikolaus Stat-New >Neu
+胸腹裂 胸腹裂 [xiong1 fu4 lie4] /Thorakoabdominalschisis, Brustkorb-Bauch-Spalte,  Brustkorb-Bauchhöhlen-Spalte (S, Med)/
+
 # ID-b39vJ1N
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 嘩變 哗变 [hua2 bian4] /meutern (u.E.) (V)/
@@ -103182,6 +103196,10 @@ X線 X线 [X xian4] /Röntgenstrahl, Röntgenstrahlung (S, Med)/
 # 贏面 赢面 [ying2 mian4] /Erfolgsaussicht, Siegeschance (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 贏面 赢面 [ying2 mian4] /Erfolgsaussicht, Siegeschance (S)/
+
+# ID-b45tp4i
+# Ver 2026-12-02T12:15:30Z nikolaus Stat-New >Neu
+集體罪責 集体罪责 [ji2 ti3 zui4 ze2] /Kollektivschuld (S, Rechtsw)/
 
 # ID-b45tU1G
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
@@ -112139,7 +112157,9 @@ IP電話 IP电话 [I P dian4 hua4] /IP-Telefonie (Internet-Protokoll-Telefonie),
 
 # ID-b58Zp6U
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
-骨髓炎 骨髓炎 [gu3 sui3 yan2] /Osteomyelitis (Entzündung des Knochenmarks) (S, Med)/
+# 骨髓炎 骨髓炎 [gu3 sui3 yan2] /Osteomyelitis (Entzündung des Knochenmarks) (S, Med)/
+# Ver 2026-12-02T20:07:46Z nikolaus Stat-Verif >Verbesserung 
+骨髓炎 骨髓炎 [gu3 sui3 yan2] /Osteomyelitis (Entzündung des Knochenmarks), Knochenbrand (S, Med)/
 
 # ID-b58Zw6u
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -123319,7 +123339,11 @@ X光吸收光譜 X光吸收光谱 [X guang1 xi1 shou1 guang1 pu3] /Röntgenabsor
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 集團 集团 [ji2 tuan2] /Gruppe (u.E.) (S, Wirtsch)/Holding (u.E.) (S, Wirtsch)/Kollektiv, Gruppe, Clique (u.E.) (S)/Konzern (u.E.) (S, Wirtsch)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-集團 集团 [ji2 tuan2] /Gruppe (S, Wirtsch)/Holding (S, Wirtsch)/Kollektiv, Gruppe, Clique (S)/Konzern (S, Wirtsch)/
+# 集團 集团 [ji2 tuan2] /Gruppe (S, Wirtsch)/Holding (S, Wirtsch)/Kollektiv, Gruppe, Clique (S)/Konzern (S, Wirtsch)/
+# Ver 2026-12-02T12:18:04Z nikolaus Stat-New >Verbesserung 
+# 集團 集团 [ji2 tuan2] /Gruppe, Holding (S, Wirtsch)/Kollektiv, Gruppe, Clique (S,  Soz)/Konzern (S, Wirtsch)/
+# Ver 2026-12-02T16:29:47Z nikolaus Stat-New >Space
+集團 集团 [ji2 tuan2] /Gruppe, Holding (S, Wirtsch)/Kollektiv, Gruppe, Clique (S, Soz)/Konzern (S, Wirtsch)/
 
 # ID-b74Md1R
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -138708,6 +138732,10 @@ IT人才 IT人才 [I T ren2 cai2] /IT-Personal (S)/
 # 三千六百二十一 三千六百二十一 [san1 qian1 liu4 bai3 er4 shi2 yi1] /3621 (dreitausendsechshunderteinundzwanzig) (u.E.)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 三千六百二十一 三千六百二十一 [san1 qian1 liu4 bai3 er4 shi2 yi1] /3621 (dreitausendsechshunderteinundzwanzig)/
+
+# ID-b96ZP0f
+# Ver 2026-12-02T17:17:15Z nikolaus Stat-New >Neu
+外貿理論 外贸理论 [wai4 mao4 li3 lun4] /Außenhandelstheorie (S, Wirtsch)/
 
 # ID-b97am4Q
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -161963,6 +161991,10 @@ mm地面以上 mm地面以上 [m m di4 mian4 yi3 shang4] /mm Höhe über Boden (
 # 積污 积污 [ji1 wu1] /Schmutzstelle (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 積污 积污 [ji1 wu1] /Schmutzstelle (S)/
+
+# ID-c30ci1T
+# Ver 2026-12-02T11:11:40Z nikolaus Stat-New >Neu
+瑞士文理中學 瑞士文理中学 [rui4 shi4 wen2 li3 zhong1 xue2] /Schweizer Gymnasium, Maturitätsschule (S, Edu)/
 
 # ID-c30dC7H
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -191363,6 +191395,10 @@ y坐標 y坐标 [y zuo4 biao1] /y-Koordinate (S, Math)/
 # 沆瀣一氣 沆瀣一气 [hang4 xie4 yi1 qi4] /einander in die Hände spielen/gleich und gleich gesellt sich gern/mit jn. unter einer Decke stecken/
 # Ver 2020-07-16T12:43:06Z nikolaus Stat-New >Verbesserung 
 沆瀣一氣 沆瀣一气 [hang4 xie4 yi1 qi4] /einander in die Hände spielen (V)/gleich und gleich gesellt sich gern (Redew)/mit jmdn. unter einer Decke stecken (V)/
+
+# ID-c70YJ5B
+# Ver 2026-12-02T17:32:55Z nikolaus Stat-New >Neu
+阿拉伯集市 阿拉伯集市 [a1 la1 bo2 ji2 shi4] /arabischer Markt, Basar, Suk (S, Wirtsch)/
 
 # ID-c70Zz3m
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -258264,6 +258300,10 @@ US地產抵押危機 US地产抵押危机 [U S di4 chan3 di3 ya1 wei1 ji1] /US-H
 # 考裡鬆 考里松 [kao3 li3 song1] /Neuseeländischer Kauri-Baum (S)/
 # Ver 2025-04-13T08:50:41Z nikolaus Stat-New >Verbesserung 
 考裡鬆 考里松 [kao3 li3 song1] /Neuseeländischer Kauri-Baum (lat: Agathis australis) (S, Bot)/
+
+# ID-d65JW2o
+# Ver 2026-12-02T19:52:41Z nikolaus Stat-New >Neu
+滑雪通行證 滑雪通行证 [hua2 xue3 tong1 hang2 zheng4] /Skipass (S, Sport)/
 
 # ID-d65Kd5e
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -385824,7 +385864,9 @@ V形皮帶傳動 V形皮带传动 [V xing2 pi2 dai4 chuan2 dong4] /Keilriemenant
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 承租人 承租人 [cheng2 zu1 ren2] /Miete (u.E.) (S)/Mieter (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-承租人 承租人 [cheng2 zu1 ren2] /Miete (S)/Mieter (S)/
+# 承租人 承租人 [cheng2 zu1 ren2] /Miete (S)/Mieter (S)/
+# Ver 2026-12-02T16:46:25Z nikolaus Stat-New >Verbesserung 
+承租人 承租人 [cheng2 zu1 ren2] /Mieterin, Mieter (S)/
 
 # ID-f44cl3q
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -410383,7 +410425,9 @@ Ct機 Ct机 [C t ji1] /Computertomograph, CT (S, Med, Tech)/
 # Ver 2020-06-21T10:42:19Z nikolaus Stat-New >Verbesserung 
 # 高中生 高中生 [gao1 zhong1 sheng1] /Schüler der Oberstufe d. Mittelschule (高中的学生) (S, Edu)/
 # Ver 2022-02-28T08:46:44Z nikolaus Stat-New >Verbesserung
-高中生 高中生 [gao1 zhong1 sheng1] /Schüler der Oberstufe der Mittelschule (S, Edu)/
+# 高中生 高中生 [gao1 zhong1 sheng1] /Schüler der Oberstufe der Mittelschule (S, Edu)/
+# Ver 2026-12-02T11:34:27Z nikolaus Stat-New >Verbesserung 
+高中生 高中生 [gao1 zhong1 sheng1] /Schüler der Oberstufe (S, Edu)/Oberstufenschüler (S, Edu)/Primaner (alt) (S, Edu)/
 
 # ID-f78BL7O
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -422808,7 +422852,9 @@ A計劃 A计划 [A ji4 hua4] /Der Superfighter (Film)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 日本經濟 日本经济 [ri4 ben3 jing1 ji4] /Wirtschaft Japans (u.E.) (Wirtsch)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-日本經濟 日本经济 [ri4 ben3 jing1 ji4] /Wirtschaft Japans (Wirtsch)/
+# 日本經濟 日本经济 [ri4 ben3 jing1 ji4] /Wirtschaft Japans (Wirtsch)/
+# Ver 2026-12-02T17:23:14Z nikolaus Stat-New >Verbesserung 
+日本經濟 日本经济 [ri4 ben3 jing1 ji4] /Wirtschaft Japans (S, Wirtsch)/
 
 # ID-f96lF6I
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -425867,6 +425913,10 @@ DA匯流排斷開 DA汇流排断开 [D A hui4 liu2 pai2 duan4 kai1] /DA-Schiene 
 # 七千七百五十二 七千七百五十二 [qi1 qian1 qi1 bai3 wu3 shi2 er4] /7752 (siebentausendsiebenhundertzweiundfünfzig) (u.E.)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 七千七百五十二 七千七百五十二 [qi1 qian1 qi1 bai3 wu3 shi2 er4] /7752 (siebentausendsiebenhundertzweiundfünfzig)/
+
+# ID-g00eR9d
+# Ver 2026-12-02T20:57:40Z nikolaus Stat-New >Neu
+皮膚縫合釘 皮肤缝合钉 [pi2 fu1 feng4 he2 ding1] /Wundklammer, Hautklammer (S, Med)/
 
 # ID-g00fy1V
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -445988,7 +446038,9 @@ v形皮帶 V形皮带 [v xing2 pi2 dai4] /Keilriemen (S, Tech)/
 # Ver 2025-08-19T16:00:01Z nikolaus Stat-New >Verbesserung 
 # 參宿四 参宿四 [can1 xiu4 si4] /Beteigeuze (Eig, Astron)/
 # Ver 2026-12-01T09:47:49Z nikolaus Stat-New >Verbesserung 
-參宿四 参宿四 [can1 xiu4 si4] /Beteigeuze (Alpha Orionis) ( Eig, Astron)/
+# 參宿四 参宿四 [can1 xiu4 si4] /Beteigeuze (Alpha Orionis) ( Eig, Astron)/
+# Ver 2026-12-02T07:47:41Z nikolaus Stat-New >Formatfehler
+參宿四 参宿四 [can1 xiu4 si4] /Beteigeuze (Alpha Orionis) (Eig, Astron)/
 
 # ID-g28gX2d
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -456367,7 +456419,9 @@ H型印刷機組 H型印刷机组 [H xing2 yin4 shua4 ji1 zu3] /H-Druckwerk (S, 
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 照料人員 照料人员 [zhao4 liao4 ren2 yuan2] /Betreuer (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-照料人員 照料人员 [zhao4 liao4 ren2 yuan2] /Betreuer (S)/
+# 照料人員 照料人员 [zhao4 liao4 ren2 yuan2] /Betreuer (S)/
+# Ver 2026-12-02T11:25:06Z nikolaus Stat-New >Verbesserung 
+照料人員 照料人员 [zhao4 liao4 ren2 yuan2] /Betreuer, Helfer, Sekundant (S)/
 
 # ID-g42Me5c
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -515459,7 +515513,9 @@ B級 B级 [B ji2] /B-Klasse (S)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
 # 食蟻獸 食蚁兽 [shi2 yi3 shou4] /Ameisenbär (S, Bio)/
 # Ver 2020-02-24T13:43:27Z nikolaus Stat-Verif >Verbesserung
-食蟻獸 食蚁兽 [shi2 yi3 shou4] /Ameisenbär (S, Zool)/
+# 食蟻獸 食蚁兽 [shi2 yi3 shou4] /Ameisenbär (S, Zool)/
+# Ver 2026-12-02T11:42:43Z nikolaus Stat-Verif >Verbesserung 
+食蟻獸 食蚁兽 [shi2 yi3 shou4] /Ameisenbär (lat: Vermilingua) (S, Zool)/
 
 # ID-h25bQ5R
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -578282,6 +578338,10 @@ N乙酰神經氨酸 N乙酰神经氨酸 [N yi3 xian1 shen2 jing1 an1 suan1] /N-A
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 尋梁 寻梁 [xun2 liang2] /Xunliang (Eig, Fam)/
 
+# ID-i13zg1C
+# Ver 2026-12-02T20:00:21Z nikolaus Stat-New >Neu
+三葉形 三叶形 [san1 ye4 xing2] /Dreipass (S)/
+
 # ID-i13zt0t
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 移動通信 移动通信 [yi2 dong4 tong1 xin4] /Mobilkommunikation (u.E.) (S)/
@@ -592889,7 +592949,9 @@ Y染色體 Y染色体 [Y ran3 se4 ti3] /Y-Chromosom (S, Bio)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 高中女畢業生 高中女毕业生 [gao1 zhong1 nü3 bi4 ye4 sheng1] /Abiturientin (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-高中女畢業生 高中女毕业生 [gao1 zhong1 nü3 bi4 ye4 sheng1] /Abiturientin (S)/
+# 高中女畢業生 高中女毕业生 [gao1 zhong1 nü3 bi4 ye4 sheng1] /Abiturientin (S)/
+# Ver 2026-12-02T11:13:51Z nikolaus Stat-New >Verbesserung 
+高中女畢業生 高中女毕业生 [gao1 zhong1 nü3 bi4 ye4 sheng1] /Abiturientin (S, Edu)/
 
 # ID-i33JB5A
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -629213,6 +629275,10 @@ X線診斷學 X线诊断学 [X xian4 zhen3 duan4 xue2] /Röntgendiagnostik (S, M
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 運行可靠 运行可靠 [yun4 xing2 ke3 kao4] /betriebssicher (Adv)/
 
+# ID-i84vU6d
+# Ver 2026-12-02T16:48:46Z nikolaus Stat-New >Neu
+承租人保護 承租人保护 [cheng2 zu1 ren2 bao3 hu4] /Mieterschutz (S)/
+
 # ID-i84wj7Z
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 杜素式望遠鏡 杜素式望远镜 [du4 su4 shi4 wang4 yuan3 jing4] /Dobson-Teleskop (u.E.) (S)/
@@ -641320,6 +641386,10 @@ IT系統經紀師 IT系统经纪师 [I T xi4 tong3 jing1 ji4 shi1] /IT-Systemkau
 # 職業化 职业化 [zhi2 ye4 hua4] /Professionalisierung (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 職業化 职业化 [zhi2 ye4 hua4] /Professionalisierung (S)/
+
+# ID-j01uf5v
+# Ver 2026-12-02T16:40:44Z nikolaus Stat-New >Neu
+自己的過錯 自己的过错 [zi4 ji3 de5 guo4 cuo4] /Eigenverschulden (S, Rechtsw)/
 
 # ID-j01uR8T
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -656514,6 +656584,10 @@ V型腱鞘炎 V型腱鞘炎 [V xing2 jian4 qiao4 yan2] /V-Phlegmone (eitrische E
 # 最惠國待遇 最惠国待遇 [zui4 hui4 guo2 dai4 yu4] /Meistbegünstigung (S, Rechts, Wirtsch)/
 # Ver 2024-08-19T10:49:04Z nikolaus Stat-New >Format
 最惠國待遇 最惠国待遇 [zui4 hui4 guo2 dai4 yu4] /Meistbegünstigung (S, Rechtsw, Wirtsch)/
+
+# ID-j22li5c
+# Ver 2026-12-02T17:50:41Z nikolaus Stat-New >Neu
+搭橋手術 搭桥手术 [da1 qiao2 shou3 shu4] /Bypass (S, Med)/
 
 # ID-j22lC3W
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -682656,6 +682730,10 @@ X光照片 X光照片 [X guang1 zhao4 pian4] /Röntgenaufnahme (S)/
 # Ver 2020-09-14T13:55:56Z nikolaus Stat-New >Verbesserung 
 鼓形 鼓形 [gu3 xing2] /Bandquerprofil (S, Tech)/ballig (Adj)/Balligkeit (S, Tech)/trommelförmig (Adj)/
 
+# ID-j58vv1B
+# Ver 2026-12-02T19:53:16Z nikolaus Stat-New >Neu
+滑雪票 滑雪票 [hua2 xue3 piao4] /Skipass (S, Sport)/
+
 # ID-j58wC0v
 # Ver 2025-11-06T17:43:59Z nikolaus Stat-New >Neu
 # 茨威格 茨威格 [ci2 wei1 ge2] /Zweig (Eig  Fam)/
@@ -704278,6 +704356,10 @@ AD轉換器 AD转换器 [A D zhuan3 huan4 qi4] /AD-Wandler (S, Tech)/
 # 蘭考 兰考 [lan2 kao3] /Lankao (Ort in Henan) (u.E.) (Eig, Geo)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 蘭考 兰考 [lan2 kao3] /Lankao (Ort in Henan) (Eig, Geo)/
+
+# ID-j88zV0N
+# Ver 2026-12-02T19:46:16Z nikolaus Stat-New >Neu
+外交護照 外交护照 [wai4 jiao1 hu4 zhao4] /Diplomatenpass (S, Pol)/
 
 # ID-j88Ap8x
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -737966,7 +738048,9 @@ DA轉換器 DA转换器 [D A zhuan3 huan4 qi4] /Digital-Analog-Wandler (S, Phys)
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 德國高中畢業考試 德国高中毕业考试 [de2 guo2 gao1 zhong1 bi4 ye4 kao3 shi4] /Abiturprüfung, Reifeprüfung, Matura (通过考试后可直接上大学〕 (S, Philos)/
 # Ver 2021-10-26T08:23:51Z nikolaus Stat-New >Verbesserung 
-德國高中畢業考試 德国高中毕业考试 [de2 guo2 gao1 zhong1 bi4 ye4 kao3 shi4] /Abiturprüfung, Reifeprüfung, Matura (siehe: 通过考试后可直接上大学) (S, Edu)/
+# 德國高中畢業考試 德国高中毕业考试 [de2 guo2 gao1 zhong1 bi4 ye4 kao3 shi4] /Abiturprüfung, Reifeprüfung, Matura (siehe: 通过考试后可直接上大学) (S, Edu)/
+# Ver 2026-12-02T11:03:56Z nikolaus Stat-New >Verbesserung 
+德國高中畢業考試 德国高中毕业考试 [de2 guo2 gao1 zhong1 bi4 ye4 kao3 shi4] /Abiturprüfung, Reifeprüfung, Matura (siehe: 通过考试后可直接上大学) (S, Edu)/Maturität, Maturitätssprüfung  (zB. in Österreich,  Schweiz) (S, Edu)/
 
 # ID-k36KP7Z
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -742104,7 +742188,9 @@ DA轉換器 DA转换器 [D A zhuan3 huan4 qi4] /Digital-Analog-Wandler (S, Phys)
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 國債 国债 [guo2 zhai4] /Staatsverschuldung (u.E.) (S, Wirtsch)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-國債 国债 [guo2 zhai4] /Staatsverschuldung (S, Wirtsch)/
+# 國債 国债 [guo2 zhai4] /Staatsverschuldung (S, Wirtsch)/
+# Ver 2026-12-02T16:33:42Z nikolaus Stat-New >Verbesserung 
+國債 国债 [guo2 zhai4] /Staatsverschuldung, Staatsschulden (S, Wirtsch)/
 
 # ID-k42Sq7f
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -747017,6 +747103,10 @@ B大調 B大调 [B da4 diao4] /H-Dur (S, Mus)/
 # 荷蘭盾 荷兰盾 [he2 lan2 dun4] /Niederländischer Gulden/
 # Ver 2021-11-14T16:04:07Z nikolaus Stat-New >Verbesserung 
 荷蘭盾 荷兰盾 [he2 lan2 dun4] /Niederländischer Gulden (S, Wirtsch)/
+
+# ID-k50iO6b
+# Ver 2026-12-02T16:43:35Z nikolaus Stat-New >Verbesserung 
+拖欠的房租 拖欠的房租 [tuo1 qian4 de5 fang2 zu1] /Mitschulden, Mirtrückstand (S)/
 
 # ID-k50jd8d
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -789060,7 +789150,9 @@ U池 U池 [U chi2] /Halfpipe (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 伊斯蘭債券 伊斯兰债券 [yi1 si1 lan2 zhai4 quan4] /Islamische Anleihe/
 # Ver 2024-02-26T10:02:18Z nikolaus Stat-New >Verbesserung 
-伊斯蘭債券 伊斯兰债券 [yi1 si1 lan2 zhai4 quan4] /Islamische Anleihe, Sukuk (Wirtsch)/
+# 伊斯蘭債券 伊斯兰债券 [yi1 si1 lan2 zhai4 quan4] /Islamische Anleihe, Sukuk (Wirtsch)/
+# Ver 2026-12-02T17:26:48Z nikolaus Stat-New >Verbesserung 
+伊斯蘭債券 伊斯兰债券 [yi1 si1 lan2 zhai4 quan4] /Islamische Anleihen, Sukuk (S, Wirtsch)/
 
 # ID-l09oj2h
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -794975,6 +795067,10 @@ U池 U池 [U chi2] /Halfpipe (S)/
 # 傳遞了 传递了 [chuan2 di4 liao3] /weiterleiten (u.E.) (V)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 傳遞了 传递了 [chuan2 di4 liao3] /weiterleiten (V)/
+
+# ID-l17Sa7m
+# Ver 2026-12-02T20:09:20Z nikolaus Stat-New >Neu
+骨壞死 骨坏死 [gu3 huai4 si3] /Knochennekrose, Osteonekrose (S, Med)/
 
 # ID-l17Sc2F
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -961034,6 +961130,10 @@ B柱 B柱 [B zhu4] /B-Säule (S, Kfz)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 狩獵採集者 狩猎采集者 [shou4 lie4 cai3 ji2 zhe3] /Jäger und Sammler (S, Wirtsch)/
 
+# ID-n52py9D
+# Ver 2026-12-02T17:46:51Z nikolaus Stat-New >Neu
+阿爾卑斯山口 阿尔卑斯山口 [a1 er3 bei1 si1 shan1 kou3] /Alpenpass (S, Geo)/
+
 # ID-n52qj9d
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 不變形 不变形 [bu4 bian4 xing2] /unverformt, biegesteif (u.E.) (Adj)/
@@ -969213,6 +969313,10 @@ delta變種病毒 delta变种病毒 [bian4 zhong3 bing4 du2] /Delta Variante (B.
 # 郞世寧 郎世宁 [lang2 shi4 ning2] /Giuseppe Castiglione (u.E.) (Eig, Pers, 1688 - 1766)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 郞世寧 郎世宁 [lang2 shi4 ning2] /Giuseppe Castiglione (Eig, Pers, 1688 - 1766)/
+
+# ID-n63wF2V
+# Ver 2026-12-02T19:48:16Z nikolaus Stat-New >Neu
+傳球失誤 传球失误 [chuan2 qiu2 shi1 wu4] /Fehlpass (S, Sport)/
 
 # ID-n63xr1a
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
@@ -995752,7 +995856,9 @@ DA匯流排閉合 DA汇流排闭合 [D A hui4 liu2 pai2 bi4 he2] /DA-Schiene ges
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 集體 集体 [ji2 ti3] /Kollektiv (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-集體 集体 [ji2 ti3] /Kollektiv (S)/
+# 集體 集体 [ji2 ti3] /Kollektiv (S)/
+# Ver 2026-12-02T12:17:19Z nikolaus Stat-New >Verbesserung 
+集體 集体 [ji2 ti3] /Kollektiv (S, Soz)/
 
 # ID-o00QT1H
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -1004301,7 +1004407,9 @@ X射線天文學 X射线天文学 [X she4 xian4 tian1 wen2 xue2] /Röntgenastron
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 貿易順差 贸易顺差 [mao4 yi4 shun4 cha1] /Handelsüberschuss, aktive Handelsbilanz (u.E.) (S, Wirtsch)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-貿易順差 贸易顺差 [mao4 yi4 shun4 cha1] /Handelsüberschuss, aktive Handelsbilanz (S, Wirtsch)/
+# 貿易順差 贸易顺差 [mao4 yi4 shun4 cha1] /Handelsüberschuss, aktive Handelsbilanz (S, Wirtsch)/
+# Ver 2026-12-02T17:14:29Z nikolaus Stat-New >Verbesserung 
+貿易順差 贸易顺差 [mao4 yi4 shun4 cha1] /Handelsüberschuss, aktive Handelsbilanz (S, Wirtsch)/Exportüberschuss, Außenhandelsüberschuss (S, Wirtsch)/
 
 # ID-o13Fl8g
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
