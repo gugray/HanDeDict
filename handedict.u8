@@ -1,7 +1,7 @@
 ﻿# HanDeDict
 # Kollaborativ entwickeltes, freies chinesisch-deutsches Wörterbuch
 # Veröffentlicht von Gábor L Ugray
-# Datenstand: 2026-12-03T02:30:01Z
+# Datenstand: 2026-12-04T02:30:01Z
 #
 # Lizenz: CC-BY-SA 3.0
 # https://creativecommons.org/licenses/by-sa/3.0/deed.de
@@ -43905,6 +43905,10 @@ EDV輔助的 EDV辅助的 [E D V fu3 zhu4 de5] /EDV-gestützt (Adj)/
 # Ver 2026-07-31T08:10:11Z nikolaus Stat-New >Verbesserung
 西安市 西安市 [xi1 an1 shi4] /Xian, Xi'an (Hauptstadt der Provinz Shaanxi) (Geo)/Si’an, Hsi-An, Sianfu (ältere Namen der Stadt Xi'an) (Geo, Gesch)/
 
+# ID-a60QV3B
+# Ver 2026-12-03T14:12:14Z nikolaus Stat-New >Neu
+次擺線 次摆线 [ci4 bai3 xian4] /Trochoide, sekundäre Zykloide (S, Math)/
+
 # ID-a60RK7W
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 一個人 一个人 [yi2 ge4 ren2] /jemand (u.E.)/Aggregat (u.E.) (S)/jemands (u.E.) (Pron)/alleine (u.E.)/
@@ -55902,7 +55906,9 @@ U盤 U盘 [U pan2] /Memory stick (S, EDV)/USB-Stick (S, EDV)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 俄羅斯輪盤 俄罗斯轮盘 [e2 luo2 si1 lun2 pan2] /Russisches Roulette (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-俄羅斯輪盤 俄罗斯轮盘 [e2 luo2 si1 lun2 pan2] /Russisches Roulette (S)/
+# 俄羅斯輪盤 俄罗斯轮盘 [e2 luo2 si1 lun2 pan2] /Russisches Roulette (S)/
+# Ver 2026-12-03T21:20:21Z nikolaus Stat-New >Verbesserung 
+俄羅斯輪盤 俄罗斯轮盘 [e2 luo2 si1 lun2 pan2] /Russisches Roulette (S, Spiel)/
 
 # ID-a78pD2R
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -98879,7 +98885,9 @@ X線 X线 [X xian4] /Röntgenstrahl, Röntgenstrahlung (S, Med)/
 
 # ID-b39vs8p
 # Ver 2026-12-02T07:43:52Z nikolaus Stat-New >Neu
-胸腹裂 胸腹裂 [xiong1 fu4 lie4] /Thorakoabdominalschisis, Brustkorb-Bauch-Spalte,  Brustkorb-Bauchhöhlen-Spalte (S, Med)/
+# 胸腹裂 胸腹裂 [xiong1 fu4 lie4] /Thorakoabdominalschisis, Brustkorb-Bauch-Spalte,  Brustkorb-Bauchhöhlen-Spalte (S, Med)/
+# Ver 2026-12-03T07:28:41Z nikolaus Stat-New >SpaceX
+胸腹裂 胸腹裂 [xiong1 fu4 lie4] /Thorakoabdominalschisis, Brustkorb-Bauch-Spalte, Brustkorb-Bauchhöhlen-Spalte (S, Med)/
 
 # ID-b39vJ1N
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -247836,7 +247844,9 @@ X射線斷層掃描儀 X射线断层扫描仪 [X she4 xian4 duan4 ceng2 sao4 mia
 
 # ID-d50Xn9h
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
-輪盤賭 轮盘赌 [lun2 pan2 du3] /Roulette (S)/
+# 輪盤賭 轮盘赌 [lun2 pan2 du3] /Roulette (S)/
+# Ver 2026-12-03T21:18:29Z nikolaus Stat-Verif >Verbesserung 
+輪盤賭 轮盘赌 [lun2 pan2 du3] /Roulette (S, Spiel)/
 
 # ID-d50Yh8y
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -264199,7 +264209,9 @@ US地產抵押危機 US地产抵押危机 [U S di4 chan3 di3 ya1 wei1 ji1] /US-H
 # Ver 2024-01-08T18:44:44Z nikolaus Stat-New >Verbesserung 
 # 牛蒡 牛蒡 [niu2 bang4] /Kletten (S, Bio)/
 # Ver 2025-04-11T20:31:45Z nikolaus Stat-New >Verbesserung 
-牛蒡 牛蒡 [niu2 bang4] /Kletten (lat: Arctium) (S, Bot)/
+# 牛蒡 牛蒡 [niu2 bang4] /Kletten (lat: Arctium) (S, Bot)/
+# Ver 2026-12-03T21:38:49Z nikolaus Stat-New >Verbesserung 
+牛蒡 牛蒡 [niu2 bang4] /Klette (lat: Arctium) (S, Bot)/
 
 # ID-d74fp1H
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -355939,7 +355951,9 @@ A柱 A柱 [A zhu4] /A-Säule (S, Kfz)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 修車廠 修车厂 [xiu1 che1 chang3] /Autoreperaturwerkstatt (S)/
 # Ver 2025-09-05T10:35:12Z nikolaus Stat-New >Fehler
-修車廠 修车厂 [xiu1 che1 chang3] /Autoreparaturwerkstatt (S, Kfz)/
+# 修車廠 修车厂 [xiu1 che1 chang3] /Autoreparaturwerkstatt (S, Kfz)/
+# Ver 2026-12-03T08:13:14Z nikolaus Stat-New >Verbesserung 
+修車廠 修车厂 [xiu1 che1 chang3] /Autoreparaturwerkstatt, Autowerkstatt, (S, Kfz)/
 
 # ID-f01YI6M
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -398276,7 +398290,9 @@ X光散射 X光散射 [X guang1 san4 she4] /Röntgenbeugung, Röntgenstreuung (S
 # Ver 2026-01-28T22:27:11Z nikolaus Stat-New >Verbesserung 
 # 副本 副本 [fu4 ben3] /Kopie, Duplikat (S)/Zweitschrift,  Durchschrift (S)/
 # Ver 2026-01-30T07:08:06Z nikolaus Stat-New >Space
-副本 副本 [fu4 ben3] /Kopie, Duplikat (S)/Zweitschrift, Durchschrift (S)/
+# 副本 副本 [fu4 ben3] /Kopie, Duplikat (S)/Zweitschrift, Durchschrift (S)/
+# Ver 2026-12-03T21:33:31Z nikolaus Stat-New >Verbesserung 
+副本 副本 [fu4 ben3] /Kopie, Duplikat (S)/Duoblette, Dublette (S)/Zweitschrift, Durchschrift (S)/
 
 # ID-f61Hl8M
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -407885,7 +407901,9 @@ Ct機 Ct机 [C t ji1] /Computertomograph, CT (S, Med, Tech)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 修车房 修车房 [xiu1 che1 fang2] /Werkstatt, KfZ-Werkstatt/
 # Ver 2023-11-11T08:47:50Z nikolaus Stat-New >Verbesserung 
-修车房 修车房 [xiu1 che1 fang2] /Werkstatt, KfZ-Werkstatt (S, Kfz)/
+# 修车房 修车房 [xiu1 che1 fang2] /Werkstatt, KfZ-Werkstatt (S, Kfz)/
+# Ver 2026-12-03T08:14:06Z nikolaus Stat-New >Erweiterung 
+修车房 修车房 [xiu1 che1 fang2] /Werkstatt, KfZ-Werkstatt, Autowerkstatt (S, Kfz)/
 
 # ID-f75fl6c
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -466168,7 +466186,9 @@ H型印刷機組 H型印刷机组 [H xing2 yin4 shua4 ji1 zu3] /H-Druckwerk (S, 
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 複印本 复印本 [fu4 yin4 ben3] /Abdruck, Kopie/Abdruck (S)/
 # Ver 2021-12-30T13:43:03Z nikolaus Stat-New >Wortart
-複印本 复印本 [fu4 yin4 ben3] /Abdruck, Kopie (S)/
+# 複印本 复印本 [fu4 yin4 ben3] /Abdruck, Kopie (S)/
+# Ver 2026-12-03T21:35:00Z nikolaus Stat-New >Verbesserung 
+複印本 复印本 [fu4 yin4 ben3] /Abdruck, Kopie (S, Druckw)/
 
 # ID-g55TU4x
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -504045,6 +504065,12 @@ UV幅射器 UV幅射器 [U V fu2 she4 qi4] /UV-Strahler (S, Tech)/
 # 直接加網 直接加网 [zhi2 jie1 jia1 wang3] /Direktrasterung (S)/
 # Ver 2025-10-28T09:51:45Z nikolaus Stat-New >Verbesserung
 直接加網 直接加网 [zhi2 jie1 jia1 wang3] /Direktrasterung (S, Druckw)/
+
+# ID-h08rT9x
+# Ver 2026-12-03T08:06:22Z nikolaus Stat-New >Neu
+# 木工坊 木工坊 [mu4 gong1 fang1] /Schreinerei, Holzwerkstatt (S)/
+# Ver 2026-12-03T08:07:56Z nikolaus Stat-New >Erweiterung
+木工坊 木工坊 [mu4 gong1 fang1] /Schreinerei, Schreinerwerkstatt, Holzwerkstatt (S)/
 
 # ID-h08sl3M
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -550695,6 +550721,10 @@ DE匯流排拉緊 DE汇流排拉紧 [D E hui4 liu2 pai2 la1 jin3] /DE-Schiene ge
 # ID-h74xc5b
 # Ver 2021-10-31T12:06:55Z nikolaus Stat-Verif 004>4000+ neue Einträge
 鄄 鄄 [juan4] /(Name eines Kreises in Shandong) (Geo)/
+
+# ID-h74xu6n
+# Ver 2026-12-03T14:14:28Z nikolaus Stat-New >Neu
+一般旋輪線 一般旋轮线 [yi1 ban1 xuan2 lun2 xian4] /Rollkurve, Roulette (S, Math)/
 
 # ID-h74xB9y
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -631956,6 +631986,10 @@ T形頭 T形头 [T xing2 tou2] /Hammerkopf (S)/
 # 拔高 拔高 [ba2 gao1] /herausheben (u.E.) (V)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 拔高 拔高 [ba2 gao1] /herausheben (V)/
+
+# ID-i88fO5W
+# Ver 2026-12-03T08:21:13Z nikolaus Stat-New >Neu
+修船廠 修船厂 [xiu1 chuan2 chang3] /Bootswerkstatt, Schiffswerkstatt (S, Naut)/
 
 # ID-i88gn6M
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -738050,7 +738084,11 @@ DA轉換器 DA转换器 [D A zhuan3 huan4 qi4] /Digital-Analog-Wandler (S, Phys)
 # Ver 2021-10-26T08:23:51Z nikolaus Stat-New >Verbesserung 
 # 德國高中畢業考試 德国高中毕业考试 [de2 guo2 gao1 zhong1 bi4 ye4 kao3 shi4] /Abiturprüfung, Reifeprüfung, Matura (siehe: 通过考试后可直接上大学) (S, Edu)/
 # Ver 2026-12-02T11:03:56Z nikolaus Stat-New >Verbesserung 
-德國高中畢業考試 德国高中毕业考试 [de2 guo2 gao1 zhong1 bi4 ye4 kao3 shi4] /Abiturprüfung, Reifeprüfung, Matura (siehe: 通过考试后可直接上大学) (S, Edu)/Maturität, Maturitätssprüfung  (zB. in Österreich,  Schweiz) (S, Edu)/
+# 德國高中畢業考試 德国高中毕业考试 [de2 guo2 gao1 zhong1 bi4 ye4 kao3 shi4] /Abiturprüfung, Reifeprüfung, Matura (siehe: 通过考试后可直接上大学) (S, Edu)/Maturität, Maturitätssprüfung  (zB. in Österreich,  Schweiz) (S, Edu)/
+# Ver 2026-12-03T07:18:26Z nikolaus Stat-New >Verbesserung
+# 德國高中畢業考試 德国高中毕业考试 [de2 guo2 gao1 zhong1 bi4 ye4 kao3 shi4] /Abiturprüfung, Reifeprüfung, Matura (siehe: 通过考试后可直接上大学) (S, Edu)/Maturität, Maturitätsprüfung  (zB. in Österreich,  Schweiz) (S, Edu)/
+# Ver 2026-12-03T07:29:45Z nikolaus Stat-New >SpaceX
+德國高中畢業考試 德国高中毕业考试 [de2 guo2 gao1 zhong1 bi4 ye4 kao3 shi4] /Abiturprüfung, Reifeprüfung, Matura (siehe: 通过考试后可直接上大学) (S, Edu)/Maturität, Maturitätsprüfung (zB. in Österreich,  Schweiz) (S, Edu)/
 
 # ID-k36KP7Z
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -747106,7 +747144,9 @@ B大調 B大调 [B da4 diao4] /H-Dur (S, Mus)/
 
 # ID-k50iO6b
 # Ver 2026-12-02T16:43:35Z nikolaus Stat-New >Verbesserung 
-拖欠的房租 拖欠的房租 [tuo1 qian4 de5 fang2 zu1] /Mitschulden, Mirtrückstand (S)/
+# 拖欠的房租 拖欠的房租 [tuo1 qian4 de5 fang2 zu1] /Mitschulden, Mirtrückstand (S)/
+# Ver 2026-12-03T07:19:43Z nikolaus Stat-New >Verbesserung
+拖欠的房租 拖欠的房租 [tuo1 qian4 de5 fang2 zu1] /Mietschulden, Mietrückstand (S)/
 
 # ID-k50jd8d
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -965519,6 +965559,10 @@ delta變種病毒 delta变种病毒 [bian4 zhong3 bing4 du2] /Delta Variante (B.
 # 石油輸出國家組織 石油输出国家组织 [shi2 you2 shu1 chu1 guo2 jia1 zu3 zhi1] /OPEC/
 # Ver 2021-11-01T22:53:20Z nikolaus Stat-New >Verbesserung 
 石油輸出國家組織 石油输出国家组织 [shi2 you2 shu1 chu1 guo2 jia1 zu3 zhi1] /OPEC (Org, Pol)/
+
+# ID-n57Zy8O
+# Ver 2026-12-03T21:40:55Z nikolaus Stat-New >Neu
+牛蒡屬 牛蒡属 [niu2 bang4 shu3] /Kletten (lat: Arctium) (S, Bot)/
 
 # ID-n57ZE3p
 # Ver 2022-11-14T12:53:26Z nikolaus Stat-New >Neu Mathematik
