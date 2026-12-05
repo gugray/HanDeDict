@@ -1,7 +1,7 @@
 ﻿# HanDeDict
 # Kollaborativ entwickeltes, freies chinesisch-deutsches Wörterbuch
 # Veröffentlicht von Gábor L Ugray
-# Datenstand: 2026-12-04T02:30:01Z
+# Datenstand: 2026-12-05T02:30:01Z
 #
 # Lizenz: CC-BY-SA 3.0
 # https://creativecommons.org/licenses/by-sa/3.0/deed.de
@@ -3779,6 +3779,10 @@
 # 相戀 相恋 [xiang1 lian4] /einander lieben (u.E.) (V)/sich in einander verlieben (u.E.) (V)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 相戀 相恋 [xiang1 lian4] /einander lieben (V)/sich in einander verlieben (V)/
+
+# ID-a05kd6g
+# Ver 2026-12-04T16:56:18Z nikolaus Stat-New >Neu
+毛蕊花屬 毛蕊花属 [mao2 rui3 hua1 shu3] /Königskerzen (lat: Verbascum) (S, Bot)/
 
 # ID-a05kk0c
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -15980,6 +15984,10 @@ PC機 PC机 [P C ji1] /PC (S)/
 # 保地花高 保地花高 [bao3 de5 hua1 gao1] /Botafogo de Futebol e Regatas (Org, Sport)/
 # Ver 2024-07-20T13:02:44Z nikolaus Stat-New >Vereinheitlichung
 保地花高 保地花高 [bao3 de5 hua1 gao1] /Botafogo de Futebol e Regatas (Sport, Org)/
+
+# ID-a22cc9o
+# Ver 2026-12-04T15:26:37Z nikolaus Stat-New >Neu
+萊維埰 莱维采 [lai2 wei2 cai3] /Levice (Stadt in der Slowakei) (Geo)/
 
 # ID-a22ck6X
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -37573,6 +37581,10 @@ xy平面 xy平面 [xy ping2 mian4] /xy-Ebene (S, Math)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 丁鈉橡膠 丁钠橡胶 [ding1 na4 xiang4 jiao1] /Bunakautschuk (S)/
 
+# ID-a52ar2m
+# Ver 2026-12-04T20:08:07Z nikolaus Stat-New >Neu
+船外機 船外机 [chuan2 wai4 ji1] /Außenbordmotor (S, Tech)/
+
 # ID-a52aF2A
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 寸行 寸行 [cun4 xing2] /Tippbetrieb (u.E.) (S)/
@@ -49258,6 +49270,10 @@ U盤 U盘 [U pan2] /Memory stick (S, EDV)/USB-Stick (S, EDV)/
 # 7月11日 7月11日 [7 yue4 1 1 ri4] /11. Juli/
 # Ver 2023-11-15T16:24:39Z nikolaus Stat-Verif >Verbesserung 
 7月11日 7月11日 [7 yue4 1 1 ri4] /11. Juli (temp)/
+
+# ID-a68DC5c
+# Ver 2026-12-04T12:34:42Z nikolaus Stat-New >Neu
+帝國時期 帝国时期 [di4 guo2 shi2 qi1] /Kaiserzeit (S, Gesch)/
 
 # ID-a68Ec6f
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -106387,7 +106403,9 @@ AA制 AA制 [A A zhi4] /Jeder zahlt für sich selbst (Redew)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 耕地面積 耕地面积 [geng1 di4 mian4 ji5] /Ackerfläche (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-耕地面積 耕地面积 [geng1 di4 mian4 ji5] /Ackerfläche (S)/
+# 耕地面積 耕地面积 [geng1 di4 mian4 ji5] /Ackerfläche (S)/
+# Ver 2026-12-04T20:46:02Z nikolaus Stat-New >Verbesserung 
+耕地面積 耕地面积 [geng1 di4 mian4 ji5] /Ackerfläche (S, Agrar)/
 
 # ID-b50eE0E
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -117409,7 +117427,9 @@ IP電話 IP电话 [I P dian4 hua4] /IP-Telefonie (Internet-Protokoll-Telefonie),
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 核材料 核材料 [he2 cai2 liao4] /nukleares spaltbares Material (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-核材料 核材料 [he2 cai2 liao4] /nukleares spaltbares Material (S)/
+# 核材料 核材料 [he2 cai2 liao4] /nukleares spaltbares Material (S)/
+# Ver 2026-12-04T17:47:59Z nikolaus Stat-New >Verbesserung 
+核材料 核材料 [he2 cai2 liao4] /nukleares spaltbares Material (S, Phys)/
 
 # ID-b66tK9c
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -121477,7 +121497,9 @@ X光吸收光譜 X光吸收光谱 [X guang1 xi1 shou1 guang1 pu3] /Röntgenabsor
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 壓簧 压簧 [ya1 huang2] /Druckfeder (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-壓簧 压簧 [ya1 huang2] /Druckfeder (S)/
+# 壓簧 压簧 [ya1 huang2] /Druckfeder (S)/
+# Ver 2026-12-04T20:30:38Z nikolaus Stat-New >Verbesserung 
+壓簧 压簧 [ya1 huang2] /Druckfeder (S, Tech)/
 
 # ID-b72ec6e
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -149187,6 +149209,10 @@ SVD狙擊步槍 SVD狙击步枪 [S V D ju1 ji1 bu4 qiang1] /Dragunov (Mil)/SVD D
 # Ver 2021-12-15T10:33:15Z SciencePark Stat-New >zus. Begriff
 外後視鏡 外后视镜 [wai4 hou4 shi4 jing4] /Seitenspiegel, Außenspiegel (S)/
 
+# ID-c11VS8u
+# Ver 2026-12-04T16:24:11Z nikolaus Stat-New >Neu
+橙蓋鵝膏菌 橙盖鹅膏菌 [cheng2 gai4 e2 gao1 jun1] /Kaiserpilz, Kaiserling (lat: Amanita caesarea) (S, Bot)/
+
 # ID-c11WV7q
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 皇蛾 皇蛾 [huang2 e2] /Atlasspinner  (Nachtfalter) (u.E.) (S)/
@@ -154153,6 +154179,10 @@ B級片 B级片 [B ji2 pian4] /B-Movie (Film)/
 # 管理步驟 管理步骤 [guan3 li3 bu4 zou4] /Verwaltungsverfahren (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 管理步驟 管理步骤 [guan3 li3 bu4 zou4] /Verwaltungsverfahren (S)/
+
+# ID-c18La4u
+# Ver 2026-12-04T18:01:30Z nikolaus Stat-New >Neu
+邊后衛 边后卫 [bian1 hou4 wei4] /Außenverteidiger, Außenverteidigerin (S, Sport)/
 
 # ID-c18Ls8I
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -162579,6 +162609,10 @@ mm地面以上 mm地面以上 [m m di4 mian4 yi3 shang4] /mm Höhe über Boden (
 # 鳥足豆 鸟足豆 [niao3 zu2 dou4] /Serradella (S, Bio)/
 # Ver 2025-04-24T07:34:24Z nikolaus Stat-New >Verbesserung 
 鳥足豆 鸟足豆 [niao3 zu2 dou4] /Serradella (lat: Ornithopus sativus) (S, Bot)/
+
+# ID-c30Ku0F
+# Ver 2026-12-04T20:39:20Z nikolaus Stat-New >Neu
+屋麵麵積 屋面面积 [wu1 mian4 mian4 ji1] /Dachfläche (S, Arch)/
 
 # ID-c30Mv8V
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -176256,7 +176290,9 @@ y坐標 y坐标 [y zuo4 biao1] /y-Koordinate (S, Math)/
 
 # ID-c49XS6S
 # Ver 2019-12-24T14:49:08Z nikolaus Stat-New >Wikipedia
-德國外交部 德国外交部 [de2 guo2 wai4 jiao1 bu4] /Deutsches Auswärtiges Amt (S, Pol)/Außenministerium der Bundesrepublik Deutschland (S)/
+# 德國外交部 德国外交部 [de2 guo2 wai4 jiao1 bu4] /Deutsches Auswärtiges Amt (S, Pol)/Außenministerium der Bundesrepublik Deutschland (S)/
+# Ver 2026-12-04T20:04:33Z nikolaus Stat-New >Verbesserung 
+德國外交部 德国外交部 [de2 guo2 wai4 jiao1 bu4] /Deutsches Auswärtiges Amt, Außenamt (S, Pol)/Außenministerium der Bundesrepublik Deutschland (S)/
 
 # ID-c49Ye3z
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
@@ -181657,7 +181693,9 @@ y坐標 y坐标 [y zuo4 biao1] /y-Koordinate (S, Math)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 壓力彈簧 压力弹簧 [ya1 li4 dan4 huang2] /Druckfeder (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-壓力彈簧 压力弹簧 [ya1 li4 dan4 huang2] /Druckfeder (S)/
+# 壓力彈簧 压力弹簧 [ya1 li4 dan4 huang2] /Druckfeder (S)/
+# Ver 2026-12-04T20:31:07Z nikolaus Stat-New >Verbesserung 
+壓力彈簧 压力弹簧 [ya1 li4 dan4 huang2] /Druckfeder (S, Tech)/
 
 # ID-c57yp7K
 # Ver 2021-10-31T12:06:55Z nikolaus Stat-Verif 004>4000+ neue Einträge
@@ -225929,6 +225967,10 @@ C柱 C柱 [C zhu4] /C-Säule (S, Kfz)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 股份資本 股份资本 [gu3 fen4 zi1 ben3] /Aktienkapital (S)/
 
+# ID-d20eA6u
+# Ver 2026-12-04T17:49:54Z nikolaus Stat-New >Neu
+可裂變性 可裂变性 [ke3 lie4 bian4 xing4] /Spaltbarkeit  (S, Phys)/
+
 # ID-d20fQ0T
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 絕跡 绝迹 [jue2 ji4] /ausgerottet sein (u.E.) (V)/aussterben, verschwinden (u.E.) (V)/
@@ -242362,6 +242404,10 @@ X射線斷層掃描儀 X射线断层扫描仪 [X she4 xian4 duan4 ceng2 sao4 mia
 # 印度犀牛 印度犀牛 [yin4 du4 xi1 niu2] /Panzernashorn (lat: Rhinoceros unicornis) (Eig, Zool)/
 # Ver 2025-01-17T13:46:34Z nikolaus Stat-Verif >Verbesserung 
 印度犀牛 印度犀牛 [yin4 du4 xi1 niu2] /Panzernashorn (lat: Rhinoceros unicornis) (S, Zool)/
+
+# ID-d43SZ0a
+# Ver 2026-12-04T16:52:25Z nikolaus Stat-New >Neu
+斑頭翡翠 斑头翡翠 [ban1 tou2 fei3 cui4] /Prinzenliest, Königsliest (lat: Actenoides princeps) (S, Zool)/
 
 # ID-d43TZ0l
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -276833,7 +276879,9 @@ n階行列式 n阶行列式 [n jie1 hang2 lie4 shi4] /Determinante der Ordnung n
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 皇室 皇室 [huang2 shi4] /kaiserliche Familie (u.E.) (S)/königliche Familie (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-皇室 皇室 [huang2 shi4] /kaiserliche Familie (S)/königliche Familie (S)/
+# 皇室 皇室 [huang2 shi4] /kaiserliche Familie (S)/königliche Familie (S)/
+# Ver 2026-12-04T12:39:33Z nikolaus Stat-New >Verbesserung 
+皇室 皇室 [huang2 shi4] /kaiserliche Familie, königliche Familie (S, Gesch)/Kaiserhaus (S, Gesch)/
 
 # ID-d91ko9Z
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -292341,6 +292389,10 @@ n階行列式 n阶行列式 [n jie1 hang2 lie4 shi4] /Determinante der Ordnung n
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 葡萄酒杯 葡萄酒杯 [pu2 tao2 jiu3 bei1] /Weinglas (S)/
 
+# ID-e12PG1A
+# Ver 2026-12-04T18:03:46Z nikolaus Stat-New >Neu
+邊鋒 边锋 [bian1 feng1] /Außenstürmer, Außenstürmerin (S, Sport)/
+
 # ID-e12PN5Z
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 升運器 升运器 [sheng1 yun4 qi4] /Aufzug, Elevator (u.E.) (S, Tech)/
@@ -297059,6 +297111,10 @@ GOOGLE的容量為1G的郵箱 GOOGLE的容量为1G的邮箱 [G O O G L E de5 ron
 # 戈特霍爾德埃伕萊姆萊辛 戈特霍尔德埃夫莱姆莱辛 [ge1 te4 huo4 er3 de2 ai1 fu1 lai2 mu3 lai2 xin1] /Gotthold Ephraim Lessing (Eig, Pers, 1729 - 1781)/
 # Ver 2024-09-04T15:24:32Z nikolaus Stat-New >Verbesserung 
 戈特霍爾德埃伕萊姆萊辛 戈特霍尔德埃夫莱姆莱辛 [ge1 te4 huo4 er3 de2 ai1 fu1 lai2 mu3 lai2 xin1] /Gotthold Ephraim Lessing (dt. Dichter der Aufklärung) (Eig, Pers, 1729-1781)/
+
+# ID-e19tx2Y
+# Ver 2026-12-04T20:35:32Z nikolaus Stat-New >Neu
+外錶麵 外表面 [wai4 biao3 mian4] /Außenfläche (S, Math)/
 
 # ID-e19tC9J
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -310958,6 +311014,10 @@ GOOGLE的容量為1G的郵箱 GOOGLE的容量为1G的邮箱 [G O O G L E de5 ron
 # ID-e39jf2u
 # Ver 2025-11-20T18:11:01Z nikolaus Stat-New >Neu
 溫德林 温德林 [wen1 de2 lin2] /Wendelin (Eig, Vorn)/
+
+# ID-e39jn5a
+# Ver 2026-12-04T16:30:14Z nikolaus Stat-New >Neu
+巴氏絲尾脂鯉 巴氏丝尾脂鲤 [ba1 shi4 si1 wei3 zhi1 li3] /Kaisersalmler, Kaisertetra (lat: Nematobrycon palmeri) (S, Zool)/
 
 # ID-e39jB3V
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -355953,7 +356013,9 @@ A柱 A柱 [A zhu4] /A-Säule (S, Kfz)/
 # Ver 2025-09-05T10:35:12Z nikolaus Stat-New >Fehler
 # 修車廠 修车厂 [xiu1 che1 chang3] /Autoreparaturwerkstatt (S, Kfz)/
 # Ver 2026-12-03T08:13:14Z nikolaus Stat-New >Verbesserung 
-修車廠 修车厂 [xiu1 che1 chang3] /Autoreparaturwerkstatt, Autowerkstatt, (S, Kfz)/
+# 修車廠 修车厂 [xiu1 che1 chang3] /Autoreparaturwerkstatt, Autowerkstatt, (S, Kfz)/
+# Ver 2026-12-04T07:48:31Z nikolaus Stat-New >Formatfehler
+修車廠 修车厂 [xiu1 che1 chang3] /Autoreparaturwerkstatt, Autowerkstatt (S, Kfz)/
 
 # ID-f01YI6M
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -390706,7 +390768,9 @@ V形皮帶傳動 V形皮带传动 [V xing2 pi2 dai4 chuan2 dong4] /Keilriemenant
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 地表面 地表面 [di4 biao3 mian4] /Erdoberfläche (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-地表面 地表面 [di4 biao3 mian4] /Erdoberfläche (S)/
+# 地表面 地表面 [di4 biao3 mian4] /Erdoberfläche (S)/
+# Ver 2026-12-04T20:54:17Z nikolaus Stat-New >Verbesserung 
+地表面 地表面 [di4 biao3 mian4] /Erdoberfläche (S, Geol)/
 
 # ID-f51be2m
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -398292,7 +398356,9 @@ X光散射 X光散射 [X guang1 san4 she4] /Röntgenbeugung, Röntgenstreuung (S
 # Ver 2026-01-30T07:08:06Z nikolaus Stat-New >Space
 # 副本 副本 [fu4 ben3] /Kopie, Duplikat (S)/Zweitschrift, Durchschrift (S)/
 # Ver 2026-12-03T21:33:31Z nikolaus Stat-New >Verbesserung 
-副本 副本 [fu4 ben3] /Kopie, Duplikat (S)/Duoblette, Dublette (S)/Zweitschrift, Durchschrift (S)/
+# 副本 副本 [fu4 ben3] /Kopie, Duplikat (S)/Duoblette, Dublette (S)/Zweitschrift, Durchschrift (S)/
+# Ver 2026-12-04T07:49:51Z nikolaus Stat-New >Fehler
+副本 副本 [fu4 ben3] /Kopie, Duplikat (S)/Doublette, Dublette (S)/Zweitschrift, Durchschrift (S)/
 
 # ID-f61Hl8M
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -426041,6 +426107,10 @@ DA匯流排斷開 DA汇流排断开 [D A hui4 liu2 pai2 duan4 kai1] /DA-Schiene 
 # 直譯 直译 [zhi2 yi4] /wörtliche Übersetzung (u.E.) (S, Sprachw)/wörtlich übersetzen (u.E.) (V, Sprachw)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 直譯 直译 [zhi2 yi4] /wörtliche Übersetzung (S, Sprachw)/wörtlich übersetzen (V, Sprachw)/
+
+# ID-g00no3f
+# Ver 2026-12-04T16:45:40Z nikolaus Stat-New >Neu
+國王企鵝 国王企鹅 [guo2 wang2 qi3 e2] /Königspinguin (lat: Aptenodytes patagonicus) (S, Zool)/
 
 # ID-g00nU2U
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -524648,7 +524718,9 @@ B級 B级 [B ji2] /B-Klasse (S)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 王道 王道 [wang2 dao4] /der königlicher Weg, der Weg des Königs, die königliche Methode ("way of the king") (u.E.) (S)/Staatskunst (u.E.) (S)/weise Regierung (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-王道 王道 [wang2 dao4] /der königlicher Weg, der Weg des Königs, die königliche Methode ("way of the king") (S)/Staatskunst (S)/weise Regierung (S)/
+# 王道 王道 [wang2 dao4] /der königlicher Weg, der Weg des Königs, die königliche Methode ("way of the king") (S)/Staatskunst (S)/weise Regierung (S)/
+# Ver 2026-12-04T16:42:43Z nikolaus Stat-New >Verbesserung 
+王道 王道 [wang2 dao4] /der königlicher Weg, der Weg des Königs, die königliche Methode ("way of the king") (S)/Königsweg (S)/Staatskunst (S)/weise Regierung (S)/
 
 # ID-h37XG9m
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -579266,7 +579338,9 @@ N乙酰神經氨酸 N乙酰神经氨酸 [N yi3 xian1 shen2 jing1 an1 suan1] /N-A
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 表面 表面 [biao3 mian4] /Oberfläche (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-表面 表面 [biao3 mian4] /Oberfläche (S)/
+# 表面 表面 [biao3 mian4] /Oberfläche (S)/
+# Ver 2026-12-04T21:00:21Z nikolaus Stat-New >Verbesserung 
+表面 表面 [biao3 mian4] /Oberfläche (z.B. einer Kugel, Würfel) ( (S, Math)/
 
 # ID-i14NP4b
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -581461,6 +581535,10 @@ N乙酰神經氨酸 N乙酰神经氨酸 [N yi3 xian1 shen2 jing1 an1 suan1] /N-A
 # 並罰 并罚 [bing4 fa2] /Gesamtstrafe (S)/
 # Ver 2022-12-04T23:08:38Z nikolaus Stat-New >Verbesserung 
 並罰 并罚 [bing4 fa2] /Gesamtstrafe (S, Rechtsw)/
+
+# ID-i17BI7R
+# Ver 2026-12-04T17:03:43Z nikolaus Stat-New >Neu
+角度測量 角度测量 [jiao3 du4 ce4 liang4] /Winkelmessung (S, Math)/
 
 # ID-i17BQ4k
 # Ver 2021-02-15T17:22:10Z nikolaus Stat-New >Neu
@@ -654435,7 +654513,9 @@ V型腱鞘炎 V型腱鞘炎 [V xing2 jian4 qiao4 yan2] /V-Phlegmone (eitrische E
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 外牆 外墙 [wai4 qiang2] /Außenwand (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-外牆 外墙 [wai4 qiang2] /Außenwand (S)/
+# 外牆 外墙 [wai4 qiang2] /Außenwand (S)/
+# Ver 2026-12-04T20:02:12Z nikolaus Stat-New >Verbesserung 
+外牆 外墙 [wai4 qiang2] /Außenwand, Fassade (S, Arch)/
 
 # ID-j19vl2B
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -675521,7 +675601,9 @@ X光照片 X光照片 [X guang1 zhao4 pian4] /Röntgenaufnahme (S)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 剖腹產子宮切除 剖腹产子宫切除 [pou1 fu4 chan3 zi3 gong1 qie1 chu2] /Kaiserschnitt (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-剖腹產子宮切除 剖腹产子宫切除 [pou1 fu4 chan3 zi3 gong1 qie1 chu2] /Kaiserschnitt (S)/
+# 剖腹產子宮切除 剖腹产子宫切除 [pou1 fu4 chan3 zi3 gong1 qie1 chu2] /Kaiserschnitt (S)/
+# Ver 2026-12-04T13:00:56Z nikolaus Stat-New >Verbesserung 
+剖腹產子宮切除 剖腹产子宫切除 [pou1 fu4 chan3 zi3 gong1 qie1 chu2] /Kaiserschnitt mit Hysterektomie (S, Med)/
 
 # ID-j48Dl3G
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -707061,7 +707143,9 @@ AD轉換器 AD转换器 [A D zhuan3 huan4 qi4] /AD-Wandler (S, Tech)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 外牆板 外墙板 [wai4 qiang2 ban3] /Außenwand (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-外牆板 外墙板 [wai4 qiang2 ban3] /Außenwand (S)/
+# 外牆板 外墙板 [wai4 qiang2 ban3] /Außenwand (S)/
+# Ver 2026-12-04T20:01:18Z nikolaus Stat-New >Verbesserung 
+外牆板 外墙板 [wai4 qiang2 ban3] /Außenwandplatte, Fassadenpkatte (S, Arch)/
 
 # ID-j92xk1R
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -737472,6 +737556,10 @@ Ct掃描儀 Ct扫描仪 [C t sao4 miao2 yi2] /Computertomograf, CT, CT-Scanner (
 # Ver 2021-01-29T10:08:32Z nikolaus Stat-New >Verbesserung
 健步 健步 [jian4 bu4] /festen Schritts gehen (V)/gut zu Fuß sein (V)/
 
+# ID-k35Qa8X
+# Ver 2026-12-04T16:35:44Z nikolaus Stat-New >Neu
+帝雁 帝雁 [di4 yan4] /Kaisergans (lat: Anser canagicus) (S, Zool)/
+
 # ID-k35Qc5c
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 反萃 反萃 [fan3 cui4] /Nachextraktion (u.E.) (S)/
@@ -738088,7 +738176,9 @@ DA轉換器 DA转换器 [D A zhuan3 huan4 qi4] /Digital-Analog-Wandler (S, Phys)
 # Ver 2026-12-03T07:18:26Z nikolaus Stat-New >Verbesserung
 # 德國高中畢業考試 德国高中毕业考试 [de2 guo2 gao1 zhong1 bi4 ye4 kao3 shi4] /Abiturprüfung, Reifeprüfung, Matura (siehe: 通过考试后可直接上大学) (S, Edu)/Maturität, Maturitätsprüfung  (zB. in Österreich,  Schweiz) (S, Edu)/
 # Ver 2026-12-03T07:29:45Z nikolaus Stat-New >SpaceX
-德國高中畢業考試 德国高中毕业考试 [de2 guo2 gao1 zhong1 bi4 ye4 kao3 shi4] /Abiturprüfung, Reifeprüfung, Matura (siehe: 通过考试后可直接上大学) (S, Edu)/Maturität, Maturitätsprüfung (zB. in Österreich,  Schweiz) (S, Edu)/
+# 德國高中畢業考試 德国高中毕业考试 [de2 guo2 gao1 zhong1 bi4 ye4 kao3 shi4] /Abiturprüfung, Reifeprüfung, Matura (siehe: 通过考试后可直接上大学) (S, Edu)/Maturität, Maturitätsprüfung (zB. in Österreich,  Schweiz) (S, Edu)/
+# Ver 2026-12-04T07:58:17Z nikolaus Stat-New >SpaceX
+德國高中畢業考試 德国高中毕业考试 [de2 guo2 gao1 zhong1 bi4 ye4 kao3 shi4] /Abiturprüfung, Reifeprüfung, Matura (siehe: 通过考试后可直接上大学) (S, Edu)/Maturität, Maturitätsprüfung (zB. in Österreich, Schweiz) (S, Edu)/
 
 # ID-k36KP7Z
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -746864,7 +746954,9 @@ B大調 B大调 [B da4 diao4] /H-Dur (S, Mus)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 胎壓 胎压 [tai1 ya1] /Reifendruck (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-胎壓 胎压 [tai1 ya1] /Reifendruck (S)/
+# 胎壓 胎压 [tai1 ya1] /Reifendruck (S)/
+# Ver 2026-12-04T20:20:36Z nikolaus Stat-New >Verbesserung 
+胎壓 胎压 [tai1 ya1] /Reifendruck (S, Kfz)/
 
 # ID-k49Pj7E
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -769013,7 +769105,11 @@ NTSC制式 NTSC制式 [N T S C zhi4 shi4] /National Television Systems Committee
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 王室 王室 [wang2 shi4] /königlicher Hofstaat/
 # Ver 2023-12-04T21:01:10Z nikolaus Stat-New >Wortart 
-王室 王室 [wang2 shi4] /königlicher Hofstaat, königliche Familie (S)/
+# 王室 王室 [wang2 shi4] /königlicher Hofstaat, königliche Familie (S)/
+# Ver 2026-12-04T12:40:06Z nikolaus Stat-New >Verbesserung 
+# 王室 王室 [wang2 shi4] /königlicher Hofstaat, königliche Familie (S)/Königshaus (s)/
+# Ver 2026-12-04T12:40:38Z nikolaus Stat-New >Fehler
+王室 王室 [wang2 shi4] /königlicher Hofstaat, königliche Familie (S)/Königshaus (S)/
 
 # ID-k80Lz4M
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -773620,6 +773716,10 @@ CRT陰極射線管曝光機 CRT阴极射线管曝光机 [C R T yin1 ji2 she4 xia
 # Ver 2022-10-02T12:38:08Z nikolaus Stat-New >Verbesserung 
 區城 区城 [qu1 cheng2] /Gebiet, Distrikt, Region (S, Geo)/
 
+# ID-k87cz3a
+# Ver 2026-12-04T20:46:47Z nikolaus Stat-New >Neu
+三角形麵積 三角形面积 [san1 jiao3 xing2 mian4 ji1] /Dreiecksfläche (S, Math)/
+
 # ID-k87cB4K
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 二千六百七十七 二千六百七十七 [er4 qian1 liu4 bai3 qi1 shi2 qi1] /2677 (zweitausendsechshundertsiebenundsiebzig) (u.E.)/
@@ -775443,6 +775543,10 @@ CRT陰極射線管曝光機 CRT阴极射线管曝光机 [C R T yin1 ji2 she4 xia
 # ID-k89Mu2w
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
 自告奮勇 自告奋勇 [zi4 gao4 fen4 yong3] /freiwillig eine schwere Aufgabe übernehmen (V)/
+
+# ID-k89MA9j
+# Ver 2026-12-04T16:18:45Z nikolaus Stat-New >Neu
+皇帝煎餅 皇帝煎饼 [huang2 di4 jian1 bing3] /Kaiserschmarrn, Kaiserschmarren (S, Ess)/
 
 # ID-k89MC8T
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
@@ -831894,7 +831998,9 @@ n次方根 n次方根 [n ci4 fang1 gen1] /n-te Wurzel (S, Math)/
 
 # ID-l69dt4F
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
-剖腹產 剖腹产 [pou1 fu4 chan3] /Kaiserschnitt (S)/
+# 剖腹產 剖腹产 [pou1 fu4 chan3] /Kaiserschnitt (S)/
+# Ver 2026-12-04T12:57:29Z nikolaus Stat-Verif >Verbesserung 
+剖腹產 剖腹产 [pou1 fu4 chan3] /Kaiserschnitt (S, Med)/
 
 # ID-l69dG2J
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -836223,6 +836329,10 @@ n次方根 n次方根 [n ci4 fang1 gen1] /n-te Wurzel (S, Math)/
 # 更換過濾器 更换过滤器 [geng1 huan4 guo4 lü4 qi4] /Filterwechsel (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 更換過濾器 更换过滤器 [geng1 huan4 guo4 lü4 qi4] /Filterwechsel (S)/
+
+# ID-l74TO8m
+# Ver 2026-12-04T20:16:15Z nikolaus Stat-New >Neu
+外壓 外压 [wai4 ya1] /Außendruck (S, Phys)/
 
 # ID-l74Ui0T
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -909536,7 +909646,9 @@ QR快速剝離效應 QR快速剥离效应 [Q R kuai4 su4 bo1 li2 xiao4 ying4] /Q
 # Ver 2020-11-11T08:55:35Z nikolaus Stat-New >Verbesserung
 # 壓 压 [ya1] /pressen, drücken, niederhalten (V)/etwas unter Kontrolle bringen, sicherstellen, beruhigen(V)/Druck ausüben, unterdrücken (V), Erpressung (S)/(beim Spiel) etw. einsetzen, riskieren (V)/
 # Ver 2022-03-07T15:20:55Z nikolaus Stat-New >Verbesserung 
-壓 压 [ya1] /pressen, drücken, niederhalten (V)/etw. unter Kontrolle bringen, sicherstellen, beruhigen(V)/Druck ausüben, unterdrücken (V), Erpressung (S)/(beim Spiel) etw. einsetzen, riskieren (V)/
+# 壓 压 [ya1] /pressen, drücken, niederhalten (V)/etw. unter Kontrolle bringen, sicherstellen, beruhigen(V)/Druck ausüben, unterdrücken (V), Erpressung (S)/(beim Spiel) etw. einsetzen, riskieren (V)/
+# Ver 2026-12-04T20:17:07Z nikolaus Stat-New >Verbesserung 
+壓 压 [ya1] /pressen, drücken, niederhalten (V)/etw. unter Kontrolle bringen, sicherstellen, beruhigen(V)/Druck ausüben, unterdrücken (V), Erpressung (S)/Druck (S, Phys)/(beim Spiel) etw. einsetzen, riskieren (V)/
 
 # ID-m79Gt9q
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -922588,6 +922700,10 @@ Java遠程方法調用 Java远程方法调用 [J a v a yuan3 cheng2 fang1 fa3 di
 # 獲勝 获胜 [hou4 sheng4] /gewinnen, triumphieren, siegreich sein (u.E.) (V)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 獲勝 获胜 [hou4 sheng4] /gewinnen, triumphieren, siegreich sein (V)/
+
+# ID-m98mA2H
+# Ver 2026-12-04T16:26:48Z nikolaus Stat-New >Neu
+帝啄木鳥 帝啄木鸟 [di4 zhuo2 mu4 niao3] /Kaiserspecht (lat: Campephilus imperialis) (S, Zool)/
 
 # ID-m98nz8h
 # Ver 2026-10-20T05:33:12Z nikolaus Stat-New >Neu
@@ -961091,6 +961207,10 @@ B柱 B柱 [B zhu4] /B-Säule (S, Kfz)/
 # 觀眾席 观众席 [guan1 zhong4 xi2] /Zuschauer(sitz)plätze (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 觀眾席 观众席 [guan1 zhong4 xi2] /Zuschauer(sitz)plätze (S)/
+
+# ID-n52kK8i
+# Ver 2026-12-04T19:49:28Z nikolaus Stat-New >Neu
+安德馬特 安德马特 [an1 de2 ma3 te4] /Andermatt (Gemeinde in der Schweiz) (Geo)/
 
 # ID-n52ln8E
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
