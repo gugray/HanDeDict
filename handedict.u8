@@ -1,7 +1,7 @@
 ﻿# HanDeDict
 # Kollaborativ entwickeltes, freies chinesisch-deutsches Wörterbuch
 # Veröffentlicht von Gábor L Ugray
-# Datenstand: 2026-12-05T02:30:01Z
+# Datenstand: 2026-12-06T02:30:01Z
 #
 # Lizenz: CC-BY-SA 3.0
 # https://creativecommons.org/licenses/by-sa/3.0/deed.de
@@ -62471,6 +62471,10 @@ U盤 U盘 [U pan2] /Memory stick (S, EDV)/USB-Stick (S, EDV)/
 # Ver 2024-09-01T13:29:03Z eingu Stat-New >製
 專利製造的 专利制造的 [zhuan1 li4 zhi4 zao4 de5] /patentiert werden (V, Rechtsw)/
 
+# ID-a87jg5R
+# Ver 2026-12-05T22:11:16Z nikolaus Stat-New >Neu
+核生化放武器 核生化放武器 [he2 sheng1 hua4 fang4 wu3 qi4] /RNBC-Waffen (ABC-Waffen plus radiologische Waffen) (S, Mil)/
+
 # ID-a87jq9s
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 爹 爹 [die1] /Vati, Papa, Pa, Papi (u.E.) (S)/
@@ -69668,6 +69672,10 @@ DE匯流排關閉 DE汇流排关闭 [D E hui4 liu2 pai2 guan1 bi4] /DE-Schiene g
 # 功能強 功能强 [gong1 neng2 qiang2] /leistungsstark (u.E.) (Adj)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 功能強 功能强 [gong1 neng2 qiang2] /leistungsstark (Adj)/
+
+# ID-a97lH7F
+# Ver 2026-12-05T21:57:43Z nikolaus Stat-New >Neu
+訓練彈 训练弹 [xun4 lian4 dan4] /Übungsmunition, Trainingsmunition (S, Mil)/
 
 # ID-a97mT7Y
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -87942,6 +87950,10 @@ X線 X线 [X xian4] /Röntgenstrahl, Röntgenstrahlung (S, Med)/
 # 北極兔 北极兔 [bei3 ji2 tu4] /Polarhase/
 # Ver 2020-06-02T15:53:53Z nikolaus Stat-New >Verbesserung 
 北極兔 北极兔 [bei3 ji2 tu4] /Polarhase (S, Zool)/
+
+# ID-b23CR3d
+# Ver 2026-12-05T22:01:50Z nikolaus Stat-New >Neu
+練習任務 练习任务 [lian4 xi2 ren4 wu4] /Übungsaufgabe, Übungsaufgaben (S, Edu)/
 
 # ID-b23CS4u
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -225969,7 +225981,9 @@ C柱 C柱 [C zhu4] /C-Säule (S, Kfz)/
 
 # ID-d20eA6u
 # Ver 2026-12-04T17:49:54Z nikolaus Stat-New >Neu
-可裂變性 可裂变性 [ke3 lie4 bian4 xing4] /Spaltbarkeit  (S, Phys)/
+# 可裂變性 可裂变性 [ke3 lie4 bian4 xing4] /Spaltbarkeit  (S, Phys)/
+# Ver 2026-12-05T07:17:29Z nikolaus Stat-New >SpaceX
+可裂變性 可裂变性 [ke3 lie4 bian4 xing4] /Spaltbarkeit (S, Phys)/
 
 # ID-d20fQ0T
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -316872,6 +316886,10 @@ O的故事 O的故事 [O de4 gu4 shi4] /Geschichte der O (Lit, Werk)/
 # 豐沛的水汽 丰沛的水汽 [feng1 pei4 de5 shui3 qi4] /reichlich Wasserdampf (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 豐沛的水汽 丰沛的水汽 [feng1 pei4 de5 shui3 qi4] /reichlich Wasserdampf (S)/
+
+# ID-e46Xd7R
+# Ver 2026-12-05T22:28:46Z nikolaus Stat-New >Neu
+戰爭武器 战争武器 [zhan4 zheng1 wu3 qi4] /Kriegswaffe, Kriegswaffen (S, Mil)/
 
 # ID-e46XD7C
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
@@ -546972,6 +546990,10 @@ BB式滾筒結構 BB型滚筒结构 [B B shi4 gun3 tong3 jie2 gou4] /Gummigummi 
 # Ver 2023-11-21T21:39:47Z nikolaus Stat-New >Wortart 
 一斑 一斑 [yi1 ban1] /ein Zipfelchen (S)/
 
+# ID-h68ZG9Q
+# Ver 2026-12-05T22:25:04Z nikolaus Stat-New >Neu
+狩獵武器 狩猎武器 [shou4 lie4 wu3 qi4] /Jagdwaffe (S)/
+
 # ID-h69aa7k
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 親王 亲王 [qin1 wang2] /Prinz (u.E.) (S)/
@@ -579340,7 +579362,9 @@ N乙酰神經氨酸 N乙酰神经氨酸 [N yi3 xian1 shen2 jing1 an1 suan1] /N-A
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 表面 表面 [biao3 mian4] /Oberfläche (S)/
 # Ver 2026-12-04T21:00:21Z nikolaus Stat-New >Verbesserung 
-表面 表面 [biao3 mian4] /Oberfläche (z.B. einer Kugel, Würfel) ( (S, Math)/
+# 表面 表面 [biao3 mian4] /Oberfläche (z.B. einer Kugel, Würfel) ( (S, Math)/
+# Ver 2026-12-05T07:19:02Z nikolaus Stat-New >Format&Space
+表面 表面 [biao3 mian4] /Oberfläche (z.B. einer Kugel, Würfel) (S, Math)/
 
 # ID-i14NP4b
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -598257,7 +598281,9 @@ Y染色體 Y染色体 [Y ran3 se4 ti3] /Y-Chromosom (S, Bio)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 輕武器 轻武器 [qing1 wu3 qi4] /Handfeuerwaffe (u.E.) (S, Mil)/leichte Waffen (u.E.) (S, Mil)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-輕武器 轻武器 [qing1 wu3 qi4] /Handfeuerwaffe (S, Mil)/leichte Waffen (S, Mil)/
+# 輕武器 轻武器 [qing1 wu3 qi4] /Handfeuerwaffe (S, Mil)/leichte Waffen (S, Mil)/
+# Ver 2026-12-05T22:23:10Z nikolaus Stat-New >Verbesserung
+輕武器 轻武器 [qing1 wu3 qi4] /Handfeuerwaffe, Handwaffe (S, Mil)/leichte Waffen (S, Mil)/
 
 # ID-i40DW5a
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -627514,7 +627540,9 @@ X線診斷學 X线诊断学 [X xian4 zhen3 duan4 xue2] /Röntgendiagnostik (S, M
 # Ver 2025-09-14T13:21:50Z nikolaus Stat-New >Verbesserung 
 # 軍事演習 军事演习 [jun1 shi4 yan3 xi2] /Militärmanöver, Manöver (S, Mil)/Kriegsspiel (S, Mil)/
 # Ver 2026-11-27T12:21:10Z nikolaus Stat-New >Verbesserung 
-軍事演習 军事演习 [jun1 shi4 yan3 xi2] /Militärmanöver, Manöver, Truppenübung (S, Mil)/Kriegsspiel (S, Mil)/
+# 軍事演習 军事演习 [jun1 shi4 yan3 xi2] /Militärmanöver, Manöver, Truppenübung (S, Mil)/Kriegsspiel (S, Mil)/
+# Ver 2026-12-05T21:59:14Z nikolaus Stat-New >Verbesserung
+軍事演習 军事演习 [jun1 shi4 yan3 xi2] /Militärmanöver, Manöver, Truppenübung (S, Mil)/Kriegsspiel, Übungsgefecht (S, Mil)/
 
 # ID-i81Jn0n
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -707145,7 +707173,9 @@ AD轉換器 AD转换器 [A D zhuan3 huan4 qi4] /AD-Wandler (S, Tech)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 外牆板 外墙板 [wai4 qiang2 ban3] /Außenwand (S)/
 # Ver 2026-12-04T20:01:18Z nikolaus Stat-New >Verbesserung 
-外牆板 外墙板 [wai4 qiang2 ban3] /Außenwandplatte, Fassadenpkatte (S, Arch)/
+# 外牆板 外墙板 [wai4 qiang2 ban3] /Außenwandplatte, Fassadenpkatte (S, Arch)/
+# Ver 2026-12-05T07:08:48Z nikolaus Stat-New >Fehler
+外牆板 外墙板 [wai4 qiang2 ban3] /Außenwandplatte, Fassadenplatte (S, Arch)/
 
 # ID-j92xk1R
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -729539,6 +729569,10 @@ Ct掃描儀 Ct扫描仪 [C t sao4 miao2 yi2] /Computertomograf, CT, CT-Scanner (
 # 七年之痒 七年之痒 [qi1 nian2 zhi1 yang3] /Das verflixte 7. Jahr (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 七年之痒 七年之痒 [qi1 nian2 zhi1 yang3] /Das verflixte 7. Jahr (S)/
+
+# ID-k24bJ3a
+# Ver 2026-12-05T21:52:55Z nikolaus Stat-New >Neu
+喜劇男低音 喜剧男低音 [xi3 ju4 nan2 di1 yin1] /Bassbuffo, Spielbass (S, Mus)/
 
 # ID-k24bJ8G
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -793704,7 +793738,9 @@ U池 U池 [U chi2] /Halfpipe (S)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 文物 文物 [wen2 wu4] /Kulturdenkmal (u.E.) (S)/kulturellen Denkmäler (u.E.) (S)/kulturellen Gegenstände (u.E.) (S)/Kulturgüter (u.E.) (S)/Kulturgegenstand (u.E.) (S)/Kulturgut (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-文物 文物 [wen2 wu4] /Kulturdenkmal (S)/kulturellen Denkmäler (S)/kulturellen Gegenstände (S)/Kulturgüter (S)/Kulturgegenstand (S)/Kulturgut (S)/
+# 文物 文物 [wen2 wu4] /Kulturdenkmal (S)/kulturellen Denkmäler (S)/kulturellen Gegenstände (S)/Kulturgüter (S)/Kulturgegenstand (S)/Kulturgut (S)/
+# Ver 2026-12-05T21:43:02Z nikolaus Stat-New >Verbesserung 
+文物 文物 [wen2 wu4] /Kulturdenkmal (S)/kulturellen Denkmäler (S)/kulturellen Gegenstände (S)/Kulturgüter, Artefakte (S)/Kulturgegenstand (S)/Kulturgut (S)/
 
 # ID-l15HN1Q
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -803043,7 +803079,9 @@ U池 U池 [U chi2] /Halfpipe (S)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 變壓器 变压器 [bian4 ya1 qi4] /Transformator (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-變壓器 变压器 [bian4 ya1 qi4] /Transformator (S)/
+# 變壓器 变压器 [bian4 ya1 qi4] /Transformator (S)/
+# Ver 2026-12-05T21:47:58Z nikolaus Stat-New >Verbesserung 
+變壓器 变压器 [bian4 ya1 qi4] /Transformator, Trafo (S, Tech)/
 
 # ID-l28tj4b
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -918175,7 +918213,9 @@ B小調 B小调 [B xiao3 diao4] /H-Moll (S, Mus)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 導彈 导弹 [dao3 dan4] /Lenkflugkörper,Lenkrakete (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-導彈 导弹 [dao3 dan4] /Lenkflugkörper, Lenkrakete (S)/
+# 導彈 导弹 [dao3 dan4] /Lenkflugkörper, Lenkrakete (S)/
+# Ver 2026-12-05T22:30:28Z nikolaus Stat-New >Verbesserung
+導彈 导弹 [dao3 dan4] /Lenkflugkörper, Lenkrakete, Lenkwaffe (S, Mil)/
 
 # ID-m91WR4p
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -1018522,6 +1018562,10 @@ pH值 pH值 [p H zhi2] /pH-Wert (S, Chem)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 狼母樂隊 狼母乐队 [lang2 mu3 yue4 dui4] /Wolfmother (australische Rockband) (Eig, Mus)/
 
+# ID-o33xI1g
+# Ver 2026-12-05T21:39:10Z nikolaus Stat-New >Neu
+刑事卷宗 刑事卷宗 [xing2 shi4 juan3 zong1] /Strafakte (S, Rechtsw)/
+
 # ID-o33xP5A
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 螨 螨 [man3] /Insektensorte (u.E.) (S, Bio)/
@@ -1048766,6 +1048810,10 @@ BB式膠印機構 BB型胶印机构 [B B shi4 jiao1 yin4 ji1 gou4] /Gummigummidr
 # 緊釦題目 紧扣题目 [jin3 kou4 ti2 mu4] /sich eng an das Thema halten/
 # Ver 2023-11-26T22:33:35Z nikolaus Stat-New >Wortart 
 緊釦題目 紧扣题目 [jin3 kou4 ti2 mu4] /sich eng an das Thema halten (V)/
+
+# ID-o76jr8U
+# Ver 2026-12-05T22:38:03Z nikolaus Stat-New >Neu
+刺殺武器 刺杀武器 [ci4 sha1 wu3 qi4] /Stichwaffe (S, Mil)/
 
 # ID-o76jD3k
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -1081662,7 +1081710,9 @@ NPD禁止程序 NPD禁止程序 [N P D jin4 zhi3 cheng2 xu4] /NPD-Verbotsverfahr
 
 # ID-p22SP7J
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
-化學武器 化学武器 [hua4 xue2 wu3 qi4] /Chemiewaffe (S, Mil)/
+# 化學武器 化学武器 [hua4 xue2 wu3 qi4] /Chemiewaffe (S, Mil)/
+# Ver 2026-12-05T22:04:26Z nikolaus Stat-Verif >Verbesserung
+化學武器 化学武器 [hua4 xue2 wu3 qi4] /Chemiewaffe, C-Waffe (S, Mil)/
 
 # ID-p22SP8w
 # Ver 2022-11-04T18:14:46Z nikolaus Stat-New >Neu
