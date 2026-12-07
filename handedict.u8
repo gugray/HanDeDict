@@ -1,7 +1,7 @@
 ﻿# HanDeDict
 # Kollaborativ entwickeltes, freies chinesisch-deutsches Wörterbuch
 # Veröffentlicht von Gábor L Ugray
-# Datenstand: 2026-12-06T02:30:01Z
+# Datenstand: 2026-12-07T02:30:01Z
 #
 # Lizenz: CC-BY-SA 3.0
 # https://creativecommons.org/licenses/by-sa/3.0/deed.de
@@ -85199,7 +85199,9 @@ IP地址 IP地址 [I P di4 zhi3] /IP-Adresse (S, EDV)/
 
 # ID-b19Cg6W
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
-11月 11月 [1 1 yue4] /November (S)/
+# 11月 11月 [1 1 yue4] /November (S)/
+# Ver 2026-12-06T08:48:03Z nikolaus Stat-Verif >Verbesserung
+11月 11月 [1 1 yue4] /November (S, temp)/
 
 # ID-b19Dt2b
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -100622,6 +100624,10 @@ X線 X线 [X xian4] /Röntgenstrahl, Röntgenstrahlung (S, Med)/
 # 一會儿 一会儿 [yi1 hui4 r5] /*** löschen (X)/
 # Ver 2024-02-15T17:12:24Z nikolaus Stat-Flagged >V
 米隆加 米隆加 [mi3 long2 jia1] /Milonga (S, Mus)/
+
+# ID-b41Kn0s
+# Ver 2026-12-06T08:02:42Z nikolaus Stat-New >Neu
+肛管 肛管 [gang1 guan3] /Darmrohr, Rektalrohr (S, Med)/
 
 # ID-b41KM7e
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -278672,6 +278678,10 @@ n階行列式 n阶行列式 [n jie1 hang2 lie4 shi4] /Determinante der Ordnung n
 # Ver 2021-11-06T21:40:54Z nikolaus Stat-New >Neu
 東提洛 东提洛 [dong1 ti2 luo4] /Osttirol (Region in Österreich) (Geo)/
 
+# ID-d93Rm4F
+# Ver 2026-12-06T07:51:57Z nikolaus Stat-New >Neu
+馬尼拉麻蕉 马尼拉麻蕉 [ma3 ni2 la1 ma2 jiao1] /Manilahanf, Abaća, Bananenhanf, Musahanf (lat: Musa textilis) (S, Bot)/
+
 # ID-d93Su5u
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 斷層 断层 [duan4 ceng2] /Bruch, Verwerfung (u.E.) (S)/
@@ -294989,7 +294999,9 @@ n階行列式 n阶行列式 [n jie1 hang2 lie4 shi4] /Determinante der Ordnung n
 # Ver 2020-02-10T21:53:36Z nikolaus Stat-New >Verbesserung
 # 鮑 鲍 [bao4] /Bao (Eig, Fam)/Seeohr, Ohrschnecke (Eig, Zool)/
 # Ver 2025-01-07T17:54:50Z nikolaus Stat-New >Verbesserung 
-鮑 鲍 [bao4] /Bao (Eig, Fam)/Seeohr, Ohrschnecke (S, Zool)/
+# 鮑 鲍 [bao4] /Bao (Eig, Fam)/Seeohr, Ohrschnecke (S, Zool)/
+# Ver 2026-12-06T07:57:50Z nikolaus Stat-New >Verbesserung 
+鮑 鲍 [bao4] /Bao (Eig, Fam)/Seeohr, Ohrschnecke, Meerohr (S, Zool)/Abalone (lat: Haliotis) (S, Zool)/
 
 # ID-e16lH5Z
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -542146,7 +542158,9 @@ B級 B级 [B ji2] /B-Klasse (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 龍涎香 龙涎香 [long2 xian2 xiang1] /Ambra/
 # Ver 2023-12-07T12:45:22Z nikolaus Stat-New >Wortart 
-龍涎香 龙涎香 [long2 xian2 xiang1] /Ambra (S)/
+# 龍涎香 龙涎香 [long2 xian2 xiang1] /Ambra (S)/
+# Ver 2026-12-06T17:27:57Z nikolaus Stat-New >Verbesserung 
+龍涎香 龙涎香 [long2 xian2 xiang1] /Ambra, Amber (S)/
 
 # ID-h62mb2m
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -558077,6 +558091,10 @@ SIM卡 SIM卡 [S I M ka3] /SIM-Karte (Lehnwort) (S, EDV)/
 # ID-h84Ev0o
 # Ver 2026-04-14T20:34:46Z nikolaus Stat-New >Neu
 毫伏特 毫伏特 [hao2 fu2 te4] /Millivolt (Symbol mV) (S, Phys)/
+
+# ID-h84Fh7J
+# Ver 2026-12-06T08:11:36Z nikolaus Stat-New >Neu
+炮管 炮管 [pao4 guan3] /Kanonenrohr, Geschützrohr (S,Mil)/
 
 # ID-h84Fj7h
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -919238,6 +919256,10 @@ B小調 B小调 [B xiao3 diao4] /H-Moll (S, Mus)/
 # ID-m93ly9F
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
 農村居民 农村居民 [nong2 cun1 ju1 min2] /Landbewohner, Landbewohnerin (S)/
+
+# ID-m93lG4c
+# Ver 2026-12-06T08:04:26Z nikolaus Stat-New >Neu
+直腸管 直肠管 [zhi2 chang2 guan3] /Darmrohr, Mastdarmrohr (S, Med)/Rektalrohr, Rektumrohr (S, Med)/
 
 # ID-m93md4h
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
