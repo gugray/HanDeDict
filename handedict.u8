@@ -1,7 +1,7 @@
 ﻿# HanDeDict
 # Kollaborativ entwickeltes, freies chinesisch-deutsches Wörterbuch
 # Veröffentlicht von Gábor L Ugray
-# Datenstand: 2026-12-07T02:30:01Z
+# Datenstand: 2026-12-08T02:30:02Z
 #
 # Lizenz: CC-BY-SA 3.0
 # https://creativecommons.org/licenses/by-sa/3.0/deed.de
@@ -29353,7 +29353,9 @@ BB式滾筒結構 BB式滚筒结构 [B B shi4 gun3 tong3 jie2 gou4] /Gummigummi 
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 巖床 岩床 [yan2 chuang2] /Grundgestein (S)/
 # Ver 2023-09-15T14:32:03Z nikolaus Stat-New >Verbesserung 
-巖床 岩床 [yan2 chuang2] /Grundgestein (S, Geol)/
+# 巖床 岩床 [yan2 chuang2] /Grundgestein (S, Geol)/
+# Ver 2026-12-07T11:07:16Z nikolaus Stat-New >Verbesserung
+巖床 岩床 [yan2 chuang2] /Grundgestein, Sill (S, Geol)/
 
 # ID-a40sW8L
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -40948,6 +40950,10 @@ EDV輔助的 EDV辅助的 [E D V fu3 zhu4 de5] /EDV-gestützt (Adj)/
 # ID-a56Zm7H
 # Ver 2021-10-31T12:06:55Z nikolaus Stat-Verif 004>4000+ neue Einträge
 氿 氿 [gui3] /Gebirgsquelle (S)/
+
+# ID-a56Zw0W
+# Ver 2026-12-07T10:20:49Z nikolaus Stat-New >Neu
+肌瘤 肌瘤 [ji1 liu2] /Myom, Muskelgeschwulst (S, Med)/
 
 # ID-a56ZJ9Z
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -99861,7 +99867,9 @@ X線 X线 [X xian4] /Röntgenstrahl, Röntgenstrahlung (S, Med)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 加 加 [jia1] /addieren, plus/
 # Ver 2020-06-06T12:20:35Z nikolaus Stat-New >Verbesserung 
-加 加 [jia1] /addieren (V), plus (Konj)/
+# 加 加 [jia1] /addieren (V), plus (Konj)/
+# Ver 2026-12-07T11:10:25Z nikolaus Stat-New >Verbesserung
+加 加 [jia1] /addieren (V), plus (Konj)/Plus, Pluszeichen (Symbol +) (S, Math)/
 
 # ID-b40Fk9e
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -109960,6 +109968,10 @@ AA制 AA制 [A A zhi4] /Jeder zahlt für sich selbst (Redew)/
 # 石南屬 石南属 [shi2 nan2 shu3] /Heidekraut, Heide (S, Bio)/
 # Ver 2025-04-13T21:08:12Z nikolaus Stat-New >Verbesserung 
 石南屬 石南属 [shi2 nan2 shu3] /Heidekraut, Heide (S, Bot)/
+
+# ID-b55Gw5i
+# Ver 2026-12-07T12:44:25Z nikolaus Stat-New >Neu
+阿德利企鵝 阿德利企鹅 [a1 de2 li4 qi3 e2] /Adeliepinguin (lat: Pygoscelis adeliae) (S, Zool)/
 
 # ID-b55HC2B
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -123469,7 +123481,9 @@ X光吸收光譜 X光吸收光谱 [X guang1 xi1 shou1 guang1 pu3] /Röntgenabsor
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 康復 康复 [kang1 fu4] /Aufkommen (u.E.) (S)/Genesung (u.E.) (S)/Rehabilitation (u.E.) (S)/entdecken, wiederherstellen (u.E.) (V)/gesunden (u.E.) (V)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-康復 康复 [kang1 fu4] /Aufkommen (S)/Genesung (S)/Rehabilitation (S)/entdecken, wiederherstellen (V)/gesunden (V)/
+# 康復 康复 [kang1 fu4] /Aufkommen (S)/Genesung (S)/Rehabilitation (S)/entdecken, wiederherstellen (V)/gesunden (V)/
+# Ver 2026-12-07T10:26:58Z nikolaus Stat-New >Verbesserung
+康復 康复 [kang1 fu4] /Aufkommen (S)/Genesung (S, Med)/Rehabilitation, Reha (S, Med)/entdecken, wiederherstellen (V)/gesunden (V)/
 
 # ID-b74TZ6O
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -132692,6 +132706,10 @@ IT人才 IT人才 [I T ren2 cai2] /IT-Personal (S)/
 # ID-b87UG9c
 # Ver 2026-03-22T08:20:20Z nikolaus Stat-New >Neu
 巴比妥酸 巴比妥酸 [ba1 bi3 tuo3 suan1] /Barbitursäure (S, Chem)/
+
+# ID-b87UL6N
+# Ver 2026-12-07T09:51:53Z nikolaus Stat-New >Neu
+二人組 二人组 [er4 ren2 zu3] /Zweiergruppe, Duo (S)/
 
 # ID-b87UP3s
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -149087,7 +149105,9 @@ SVD狙擊步槍 SVD狙击步枪 [S V D ju1 ji1 bu4 qiang1] /Dragunov (Mil)/SVD D
 # Ver 2022-03-22T16:35:35Z nikolaus Stat-New >Verbesserung
 # 預算 预算 [yu4 suan4] /Budgeting (S, Wirtsch)/
 # Ver 2025-11-18T09:57:48Z nikolaus Stat-New >Verbesserung
-預算 预算 [yu4 suan4] /Budgetierung (S, Wirtsch)/
+# 預算 预算 [yu4 suan4] /Budgetierung (S, Wirtsch)/
+# Ver 2026-12-07T10:04:07Z nikolaus Stat-New >Verbesserung
+預算 预算 [yu4 suan4] /Budgetierung, Etat (S, Wirtsch)/
 
 # ID-c11KP8R
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -171242,7 +171262,9 @@ mm地面以上 mm地面以上 [m m di4 mian4 yi3 shang4] /mm Höhe über Boden (
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 火山筒 火山筒 [huo3 shan1 tong3] /Schlot (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-火山筒 火山筒 [huo3 shan1 tong3] /Schlot (S)/
+# 火山筒 火山筒 [huo3 shan1 tong3] /Schlot (S)/
+# Ver 2026-12-07T13:19:53Z nikolaus Stat-New >Verbesserung
+火山筒 火山筒 [huo3 shan1 tong3] /Schlot, Vulkanschlot (S, Geol)/
 
 # ID-c42vu8F
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -213302,7 +213324,9 @@ CCI計算機控制油墨裝置 CCI计算机控制油墨装置 [C C I ji4 suan4 j
 # Ver 2020-11-10T15:46:20Z nikolaus Stat-New >Verbesserung
 # 廳 厅 [ting1] /Halle; Hauptverwaltung (Ebene unter dem Ministerium) (S, Pol) ; Bsp.: 教育廳 教育厅 -- Hauptverwaltung Bildung/
 # Ver 2024-09-10T17:23:38Z nikolaus Stat-New >Erweiterung 
-廳 厅 [ting1] /Halle, Wohnzimmer, Büro (S)/Hauptverwaltung (Ebene unter dem Ministerium) (S, Pol) ; Bsp.: 教育廳 教育厅 -- Hauptverwaltung Bildung/
+# 廳 厅 [ting1] /Halle, Wohnzimmer, Büro (S)/Hauptverwaltung (Ebene unter dem Ministerium) (S, Pol) ; Bsp.: 教育廳 教育厅 -- Hauptverwaltung Bildung/
+# Ver 2026-12-07T10:37:50Z nikolaus Stat-New >Verbesseung
+廳 厅 [ting1] /Halle, Saal, Wohnzimmer, Büro (S)/Hauptverwaltung (Ebene unter dem Ministerium) (S, Pol) ; Bsp.: 教育廳 教育厅 -- Hauptverwaltung Bildung/
 
 # ID-d02fF4X
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -215650,7 +215674,9 @@ CCI計算機控制油墨裝置 CCI计算机控制油墨装置 [C C I ji4 suan4 j
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 毀滅 毁灭 [hui3 mie4] /umkommen, verenden/zerstört/Annihilation (S)/Verhängnis (S)/Vernichtung (S)/Zerstörung (S)/Zusammenbruch (S)/töten (V)/vernichten (V)/zerstören (V)/zertrümmern (V)/
 # Ver 2021-12-09T09:31:01Z nikolaus Stat-New >Wortarten
-毀滅 毁灭 [hui3 mie4] /umkommen, verenden (V)/zerstört (Adj)/Annihilation (S)/Verhängnis (S)/Vernichtung (S)/Zerstörung (S)/Zusammenbruch (S)/töten (V)/vernichten (V)/zerstören (V)/zertrümmern (V)/
+# 毀滅 毁灭 [hui3 mie4] /umkommen, verenden (V)/zerstört (Adj)/Annihilation (S)/Verhängnis (S)/Vernichtung (S)/Zerstörung (S)/Zusammenbruch (S)/töten (V)/vernichten (V)/zerstören (V)/zertrümmern (V)/
+# Ver 2026-12-07T10:46:38Z nikolaus Stat-New >Verbesserung
+毀滅 毁灭 [hui3 mie4] /umkommen, verenden (V)/zerstört (Adj)/Annihilation (S)/Verhängnis (S)/Vernichtung, Zerstörung (S)/Zusammenbruch, Ruin (S)/töten (V)/vernichten, zerstören (V)/zertrümmern (V)/
 
 # ID-d05vS7x
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -229988,7 +230014,9 @@ C柱 C柱 [C zhu4] /C-Säule (S, Kfz)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 黑腳企鵝 黑脚企鹅 [hei1 jiao3 qi3 e2] /Brillenpinguin (Spheniscus demersus) (S, Fam)/
 # Ver 2020-02-14T16:25:42Z nikolaus Stat-New >Verbesserung
-黑腳企鵝 黑脚企鹅 [hei1 jiao3 qi3 e2] /Brillenpinguin (Spheniscus demersus) (S, Zool)/
+# 黑腳企鵝 黑脚企鹅 [hei1 jiao3 qi3 e2] /Brillenpinguin (Spheniscus demersus) (S, Zool)/
+# Ver 2026-12-07T12:50:21Z nikolaus Stat-New >Verbesserung
+黑腳企鵝 黑脚企鹅 [hei1 jiao3 qi3 e2] /Brillenpinguin (lat: Spheniscus demersus) (S, Zool)/
 
 # ID-d25Xw1w
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -282431,7 +282459,9 @@ n階行列式 n阶行列式 [n jie1 hang2 lie4 shi4] /Determinante der Ordnung n
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 結尾 结尾 [jie2 wei3] /aufwickeln, hissen/Beendigung (S)/
 # Ver 2021-12-15T09:58:30Z nikolaus Stat-New >Wortart
-結尾 结尾 [jie2 wei3] /aufwickeln, hissen (V)/Beendigung (S)/
+# 結尾 结尾 [jie2 wei3] /aufwickeln, hissen (V)/Beendigung (S)/
+# Ver 2026-12-07T09:57:25Z nikolaus Stat-New >Verbesserung
+結尾 结尾 [jie2 wei3] /aufwickeln, hissen (V)/Beendigung (S)/Satzende, Coda (S, Mus)/
 
 # ID-d98XD5x
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -284207,7 +284237,9 @@ n階行列式 n阶行列式 [n jie1 hang2 lie4 shi4] /Determinante der Ordnung n
 
 # ID-e01vl8t
 # Ver 2021-10-31T12:06:55Z nikolaus Stat-Verif 004>4000+ neue Einträge
-廎 庼 [qing3] /Raum (S)/kleine Halle (S)/
+# 廎 庼 [qing3] /Raum (S)/kleine Halle (S)/
+# Ver 2026-12-07T10:37:07Z nikolaus Stat-Verif >Verbesserung
+廎 庼 [qing3] /Raum (S)/kleine Halle, Saal (S)/
 
 # ID-e01wn5j
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -411425,7 +411457,9 @@ Ct機 Ct机 [C t ji1] /Computertomograph, CT (S, Med, Tech)/
 # Ver 2022-10-31T20:14:51Z BiGF00T Stat-New >Kein Leerzeichen vor Komma.
 # 肉末 肉末 [rou4 mo4] /Hackfleisch, Gehacktes (S, Ess)/
 # Ver 2026-01-17T07:55:43Z nikolaus Stat-New >Verbesserung
-肉末 肉末 [rou4 mo4] /Hackfleisch, das Gehackte (Gehacktes) (S, Ess)/
+# 肉末 肉末 [rou4 mo4] /Hackfleisch, das Gehackte (Gehacktes) (S, Ess)/
+# Ver 2026-12-07T10:11:51Z nikolaus Stat-New >Verbesserung
+肉末 肉末 [rou4 mo4] /Hackfleisch, Mett, das Gehackte (Gehacktes) (S, Ess)/
 
 # ID-f79MO5e
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -414547,7 +414581,9 @@ Ct機 Ct机 [C t ji1] /Computertomograph, CT (S, Med, Tech)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 檸檬水 柠檬水 [ning2 meng2 shui3] /Brauselimonade (S)/Limonade (S)/
 # Ver 2025-07-31T16:57:21Z nikolaus Stat-New >Verbesserung 
-檸檬水 柠檬水 [ning2 meng2 shui3] /Brauselimonade (S, Ess)/Limonade (S, Ess)/
+# 檸檬水 柠檬水 [ning2 meng2 shui3] /Brauselimonade (S, Ess)/Limonade (S, Ess)/
+# Ver 2026-12-07T10:15:41Z nikolaus Stat-New >Verbesserung
+檸檬水 柠檬水 [ning2 meng2 shui3] /Brauselimonade (S, Ess)/Limonade, Limo (ugs) (S, Ess)/
 
 # ID-f84wD7X
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -415001,7 +415037,9 @@ Ct機 Ct机 [C t ji1] /Computertomograph, CT (S, Med, Tech)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 掃帚 扫帚 [sao4 zhou5] /(Kehr)Besen (S)/Feger/
 # Ver 2022-02-06T00:12:56Z nikolaus Stat-New >Wortart
-掃帚 扫帚 [sao4 zhou5] /(Kehr)Besen (S)/Feger (S)/
+# 掃帚 扫帚 [sao4 zhou5] /(Kehr)Besen (S)/Feger (S)/
+# Ver 2026-12-07T13:10:52Z nikolaus Stat-New >Verbesserung
+掃帚 扫帚 [sao4 zhou5] /Kehrbesen, Besen (S)/Feger (S)/
 
 # ID-f85cW3X
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -439484,7 +439522,9 @@ v形皮帶 V形皮带 [v xing2 pi2 dai4] /Keilriemen (S, Tech)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 糧倉 粮仓 [liang2 cang1] /Getreidespeicher (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-糧倉 粮仓 [liang2 cang1] /Getreidespeicher (S)/
+# 糧倉 粮仓 [liang2 cang1] /Getreidespeicher (S)/
+# Ver 2026-12-07T10:35:01Z nikolaus Stat-New >Verbesserung
+糧倉 粮仓 [liang2 cang1] /Getreidespeicher, Getreidesilo, Silo (S, Agrar)/
 
 # ID-g18uP8f
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -439632,7 +439672,9 @@ v形皮帶 V形皮带 [v xing2 pi2 dai4] /Keilriemen (S, Tech)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 小藍企鵝 小蓝企鹅 [xiao3 lan2 qi3 e2] /Zwergpinguin (Bio)/
 # Ver 2020-02-14T16:27:28Z nikolaus Stat-New >Verbesserung
-小藍企鵝 小蓝企鹅 [xiao3 lan2 qi3 e2] /Zwergpinguin (S, Zool)/
+# 小藍企鵝 小蓝企鹅 [xiao3 lan2 qi3 e2] /Zwergpinguin (S, Zool)/
+# Ver 2026-12-07T12:54:15Z nikolaus Stat-New >Verbesserung
+小藍企鵝 小蓝企鹅 [xiao3 lan2 qi3 e2] /Zwergpinguin (lat: Eudyptula minor) (S, Zool)/
 
 # ID-g18FL8B
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -440158,7 +440200,9 @@ v形皮帶 V形皮带 [v xing2 pi2 dai4] /Keilriemen (S, Tech)/
 
 # ID-g19pz5l
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
-衰變 衰变 [shuai1 bian4] /Zerfall (S)/
+# 衰變 衰变 [shuai1 bian4] /Zerfall (S)/
+# Ver 2026-12-07T10:44:21Z nikolaus Stat-Verif >Verbesserung
+衰變 衰变 [shuai1 bian4] /Zerfall, Verfall, Ruin (S)/
 
 # ID-g19pZ8B
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -443507,6 +443551,10 @@ v形皮帶 V形皮带 [v xing2 pi2 dai4] /Keilriemen (S, Tech)/
 # 紗廠 纱厂 [sha1 chang3] /Spinnerei (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 紗廠 纱厂 [sha1 chang3] /Spinnerei (S)/
+
+# ID-g24kp3P
+# Ver 2026-12-07T10:53:27Z nikolaus Stat-New >Neu
+托加袍 托加袍 [tuo1 jia1 pao2] /Toga (röm. Gewand) (S)/
 
 # ID-g24ku9G
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -500599,7 +500647,9 @@ UV幅射器 UV幅射器 [U V fu2 she4 qi4] /UV-Strahler (S, Tech)/
 # Ver 2017-12-02T06:56:03Z msp Stat-New >Ergänzungen
 # 自行車 自行车 [zi4 xing2 che1] /Fahrrad; Rad; Bsp.: 騎自行車 骑自行车 -- mit dem Fahrrad fahren; Bsp.: 跳下自行車 跳下自行车 -- vom Fahrrad springen/
 # Ver 2022-03-17T13:53:43Z nikolaus Stat-New >Verbesserung
-自行車 自行车 [zi4 xing2 che1] /Fahrrad, Rad (S); Bsp.: 騎自行車 骑自行车 -- mit dem Fahrrad fahren; Bsp.: 跳下自行車 跳下自行车 -- vom Fahrrad springen/
+# 自行車 自行车 [zi4 xing2 che1] /Fahrrad, Rad (S); Bsp.: 騎自行車 骑自行车 -- mit dem Fahrrad fahren; Bsp.: 跳下自行車 跳下自行车 -- vom Fahrrad springen/
+# Ver 2026-12-07T10:30:14Z nikolaus Stat-New >Verbesserung
+自行車 自行车 [zi4 xing2 che1] /Fahrrad, Rad, (Dialekt), Radl (S); Bsp.: 騎自行車 骑自行车 -- mit dem Fahrrad fahren; Bsp.: 跳下自行車 跳下自行车 -- vom Fahrrad springen/
 
 # ID-h03Ct7G
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -517732,7 +517782,9 @@ B級 B级 [B ji2] /B-Klasse (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 健康 健康 [jian4 kang1] /gesund (S)/Gesundheit (S)/
 # Ver 2020-07-15T20:30:46Z nikolaus Stat-New >Verbesserung 
-健康 健康 [jian4 kang1] /gesund (Adj)/Gesundheit (S)/
+# 健康 健康 [jian4 kang1] /gesund (Adj)/Gesundheit (S)/
+# Ver 2026-12-07T10:58:35Z nikolaus Stat-New >Verbesserung
+健康 健康 [jian4 kang1] /gesund (Adj)/Gesundheit (S, Med)/Wohlergehen, Wohl (S)/
 
 # ID-h27PP6D
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -540706,6 +540758,10 @@ B級 B级 [B ji2] /B-Klasse (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 玫瑰革命 玫瑰革命 [mei2 gui1 ge2 ming4] /Rosenrevolution (S, Gesch)/
 
+# ID-h60gv5E
+# Ver 2026-12-07T13:14:45Z nikolaus Stat-New >Neu
+愛的剝奪 爱的剥夺 [ai4 de5 bo1 duo2] /Liebesentzug (S, Psych)/
+
 # ID-h60hF5R
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 關塔那摩 关塔那摩 [guan1 ta3 na4 mo2] /Guantánamo (u.E.) (Geo)/
@@ -558094,7 +558150,9 @@ SIM卡 SIM卡 [S I M ka3] /SIM-Karte (Lehnwort) (S, EDV)/
 
 # ID-h84Fh7J
 # Ver 2026-12-06T08:11:36Z nikolaus Stat-New >Neu
-炮管 炮管 [pao4 guan3] /Kanonenrohr, Geschützrohr (S,Mil)/
+# 炮管 炮管 [pao4 guan3] /Kanonenrohr, Geschützrohr (S,Mil)/
+# Ver 2026-12-07T07:28:12Z nikolaus Stat-New >Formatfehler
+炮管 炮管 [pao4 guan3] /Kanonenrohr, Geschützrohr (S, Mil)/
 
 # ID-h84Fj7h
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -592799,6 +592857,12 @@ Y染色體 Y染色体 [Y ran3 se4 ti3] /Y-Chromosom (S, Bio)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 拓扑 拓扑 [tuo4 pu1] /räumliche Struktur, Topologie (S, Math)/
 
+# ID-i33nT0s
+# Ver 2026-12-07T07:48:41Z nikolaus Stat-New >Neu
+# 小矮人 小矮人 [xiao3 ai3 ren2] /kleiner Zwerg, kleines Männchen, Zwergerl (S)/
+# Ver 2026-12-07T07:51:30Z nikolaus Stat-New >Verbesserung 
+小矮人 小矮人 [xiao3 ai3 ren2] /kleiner Zwerg, kleines Männchen (S)/Zwergerl, Zwergel (S)/
+
 # ID-i33oO9I
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 絮叨 絮叨 [xu4 dao1] /quasseln (u.E.) (V)/
@@ -610793,7 +610857,9 @@ X射線譜學 X射线谱学 [X she4 xian4 pu3 xue2] /Röntgenspektroskopie (S, P
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 宰客 宰客 [zai3 ke4] /den Gast/Kunden über den Tisch ziehen/
 # Ver 2022-04-15T10:50:58Z nikolaus Stat-New >Verbesserung 
-宰客 宰客 [zai3 ke4] /(den Gast) Kunden über den Tisch ziehen (V)/
+# 宰客 宰客 [zai3 ke4] /(den Gast) Kunden über den Tisch ziehen (V)/
+# Ver 2026-12-07T10:22:27Z nikolaus Stat-New >Verbesserung
+宰客 宰客 [zai3 ke4] /(den Gast) Kunden über den Tisch ziehen (V)/Nepp, Abzocke (S)/
 
 # ID-i57We1P
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
@@ -655791,7 +655857,9 @@ V型腱鞘炎 V型腱鞘炎 [V xing2 jian4 qiao4 yan2] /V-Phlegmone (eitrische E
 # Ver 2019-12-10T15:21:36Z nikolaus Stat-New >Wikipedia
 # 角 角 [jiao3] /Radikal Nr. 148 = Horn, Ecke (Sprachw)/Ecke, Horn, Viertel (S)/ZEW für Geld (Zähl)/
 # Ver 2020-03-23T16:59:02Z nikolaus Stat-New >Verbesserung
-角 角 [jiao3] /Radikal Nr. 148 = Horn, Ecke (Sprachw)/Winkel (S, Math)/Ecke, Horn, Viertel (S)/ZEW für Geld (Zähl)/
+# 角 角 [jiao3] /Radikal Nr. 148 = Horn, Ecke (Sprachw)/Winkel (S, Math)/Ecke, Horn, Viertel (S)/ZEW für Geld (Zähl)/
+# Ver 2026-12-07T09:48:44Z nikolaus Stat-New >Verbesserung
+角 角 [jiao3] /Radikal Nr. 148 = Horn, Ecke (Sprachw)/Winkel (S, Math)/Ecke, Horn, Viertel (S)/(Dialekt) Eck (S)/ZEW für Geld (Zähl)/
 
 # ID-j21ep5C
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -670184,7 +670252,9 @@ CD自動接紙裝置 CD自动接纸装置 [C D zi4 dong4 jie1 zhi3 zhuang1 zhi4]
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 自我 自我 [zi4 wo3] /Selbst (S, Philos)/
 # Ver 2024-12-17T12:22:56Z nikolaus Stat-New >Verbesserung 
-自我 自我 [zi4 wo3] /Selbst (S, Philos)/sich selbst (Pron)/
+# 自我 自我 [zi4 wo3] /Selbst (S, Philos)/sich selbst (Pron)/
+# Ver 2026-12-07T09:46:46Z nikolaus Stat-New >Verbesserung
+自我 自我 [zi4 wo3] /Selbst (S, Philos)/das Ich, Ego (S, Psych)/sich selbst (Pron)/
 
 # ID-j40PF8m
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -685800,7 +685870,9 @@ X光照片 X光照片 [X guang1 zhao4 pian4] /Röntgenaufnahme (S)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 工業煙囪 工业烟囱 [gong1 ye4 yan1 cong1] /Fabrikschornstein (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-工業煙囪 工业烟囱 [gong1 ye4 yan1 cong1] /Fabrikschornstein (S)/
+# 工業煙囪 工业烟囱 [gong1 ye4 yan1 cong1] /Fabrikschornstein (S)/
+# Ver 2026-12-07T13:22:18Z nikolaus Stat-New >Verbesserung
+工業煙囪 工业烟囱 [gong1 ye4 yan1 cong1] /Fabrikschornstein, Fabrikschlot (S, Arch)/
 
 # ID-j62pQ3q
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -697540,7 +697612,9 @@ R剋 R克 [R ke4] /Ronnagramm (Symbol Rg, Gewichtseinheit) (S, Phys)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 樣子 样子 [yang4 zi5] /Ausdruck (u.E.) (S)/Aussehen, Erscheinung (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-樣子 样子 [yang4 zi5] /Ausdruck (S)/Aussehen, Erscheinung (S)/
+# 樣子 样子 [yang4 zi5] /Ausdruck (S)/Aussehen, Erscheinung (S)/
+# Ver 2026-12-07T10:23:22Z nikolaus Stat-New >Verbesserung
+樣子 样子 [yang4 zi5] /Ausdruck (S)/Aussehen, Erscheinung, Look (S)/
 
 # ID-j78SG1g
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -701594,7 +701668,9 @@ A片 A片 [A pian4] /Pornofilm, Film für Erwachsene (A=Adults) (S, Film)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 史詩 史诗 [shi3 shi1] /Epos (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-史詩 史诗 [shi3 shi1] /Epos (S)/
+# 史詩 史诗 [shi3 shi1] /Epos (S)/
+# Ver 2026-12-07T10:00:04Z nikolaus Stat-New >Verbesserung
+史詩 史诗 [shi3 shi1] /Epos, Epik, Heldengedicht (S, Lit)/
 
 # ID-j84PJ7A
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -707431,7 +707507,9 @@ AD轉換器 AD转换器 [A D zhuan3 huan4 qi4] /AD-Wandler (S, Tech)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 煙囪 烟囱 [yan1 cong1] /Gaskanal (u.E.) (S)/Kamin (u.E.) (S)/Luftschacht (u.E.) (S)/Schlot (u.E.) (S)/Schornstein (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-煙囪 烟囱 [yan1 cong1] /Gaskanal (S)/Kamin (S)/Luftschacht (S)/Schlot (S)/Schornstein (S)/
+# 煙囪 烟囱 [yan1 cong1] /Gaskanal (S)/Kamin (S)/Luftschacht (S)/Schlot (S)/Schornstein (S)/
+# Ver 2026-12-07T10:02:34Z nikolaus Stat-New >Verbesserung
+煙囪 烟囱 [yan1 cong1] /Gaskanal (S)/Kamin (S)/Luftschacht (S)/Schlot, Esse (S)/Schornstein (S)/
 
 # ID-j92OG4K
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -747398,6 +747476,10 @@ B大調 B大调 [B da4 diao4] /H-Dur (S, Mus)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 謝晉元 谢晋元 [xie4 jin4 yuan2] /Xie Jinyuan (Eig, Pers, 1905 - 1941)/
 
+# ID-k50to9S
+# Ver 2026-12-07T13:09:52Z nikolaus Stat-New >Neu
+小掃帚 小扫帚 [xiao3 sao3 zhou3] /Handfeger, Kehrbesen, Handbesen (S)/
+
 # ID-k50tL3c
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 押韻 押韵 [ya2 yun4] /Reim (u.E.) (S)/Wortspiel (u.E.) (S)/reimen (u.E.) (V)/
@@ -751694,7 +751776,9 @@ ANSI標準代號 ANSI标准代号 [A N S I biao1 zhun3 dai4 hao4] /ANSI-Code (S,
 # Ver 2020-02-14T16:28:22Z nikolaus Stat-New >Verbesserung
 # 紳士企鵝 绅士企鹅 [shen1 shi4 qi3 e2] /Eselspinguin (Pygoscelis papua) (S,Zool)/
 # Ver 2021-01-21T13:58:48Z nikolaus Stat-New >Verbesserung
-紳士企鵝 绅士企鹅 [shen1 shi4 qi3 e2] /Eselspinguin (Pygoscelis papua) (S, Zool)/
+# 紳士企鵝 绅士企鹅 [shen1 shi4 qi3 e2] /Eselspinguin (Pygoscelis papua) (S, Zool)/
+# Ver 2026-12-07T12:49:47Z nikolaus Stat-New >Verbesserung
+紳士企鵝 绅士企鹅 [shen1 shi4 qi3 e2] /Eselspinguin (lat: Pygoscelis papua) (S, Zool)/
 
 # ID-k56ih4R
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -762121,7 +762205,9 @@ A大調 A大调 [A da4 diao4] /A-Dur (S, Mus)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 畜生 畜生 [chu4 sheng1] /Vieh, Tier, Haustier, (Schimpfwort) Schwein (S)/
 # Ver 2025-12-17T21:58:08Z nikolaus Stat-New >Verbesseung
-畜生 畜生 [chu4 sheng1] /Vieh, Tier, Haustier (S, Agrar)/(Schimpfwort) Schwein (S)/
+# 畜生 畜生 [chu4 sheng1] /Vieh, Tier, Haustier (S, Agrar)/(Schimpfwort) Schwein (S)/
+# Ver 2026-12-07T11:01:13Z nikolaus Stat-New >Verbesserung
+畜生 畜生 [chu4 sheng1] /Vieh, Tier, Haustier, Wutz (S, Agrar)/(Schimpfwort) Schwein (S)/
 
 # ID-k71eh4V
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -765765,7 +765851,9 @@ A大調 A大调 [A da4 diao4] /A-Dur (S, Mus)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
 # 企鵝 企鹅 [qi3 e2] /Pinguin (S)/
 # Ver 2020-01-04T16:57:37Z nikolaus Stat-Verif >Verbesserung
-企鵝 企鹅 [qi3 e2] /Pinguin (S, Zool)/
+# 企鵝 企鹅 [qi3 e2] /Pinguin (S, Zool)/
+# Ver 2026-12-07T12:51:58Z nikolaus Stat-Verif >Verbesserung
+企鵝 企鹅 [qi3 e2] /Pinguin, Pinguine (lat: Spheniscidae) (S, Zool)/
 
 # ID-k75Uw6V
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -780672,6 +780760,12 @@ CRT陰極射線管曝光機 CRT阴极射线管曝光机 [C R T yin1 ji2 she4 xia
 # Ver 2021-10-31T12:06:55Z nikolaus Stat-Verif 004>4000+ neue Einträge
 珛 珛 [xiu4] /schnell verderbender Jade (S)/
 
+# ID-k97io1Z
+# Ver 2026-12-07T13:03:24Z nikolaus Stat-New >Neu
+# 爵士鼓刷 爵士鼓刷 [jue2 shi4 gu3 shua1] /Jazzbesen (für Schlagzeug) (S, Mus)/
+# Ver 2026-12-07T13:06:19Z nikolaus Stat-New >Erweiterung
+爵士鼓刷 爵士鼓刷 [jue2 shi4 gu3 shua1] /Jazzbesen (für Schlagzeug), Trommelbesen (S, Mus)/
+
 # ID-k97ip0M
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
 液態 液态 [ye4 tai4] /flüssiger Zustand (Aggregatzustand) (S, Phys)/flüssig (Adj, Phys)/
@@ -784464,7 +784558,9 @@ U池 U池 [U chi2] /Halfpipe (S)/
 
 # ID-l02vg6y
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
-擁擠 拥挤 [yong1 ji3] /sich drängen (V)/gedrängt (Adj)/Gedränge (S)/
+# 擁擠 拥挤 [yong1 ji3] /sich drängen (V)/gedrängt (Adj)/Gedränge (S)/
+# Ver 2026-12-07T09:55:04Z nikolaus Stat-Verif >Verbesserung
+擁擠 拥挤 [yong1 ji3] /sich drängen (V)/gedrängt (Adj)/Gedränge, Enge (S)/
 
 # ID-l02vg6C
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -793844,7 +793940,9 @@ U池 U池 [U chi2] /Halfpipe (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 工廠煙囪 工厂烟囱 [gong1 chang3 yan1 cong1] /Fabrikschornstein (S)/
 # Ver 2024-08-22T12:14:52Z nikolaus Stat-New >Verbesserung 
-工廠煙囪 工厂烟囱 [gong1 chang3 yan1 cong1] /Fabrikschornstein (S, Arch)/
+# 工廠煙囪 工厂烟囱 [gong1 chang3 yan1 cong1] /Fabrikschornstein (S, Arch)/
+# Ver 2026-12-07T13:21:53Z nikolaus Stat-New >Verbesserung
+工廠煙囪 工厂烟囱 [gong1 chang3 yan1 cong1] /Fabrikschornstein, Fabrikschlot (S, Arch)/
 
 # ID-l15OE9E
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -867568,7 +867666,9 @@ D日 D日 [D ri4] /D-Day (S, temp)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 習俗 习俗 [xi2 su2] /Brauch (S)/Sitte/
 # Ver 2022-01-18T09:47:00Z nikolaus Stat-New >Wortart
-習俗 习俗 [xi2 su2] /Brauch (S)/Sitte (S)/
+# 習俗 习俗 [xi2 su2] /Brauch (S)/Sitte (S)/
+# Ver 2026-12-07T11:02:35Z nikolaus Stat-New >Verbesserung
+習俗 习俗 [xi2 su2] /Brauch, Usus (S)/Sitte (S)/
 
 # ID-m19Cr7E
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -921603,7 +921703,9 @@ Java遠程方法調用 Java远程方法调用 [J a v a yuan3 cheng2 fang1 fa3 di
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
 # 豬 猪 [zhu1] /Hausschwein, Schwein (S, Bio)/
 # Ver 2019-12-31T11:55:51Z nikolaus Stat-Verif >Verbesserung
-豬 猪 [zhu1] /Hausschwein, Schwein (S, Zool)/
+# 豬 猪 [zhu1] /Hausschwein, Schwein (S, Zool)/
+# Ver 2026-12-07T11:00:18Z nikolaus Stat-Verif >Verbesserung
+豬 猪 [zhu1] /Hausschwein, Schwein, Wutz (S, Zool)/
 
 # ID-m96xT6D
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -944884,6 +944986,10 @@ CD播放機 CD播放机 [C D bo1 fang4 ji1] /CD-Player (S)/
 # 成教 成教 [cheng2 jiao4] /Erwachsenenbildung, zusätzliche Bildungsangebote (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 成教 成教 [cheng2 jiao4] /Erwachsenenbildung, zusätzliche Bildungsangebote (S)/
+
+# ID-n29Ds3Z
+# Ver 2026-12-07T13:25:13Z nikolaus Stat-New >Neu
+火山通道 火山通道 [huo3 shan1 tong1 dao4] /Eruptionsschlot (Vulkan) (S, Geol)/
 
 # ID-n29DF2A
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -1009579,7 +1009685,9 @@ X射線天文學 X射线天文学 [X she4 xian4 tian1 wen2 xue2] /Röntgenastron
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 海峽 海峡 [hai3 xia2] /Kanal (S)/Meerenge (S)/Schlund (S)/
 # Ver 2023-09-11T08:26:22Z nikolaus Stat-New >Verbesserung 
-海峽 海峡 [hai3 xia2] /Kanal (S, Geo)/Meerenge (S, Geo)/Schlund (S)/
+# 海峽 海峡 [hai3 xia2] /Kanal (S, Geo)/Meerenge (S, Geo)/Schlund (S)/
+# Ver 2026-12-07T10:42:48Z nikolaus Stat-New >Verbesserung
+海峽 海峡 [hai3 xia2] /Kanal (S, Geo)/Meerenge, Sund (S, Geo)/Schlund (S)/
 
 # ID-o20GP5i
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -1009919,7 +1010027,9 @@ X射線天文學 X射线天文学 [X she4 xian4 tian1 wen2 xue2] /Röntgenastron
 # Ver 2017-12-03T18:46:45Z msp Stat-New >Ergänzungen
 # 春天 春天 [chun1 tian1] /Frühling; Bsp.: 春天到了。 春天到了。 -- Der Frühling ist gekommen./
 # Ver 2022-03-17T14:16:43Z nikolaus Stat-New >Verbesserung
-春天 春天 [chun1 tian1] /Frühling (S, Met); Bsp.: 春天到了。 春天到了。 -- Der Frühling ist gekommen./
+# 春天 春天 [chun1 tian1] /Frühling (S, Met); Bsp.: 春天到了。 春天到了。 -- Der Frühling ist gekommen./
+# Ver 2026-12-07T10:10:13Z nikolaus Stat-New >Verbesserung
+春天 春天 [chun1 tian1] /Lenz (S)/Frühling (S, Met); Bsp.: 春天到了。 春天到了。 -- Der Frühling ist gekommen./
 
 # ID-o21bv4o
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -1049829,7 +1049939,9 @@ BB式膠印機構 BB型胶印机构 [B B shi4 jiao1 yin4 ji1 gou4] /Gummigummidr
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 煙囪清掃工 烟囱清扫工 [yan1 cong1 qing1 sao4 gong1] /Schornsteinfeger (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-煙囪清掃工 烟囱清扫工 [yan1 cong1 qing1 sao4 gong1] /Schornsteinfeger (S)/
+# 煙囪清掃工 烟囱清扫工 [yan1 cong1 qing1 sao4 gong1] /Schornsteinfeger (S)/
+# Ver 2026-12-07T13:18:27Z nikolaus Stat-New >Verbesserung
+煙囪清掃工 烟囱清扫工 [yan1 cong1 qing1 sao4 gong1] /Schornsteinfeger, (Dialekt) Schlotfeger (S)/
 
 # ID-o77Jh1K
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -1064223,7 +1064335,9 @@ X射線光電子光譜學 X射线光电子光谱学 [X she4 xian4 guang1 dian4 z
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 常規 常规 [chang2 gui1] /konventionell, Konvention, Routine, allgemeiner Brauch (S)/
 # Ver 2022-12-05T09:58:24Z nikolaus Stat-New >Verbesserung
-常規 常规 [chang2 gui1] /konventionell (Adj)/Konvention, Routine, allgemeiner Brauch (S)/
+# 常規 常规 [chang2 gui1] /konventionell (Adj)/Konvention, Routine, allgemeiner Brauch (S)/
+# Ver 2026-12-07T11:02:57Z nikolaus Stat-New >Verbesserung
+常規 常规 [chang2 gui1] /konventionell (Adj)/Konvention, Routine, allgemeiner Brauch, Usus (S)/
 
 # ID-o97QW9b
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
