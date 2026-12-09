@@ -1,7 +1,7 @@
 ﻿# HanDeDict
 # Kollaborativ entwickeltes, freies chinesisch-deutsches Wörterbuch
 # Veröffentlicht von Gábor L Ugray
-# Datenstand: 2026-12-08T02:30:02Z
+# Datenstand: 2026-12-09T02:30:01Z
 #
 # Lizenz: CC-BY-SA 3.0
 # https://creativecommons.org/licenses/by-sa/3.0/deed.de
@@ -500649,7 +500649,9 @@ UV幅射器 UV幅射器 [U V fu2 she4 qi4] /UV-Strahler (S, Tech)/
 # Ver 2022-03-17T13:53:43Z nikolaus Stat-New >Verbesserung
 # 自行車 自行车 [zi4 xing2 che1] /Fahrrad, Rad (S); Bsp.: 騎自行車 骑自行车 -- mit dem Fahrrad fahren; Bsp.: 跳下自行車 跳下自行车 -- vom Fahrrad springen/
 # Ver 2026-12-07T10:30:14Z nikolaus Stat-New >Verbesserung
-自行車 自行车 [zi4 xing2 che1] /Fahrrad, Rad, (Dialekt), Radl (S); Bsp.: 騎自行車 骑自行车 -- mit dem Fahrrad fahren; Bsp.: 跳下自行車 跳下自行车 -- vom Fahrrad springen/
+# 自行車 自行车 [zi4 xing2 che1] /Fahrrad, Rad, (Dialekt), Radl (S); Bsp.: 騎自行車 骑自行车 -- mit dem Fahrrad fahren; Bsp.: 跳下自行車 跳下自行车 -- vom Fahrrad springen/
+# Ver 2026-12-08T06:25:53Z nikolaus Stat-New >Format
+自行車 自行车 [zi4 xing2 che1] /Fahrrad, Rad, (Dialekt) Radl (S); Bsp.: 騎自行車 骑自行车 -- mit dem Fahrrad fahren; Bsp.: 跳下自行車 跳下自行车 -- vom Fahrrad springen/
 
 # ID-h03Ct7G
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
