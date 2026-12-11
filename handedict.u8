@@ -1,7 +1,7 @@
 ﻿# HanDeDict
 # Kollaborativ entwickeltes, freies chinesisch-deutsches Wörterbuch
 # Veröffentlicht von Gábor L Ugray
-# Datenstand: 2026-12-10T02:30:02Z
+# Datenstand: 2026-12-11T02:30:01Z
 #
 # Lizenz: CC-BY-SA 3.0
 # https://creativecommons.org/licenses/by-sa/3.0/deed.de
@@ -286523,7 +286523,9 @@ n階行列式 n阶行列式 [n jie1 hang2 lie4 shi4] /Determinante der Ordnung n
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 俊彥 俊彦 [jun4 yan4] /ein gebildeter, stattlicher und ehrenhafter Mensch (u.E.) (S, Gesch)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-俊彥 俊彦 [jun4 yan4] /ein gebildeter, stattlicher und ehrenhafter Mensch (S, Gesch)/
+# 俊彥 俊彦 [jun4 yan4] /ein gebildeter, stattlicher und ehrenhafter Mensch (S, Gesch)/
+# Ver 2026-12-10T12:58:24Z nikolaus Stat-New >Verbesserung
+俊彥 俊彦 [jun4 yan4] /ein gebildeter, stattlicher und ehrenhafter Mensch (Trde)/
 
 # ID-e04Dp0R
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -1054023,7 +1054025,9 @@ X射線光電子光譜學 X射线光电子光谱学 [X she4 xian4 guang1 dian4 z
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 自相似 自相似 [zi4 xiang1 si4] /Selbstähnlichkeit (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-自相似 自相似 [zi4 xiang1 si4] /Selbstähnlichkeit (S)/
+# 自相似 自相似 [zi4 xiang1 si4] /Selbstähnlichkeit (S)/
+# Ver 2026-12-10T11:03:21Z nikolaus Stat-New >Verbesserung
+自相似 自相似 [zi4 xiang1 si4] /Selbstähnlichkeit (S, Math)/
 
 # ID-o83Li9x
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
