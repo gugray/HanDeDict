@@ -1,7 +1,7 @@
 ﻿# HanDeDict
 # Kollaborativ entwickeltes, freies chinesisch-deutsches Wörterbuch
 # Veröffentlicht von Gábor L Ugray
-# Datenstand: 2026-12-11T02:30:01Z
+# Datenstand: 2026-12-12T02:30:01Z
 #
 # Lizenz: CC-BY-SA 3.0
 # https://creativecommons.org/licenses/by-sa/3.0/deed.de
@@ -286525,7 +286525,9 @@ n階行列式 n阶行列式 [n jie1 hang2 lie4 shi4] /Determinante der Ordnung n
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 俊彥 俊彦 [jun4 yan4] /ein gebildeter, stattlicher und ehrenhafter Mensch (S, Gesch)/
 # Ver 2026-12-10T12:58:24Z nikolaus Stat-New >Verbesserung
-俊彥 俊彦 [jun4 yan4] /ein gebildeter, stattlicher und ehrenhafter Mensch (Trde)/
+# 俊彥 俊彦 [jun4 yan4] /ein gebildeter, stattlicher und ehrenhafter Mensch (Trde)/
+# Ver 2026-12-11T07:45:13Z nikolaus Stat-New >Verbesserung 
+俊彥 俊彦 [jun4 yan4] /ein gebildeter, stattlicher und ehrenhafter Mensch (Redew)/
 
 # ID-e04Dp0R
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -932922,7 +932924,9 @@ Java遠程方法調用 Java远程方法调用 [J a v a yuan3 cheng2 fang1 fa3 di
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 舌面音 舌面音 [she2 mian4 yin1] /Laminal; mit dem Zungenblatt gebildeter Sprachlaut/
 # Ver 2020-07-13T14:21:41Z nikolaus Stat-New >Verbesserung 
-舌面音 舌面音 [she2 mian4 yin1] /Laminal; mit dem Zungenblatt gebildeter Sprachlaut (S)/
+# 舌面音 舌面音 [she2 mian4 yin1] /Laminal; mit dem Zungenblatt gebildeter Sprachlaut (S)/
+# Ver 2026-12-11T07:46:42Z nikolaus Stat-New >Verbesserung 
+舌面音 舌面音 [she2 mian4 yin1] /Laminal (mit dem Zungenblatt gebildeter Laut) (S, Sprachw)/
 
 # ID-n12zY7s
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
