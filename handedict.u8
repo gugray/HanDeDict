@@ -1,7 +1,7 @@
 ﻿# HanDeDict
 # Kollaborativ entwickeltes, freies chinesisch-deutsches Wörterbuch
 # Veröffentlicht von Gábor L Ugray
-# Datenstand: 2026-12-12T02:30:01Z
+# Datenstand: 2026-12-13T02:30:02Z
 #
 # Lizenz: CC-BY-SA 3.0
 # https://creativecommons.org/licenses/by-sa/3.0/deed.de
@@ -173770,6 +173770,10 @@ mm地面以上 mm地面以上 [m m di4 mian4 yi3 shang4] /mm Höhe über Boden (
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 科研人員 科研人员 [ke1 yan2 ren2 yuan2] /Forscher (S)/
 
+# ID-c46gO6D
+# Ver 2026-12-12T07:39:15Z nikolaus Stat-New >Neu
+亞曆山德裡亞 亚历山德里亚 [ya4 li4 shan1 de2 li3 ya4] /Alessandria (Stadt in Italien) (Geo)/
+
 # ID-c46hV2P
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 美國法警 美国法警 [mei3 guo2 fa3 jing3] /United States Marshals Service (u.E.)/
@@ -286527,7 +286531,9 @@ n階行列式 n阶行列式 [n jie1 hang2 lie4 shi4] /Determinante der Ordnung n
 # Ver 2026-12-10T12:58:24Z nikolaus Stat-New >Verbesserung
 # 俊彥 俊彦 [jun4 yan4] /ein gebildeter, stattlicher und ehrenhafter Mensch (Trde)/
 # Ver 2026-12-11T07:45:13Z nikolaus Stat-New >Verbesserung 
-俊彥 俊彦 [jun4 yan4] /ein gebildeter, stattlicher und ehrenhafter Mensch (Redew)/
+# 俊彥 俊彦 [jun4 yan4] /ein gebildeter, stattlicher und ehrenhafter Mensch (Redew)/
+# Ver 2026-12-12T08:43:28Z nikolaus Stat-New >Verbesserung
+俊彥 俊彦 [jun4 yan4] /ein sowohl gebildeter und intelligenter als auch gutaussehender Mensch (S)/
 
 # ID-e04Dp0R
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -715787,7 +715793,9 @@ I型印刷機組 I型印刷机组 [I xing2 yin4 shua4 ji1 zu3] /I-Druckwerk (S, 
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 俊彥 俊彥 [jun4 yan4] /ein sowohl gebildeter und intelligenter als auch gutaussehender Mensch (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-俊彥 俊彥 [jun4 yan4] /ein sowohl gebildeter und intelligenter als auch gutaussehender Mensch (S)/
+# 俊彥 俊彥 [jun4 yan4] /ein sowohl gebildeter und intelligenter als auch gutaussehender Mensch (S)/
+# Ver 2026-12-12T08:44:27Z nikolaus Stat-New >löschen
+俊彥 俊彥 [jun4 yan4] /*** löschen (X)/
 
 # ID-k04yv8F
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -812255,6 +812263,10 @@ DVD驅動器 DVD驱动器 [D V D qu1 dong4 qi4] /DVD-Laufwerk (S, EDV)/
 # Ver 2022-04-10T20:20:20Z nikolaus Stat-New >Verbesserung 
 大乙 大乙 [da4 yi3] /Weltall (S, Astron)/
 
+# ID-l41hj1J
+# Ver 2026-12-12T07:29:20Z nikolaus Stat-New >Neu
+埃爾德 埃尔德 [ai1 er3 de2] /Hélder (Eig, Vorn)/
+
 # ID-l41hL7o
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 山泥傾瀉 山泥倾泻 [shan1 ni2 qing1 xie4] /Erdrutsch (u.E.) (S, Geol)/
@@ -880875,7 +880887,9 @@ x射線研究 x射线研究 [x she4 xian4 yan2 jiu1] /röntgenologische Forschun
 
 # ID-m37Sl3n
 # Ver 2020-03-28T12:07:35Z nikolaus Stat-New >Neu
-翁貝托埃科 翁贝托埃科 [weng1 bei4 tuo1 ai1 ke1] /Umberto Eco (Eig, Pers, 1932 - 2016)/
+# 翁貝托埃科 翁贝托埃科 [weng1 bei4 tuo1 ai1 ke1] /Umberto Eco (Eig, Pers, 1932 - 2016)/
+# Ver 2026-12-12T07:35:27Z nikolaus Stat-New >Verbesserung 
+翁貝托埃科 翁贝托埃科 [weng1 bei4 tuo1 ai1 ke1] /Umberto Eco (ital. Schriftsteller und Philosoph) (Eig, Pers, 1932-2016)/
 
 # ID-m37SA6e
 # Ver 2021-10-31T12:06:55Z nikolaus Stat-Verif 004>4000+ neue Einträge
@@ -895126,6 +895140,10 @@ LG集團 LG集团 [L G ji2 tuan2] /L.G. Mart Co. Ltd. (Org, Wirtsch)/
 # 段隨 段随 [duan4 sui2] /Duan Sui (u.E.) (Eig, Pers,  - 386)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 段隨 段随 [duan4 sui2] /Duan Sui (Eig, Pers, - 386)/
+
+# ID-m58WM7u
+# Ver 2026-12-12T07:41:03Z nikolaus Stat-New >Neu
+亞曆山德羅 亚历山德罗 [ya4 li4 shan1 de2 luo1] /Alessandro  (Eig, Vorn)/
 
 # ID-m58Xq8L
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
