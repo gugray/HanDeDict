@@ -1,7 +1,7 @@
 ﻿# HanDeDict
 # Kollaborativ entwickeltes, freies chinesisch-deutsches Wörterbuch
 # Veröffentlicht von Gábor L Ugray
-# Datenstand: 2026-12-13T02:30:02Z
+# Datenstand: 2026-12-14T02:30:01Z
 #
 # Lizenz: CC-BY-SA 3.0
 # https://creativecommons.org/licenses/by-sa/3.0/deed.de
@@ -14214,7 +14214,9 @@ CCD電荷耦合器件光學系統 CCD电荷耦合器件光学系统 [C C D dian4
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 聲明 声明 [sheng1 ming2] /Erklärung, Stellungnahme (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-聲明 声明 [sheng1 ming2] /Erklärung, Stellungnahme (S)/
+# 聲明 声明 [sheng1 ming2] /Erklärung, Stellungnahme (S)/
+# Ver 2026-12-13T14:07:03Z nikolaus Stat-New >Verbesserung 
+聲明 声明 [sheng1 ming2] /Erklärung, Stellungnahme, Votum (S)/
 
 # ID-a19Oh0s
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -17718,6 +17720,10 @@ PC機 PC机 [P C ji1] /PC (S)/
 # 礨 礨 [lei3] /Kaverne; stoßen/
 # Ver 2020-06-06T11:46:09Z nikolaus Stat-New >Verbesserung 
 礨 礨 [lei3] /Kaverne (S)/stoßen (V)/
+
+# ID-a24Ak7R
+# Ver 2026-12-13T13:17:39Z nikolaus Stat-New >Neu
+總教區 总教区 [zong3 jiao4 qu1] /Erzbistum (S, Rel)/
 
 # ID-a24AA6i
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
@@ -42915,7 +42921,9 @@ EDV輔助的 EDV辅助的 [E D V fu3 zhu4 de5] /EDV-gestützt (Adj)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 振興 振兴 [zhen4 xing1] /dynamische Entwicklung, Aufschwung, starkes Wirtschaftswachstum (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-振興 振兴 [zhen4 xing1] /dynamische Entwicklung, Aufschwung, starkes Wirtschaftswachstum (S)/
+# 振興 振兴 [zhen4 xing1] /dynamische Entwicklung, Aufschwung, starkes Wirtschaftswachstum (S)/
+# Ver 2026-12-13T13:07:02Z nikolaus Stat-New >Verbesserung 
+振興 振兴 [zhen4 xing1] /dynamische Entwicklung, Aufschwung, starkes Wirtschaftswachstum (S, Wirtsch)/
 
 # ID-a59FC8k
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -46369,7 +46377,9 @@ U盤 U盘 [U pan2] /Memory stick (S, EDV)/USB-Stick (S, EDV)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 奴仆 奴仆 [nu2 pu2] /Diener (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-奴仆 奴仆 [nu2 pu2] /Diener (S)/
+# 奴仆 奴仆 [nu2 pu2] /Diener (S)/
+# Ver 2026-12-13T14:12:42Z nikolaus Stat-New >Verbesserung 
+奴仆 奴仆 [nu2 pu2] /Diener, Faktotum (S)/
 
 # ID-a64su4d
 # Ver 2021-10-31T12:06:55Z nikolaus Stat-Verif 004>4000+ neue Einträge
@@ -53084,7 +53094,9 @@ U盤 U盘 [U pan2] /Memory stick (S, EDV)/USB-Stick (S, EDV)/
 
 # ID-a73Xp3o
 # Ver 2022-02-02T22:05:00Z nikolaus Stat-New >Neu
-吳釗燮 吴钊燮 [wu2 zhao1 xie4] /Joseph Wu (taiwan. Politiker, Außenminister seit 2018) (Eig, Pers, 1954-)/
+# 吳釗燮 吴钊燮 [wu2 zhao1 xie4] /Joseph Wu (taiwan. Politiker, Außenminister seit 2018) (Eig, Pers, 1954-)/
+# Ver 2026-12-13T10:58:42Z nikolaus Stat-New >Verbesserung
+吳釗燮 吴钊燮 [wu2 zhao1 xie4] /Joseph Wu (taiw. Politiker, Außenminister seit 2018) (Eig, Pers, 1954-)/
 
 # ID-a73Xx5t
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -83989,7 +84001,9 @@ IP地址 IP地址 [I P di4 zhi3] /IP-Adresse (S, EDV)/
 
 # ID-b17SO4i
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
-選票 选票 [xuan3 piao4] /Stimmzettel, Wahlzettel (S, Pol)/
+# 選票 选票 [xuan3 piao4] /Stimmzettel, Wahlzettel (S, Pol)/
+# Ver 2026-12-13T14:05:57Z nikolaus Stat-Verif >Verbesserung 
+選票 选票 [xuan3 piao4] /Stimmzettel, Wahlzettel (S, Pol)/Votum (S, Pol)/
 
 # ID-b17ST2d
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -147176,6 +147190,10 @@ SVD狙擊步槍 SVD狙击步枪 [S V D ju1 ji1 bu4 qiang1] /Dragunov (Mil)/SVD D
 # 謁 谒 [ye4] /bei einem Vorgesetzten vorsprechen (V, Pol)/jdm seine Aufwartung machen (V, Pol)/jdm seine Hochachtung zeigen (V, Pol)/jdm. formal besuchen (V, Pol)/jdm. respektvoll einen Besuch abstatten (V, Pol)/Ye (Eig, Fam)/
 # Ver 2021-02-13T11:51:37Z nikolaus Stat-New >Verbesserung 
 謁 谒 [ye4] /bei einem Vorgesetzten vorsprechen (V, Pol)/jmdm. seine Aufwartung machen (V, Pol)/jmdm. seine Hochachtung zeigen (V, Pol)/jmdn. formal besuchen (V, Pol)/jmdm. respektvoll einen Besuch abstatten (V, Pol)/Ye (Eig, Fam)/
+
+# ID-c08YD0n
+# Ver 2026-12-13T12:59:31Z nikolaus Stat-New >Neu
+羅馬火炕供暖係統 罗马火炕供暖系统 [luo1 ma3 huo3 kang4 gong1 nuan3 xi4 tong3] /Hypokaustum, Hypokauste (antikes Heizungssystem) (S, Tech)/
 
 # ID-c08YG7v
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -220244,7 +220262,9 @@ CCI計算機控制油墨裝置 CCI计算机控制油墨装置 [C C I ji4 suan4 j
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 姦婦 奸妇 [jian1 fu4] /heimliche Geliebte (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-姦婦 奸妇 [jian1 fu4] /heimliche Geliebte (S)/
+# 姦婦 奸妇 [jian1 fu4] /heimliche Geliebte (S)/
+# Ver 2026-12-13T16:20:48Z nikolaus Stat-New >Verbesserung 
+姦婦 奸妇 [jian1 fu4] /heimliche Geliebte (S)/(Dialekt) Gspusi (S)/
 
 # ID-d11Di8Y
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -262629,7 +262649,9 @@ US地產抵押危機 US地产抵押危机 [U S di4 chan3 di3 ya1 wei1 ji1] /US-H
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 情人 情人 [qing2 ren2] /Geliebte (u.E.) (S)/Geliebter (u.E.) (S)/Liebhaber (u.E.) (S)/Liebhaberin (u.E.) (S)/Liebling (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-情人 情人 [qing2 ren2] /Geliebte (S)/Geliebter (S)/Liebhaber (S)/Liebhaberin (S)/Liebling (S)/
+# 情人 情人 [qing2 ren2] /Geliebte (S)/Geliebter (S)/Liebhaber (S)/Liebhaberin (S)/Liebling (S)/
+# Ver 2026-12-13T16:19:36Z nikolaus Stat-New >Verbesserung 
+情人 情人 [qing2 ren2] /Geliebte, Geliebter (S)/Liebhaber, Liebhaberin (S)/(Dialekt) Gspusi (S)/Liebling (S)/
 
 # ID-d71FW0y
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -367858,7 +367880,9 @@ A柱 A柱 [A zhu4] /A-Säule (S, Kfz)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 無限性 无限性 [wu2 xian4 xing4] /Unendlichkeit (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-無限性 无限性 [wu2 xian4 xing4] /Unendlichkeit (S)/
+# 無限性 无限性 [wu2 xian4 xing4] /Unendlichkeit (S)/
+# Ver 2026-12-13T13:21:40Z nikolaus Stat-New >Verbesserung 
+無限性 无限性 [wu2 xian4 xing4] /Unendlichkeit, Infinitum (S)/
 
 # ID-f18Iv9z
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
@@ -373567,6 +373591,10 @@ A柱 A柱 [A zhu4] /A-Säule (S, Kfz)/
 # ID-f26Bh9R
 # Ver 2021-10-31T12:06:55Z nikolaus Stat-Verif 004>4000+ neue Einträge
 鋳 鋳 [zhu4] /japanische Variante von 鑄|铸 (X)/
+
+# ID-f26BP4e
+# Ver 2026-12-13T13:37:36Z nikolaus Stat-New >Neu
+英雄主義 英雄主义 [ying1 xiong2 zhu3 yi4] /Heldentum, Heldenhaftigkeit (S)/
 
 # ID-f26Ct1U
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
@@ -443872,6 +443900,10 @@ v形皮帶 V形皮带 [v xing2 pi2 dai4] /Keilriemen (S, Tech)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 世盃票 世盃票 [shi4 bei1 piao4] /Eintrittskarte zur Fußball-Weltmeisterschaft (S, Sport)/Eintrittskarte zur Weltmeisterschaft (S, Sport)/
 
+# ID-g24KT9Z
+# Ver 2026-12-13T13:14:58Z nikolaus Stat-New >Neu
+法律錯誤 法律错误 [fa3 lü4 cuo4 wu4] /Rechtsirrtum (S, Rechtsw)/
+
 # ID-g24Lj0W
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 雪佛蘭 雪佛兰 [xue3 fo2 lan2] /Chevrolet (u.E.) (Wirtsch)/
@@ -456109,7 +456141,9 @@ H型印刷機組 H型印刷机组 [H xing2 yin4 shua4 ji1 zu3] /H-Druckwerk (S, 
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 楊乃文 杨乃文 [yang2 nai3 wen2] /Yeung, Faith (Eig)/
 # Ver 2021-12-25T18:10:09Z nikolaus Stat-New >Verbesserung 
-楊乃文 杨乃文 [yang2 nai3 wen2] /Faith Yeung (taiwan. Sängerin) (Eig, Pers, 1974-)/
+# 楊乃文 杨乃文 [yang2 nai3 wen2] /Faith Yeung (taiwan. Sängerin) (Eig, Pers, 1974-)/
+# Ver 2026-12-13T10:57:51Z nikolaus Stat-New >Verbesserung
+楊乃文 杨乃文 [yang2 nai3 wen2] /Faith Yeung (taiw. Sängerin) (Eig, Pers, 1974-)/
 
 # ID-g42cK5k
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -481107,7 +481141,9 @@ T恤衫 T恤衫 [T xu4 shan1] /T-Shirt (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 舒淇 舒淇 [shu1 qi2] /Qi Shu/
 # Ver 2021-11-15T21:42:14Z nikolaus Stat-New >Verbesserung 
-舒淇 舒淇 [shu1 qi2] /Qi Shu (taiwan. Schauspielerin) (Eig, Pers, 1976-)/
+# 舒淇 舒淇 [shu1 qi2] /Qi Shu (taiwan. Schauspielerin) (Eig, Pers, 1976-)/
+# Ver 2026-12-13T10:59:50Z nikolaus Stat-New >Verbesserung
+舒淇 舒淇 [shu1 qi2] /Qi Shu (taiw. Schauspielerin) (Eig, Pers, 1976-)/
 
 # ID-g76IJ9X
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -506969,7 +507005,9 @@ B級 B级 [B ji2] /B-Klasse (S)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 經濟的發展 经济的发展 [jing1 ji4 de5 fa1 zhan3] /Wirtschaftswachstum (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-經濟的發展 经济的发展 [jing1 ji4 de5 fa1 zhan3] /Wirtschaftswachstum (S)/
+# 經濟的發展 经济的发展 [jing1 ji4 de5 fa1 zhan3] /Wirtschaftswachstum (S)/
+# Ver 2026-12-13T13:07:22Z nikolaus Stat-New >Verbesserung 
+經濟的發展 经济的发展 [jing1 ji4 de5 fa1 zhan3] /Wirtschaftswachstum (S, Wirtsch)/
 
 # ID-h12rv0m
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -552724,7 +552762,9 @@ SIM卡 SIM卡 [S I M ka3] /SIM-Karte (Lehnwort) (S, EDV)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 解毒劑 解毒剂 [jie3 du2 ji4] /Gegengift (S)/
 # Ver 2025-04-27T16:26:11Z nikolaus Stat-New >Verbesserung 
-解毒劑 解毒剂 [jie3 du2 ji4] /Gegengift (S, Pharm)/
+# 解毒劑 解毒剂 [jie3 du2 ji4] /Gegengift (S, Pharm)/
+# Ver 2026-12-13T14:14:29Z nikolaus Stat-New >Verbesserung 
+解毒劑 解毒剂 [jie3 du2 ji4] /Antidotum, Gegengift (S, Pharm)/
 
 # ID-h77cL2X
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -565462,7 +565502,9 @@ BB型捲筒紙膠印機 BB型卷筒纸胶印机 [B B xing2 juan3 tong3 zhi3 jiao
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 合成詞 合成词 [he2 cheng2 ci2] /zusammengesetztes Wort/
 # Ver 2024-01-11T13:00:20Z nikolaus Stat-New >Verbesserung 
-合成詞 合成词 [he2 cheng2 ci2] /zusammengesetztes Wort (S, Sprachw)/
+# 合成詞 合成词 [he2 cheng2 ci2] /zusammengesetztes Wort (S, Sprachw)/
+# Ver 2026-12-13T13:23:33Z nikolaus Stat-New >Verbesserung 
+合成詞 合成词 [he2 cheng2 ci2] /zusammengesetztes Wort, Kompositum (S, Sprachw)/
 
 # ID-h95en7V
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -606159,7 +606201,9 @@ X射線譜學 X射线谱学 [X she4 xian4 pu3 xue2] /Röntgenspektroskopie (S, P
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 鑒定意見 鉴定意见 [jian4 ding4 yi4 jian4] /gutachterliche Stellungnahme (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-鑒定意見 鉴定意见 [jian4 ding4 yi4 jian4] /gutachterliche Stellungnahme (S)/
+# 鑒定意見 鉴定意见 [jian4 ding4 yi4 jian4] /gutachterliche Stellungnahme (S)/
+# Ver 2026-12-13T14:06:39Z nikolaus Stat-New >Verbesserung 
+鑒定意見 鉴定意见 [jian4 ding4 yi4 jian4] /gutachterliche Stellungnahme, Votum (S)/
 
 # ID-i51mX2f
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -771650,7 +771694,9 @@ CRT陰極射線管曝光機 CRT阴极射线管曝光机 [C R T yin1 ji2 she4 xia
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 資產階級 资产阶级 [zi1 chan3 jie1 ji2] /Bourgeoisie/
 # Ver 2023-12-05T09:35:55Z nikolaus Stat-New >Wortart 
-資產階級 资产阶级 [zi1 chan3 jie1 ji2] /Bourgeoisie (S, Soz)/
+# 資產階級 资产阶级 [zi1 chan3 jie1 ji2] /Bourgeoisie (S, Soz)/
+# Ver 2026-12-13T14:21:26Z nikolaus Stat-New >Verbesserung 
+資產階級 资产阶级 [zi1 chan3 jie1 ji2] /Bourgeoisie, Bürgertum, Besitzbürgertum (S, Soz)/
 
 # ID-k83OY7Q
 # Ver 2021-05-01T22:33:26Z nikolaus Stat-New >Neu
@@ -822607,7 +822653,9 @@ DNA芯片 DNA芯片 [D N A xin4 pian4] /Biochip (S, Med)/
 
 # ID-l55xP8v
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
-經濟成長 经济成长 [jing1 ji4 cheng2 zhang3] /Wirtschaftswachstum (S)/
+# 經濟成長 经济成长 [jing1 ji4 cheng2 zhang3] /Wirtschaftswachstum (S)/
+# Ver 2026-12-13T13:06:28Z nikolaus Stat-Verif >Verbesserung 
+經濟成長 经济成长 [jing1 ji4 cheng2 zhang3] /Wirtschaftswachstum (S, Wirtsch)/
 
 # ID-l55yk8S
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -895143,7 +895191,9 @@ LG集團 LG集团 [L G ji2 tuan2] /L.G. Mart Co. Ltd. (Org, Wirtsch)/
 
 # ID-m58WM7u
 # Ver 2026-12-12T07:41:03Z nikolaus Stat-New >Neu
-亞曆山德羅 亚历山德罗 [ya4 li4 shan1 de2 luo1] /Alessandro  (Eig, Vorn)/
+# 亞曆山德羅 亚历山德罗 [ya4 li4 shan1 de2 luo1] /Alessandro  (Eig, Vorn)/
+# Ver 2026-12-13T08:15:02Z nikolaus Stat-New >Space
+亞曆山德羅 亚历山德罗 [ya4 li4 shan1 de2 luo1] /Alessandro (Eig, Vorn)/
 
 # ID-m58Xq8L
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -1052287,7 +1052337,9 @@ BB式膠印機構 BB型胶印机构 [B B shi4 jiao1 yin4 ji1 gou4] /Gummigummidr
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 痰液 痰液 [tan2 ye4] /Speichel (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-痰液 痰液 [tan2 ye4] /Speichel (S)/
+# 痰液 痰液 [tan2 ye4] /Speichel (S)/
+# Ver 2026-12-13T14:28:34Z nikolaus Stat-New >Verbesserung 
+痰液 痰液 [tan2 ye4] /Speichel, Sputum (S)/
 
 # ID-o81cO5H
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
