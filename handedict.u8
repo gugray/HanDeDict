@@ -1,7 +1,7 @@
 ﻿# HanDeDict
 # Kollaborativ entwickeltes, freies chinesisch-deutsches Wörterbuch
 # Veröffentlicht von Gábor L Ugray
-# Datenstand: 2026-12-14T02:30:01Z
+# Datenstand: 2026-12-15T02:30:01Z
 #
 # Lizenz: CC-BY-SA 3.0
 # https://creativecommons.org/licenses/by-sa/3.0/deed.de
@@ -105897,6 +105897,10 @@ AA制 AA制 [A A zhi4] /Jeder zahlt für sich selbst (Redew)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 上調 上调 [shang4 tiao2] /hochregulieren, erhöhen, heraufsetzen (V)/
 
+# ID-b49tl4X
+# Ver 2026-12-14T20:24:57Z nikolaus Stat-New >Neu 
+十三麵體 十三面体 [shi2 san1 mian4 ti3] /Tridekaeder, Dreizehnflächner (S, Math)/
+
 # ID-b49to6R
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
 礬 矾 [fan2] /Alaun (ein Salz) (S, Chem)/
@@ -127602,6 +127606,10 @@ X光吸收光譜 X光吸收光谱 [X guang1 xi1 shou1 guang1 pu3] /Röntgenabsor
 # 成員 成员 [cheng2 yuan2] /Mitglied (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 成員 成员 [cheng2 yuan2] /Mitglied (S)/
+
+# ID-b80ZU2A
+# Ver 2026-12-14T14:58:50Z nikolaus Stat-New >Neu
+知識空白 知识空白 [zhi1 shi2 kong1 bai2] /Wissenslücke, Wissensdefizit (S)/
 
 # ID-b81ak2B
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -192496,6 +192504,10 @@ y坐標 y坐标 [y zuo4 biao1] /y-Koordinate (S, Math)/
 # ID-c72xd2u
 # Ver 2024-10-30T16:04:38Z nikolaus Stat-New >Neu
 心經 心经 [xin1 jing1] /Herzmeridian, HT (S, TCM)/
+
+# ID-c72xR7D
+# Ver 2026-12-14T15:09:15Z nikolaus Stat-New >Neu
+市場空白 市场空白 [shi4 chang3 kong1 bai2] /Marktlücke (S, Wirtsch)/
 
 # ID-c72xW3d
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -259240,6 +259252,10 @@ US地產抵押危機 US地产抵押危机 [U S di4 chan3 di3 ya1 wei1 ji1] /US-H
 # 醫院感染 医院感染 [yi1 yuan4 gan3 ran3] /nosokomiale Infektion, Krankenhausinfektion (S)/
 # Ver 2020-05-29T10:31:51Z nikolaus Stat-New >Verbesserung 
 醫院感染 医院感染 [yi1 yuan4 gan3 ran3] /nosokomiale Infektion, Krankenhausinfektion (S, Med)/
+
+# ID-d66Xa3L
+# Ver 2026-12-14T15:03:50Z nikolaus Stat-New >Neu
+記憶空白 记忆空白 [ji4 yi4 kong1 bai2] /Gedächtnislücke, Erinnerungsstücke, (umg) Filmriss (S, Psych)/
 
 # ID-d66Xm5W
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -352241,7 +352257,9 @@ A柱 A柱 [A zhu4] /A-Säule (S, Kfz)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 三度灼傷 三度灼伤 [san1 du4 zhuo2 shang1] /Verbrennung dritten Grades (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-三度灼傷 三度灼伤 [san1 du4 zhuo2 shang1] /Verbrennung dritten Grades (S)/
+# 三度灼傷 三度灼伤 [san1 du4 zhuo2 shang1] /Verbrennung dritten Grades (S)/
+# Ver 2026-12-14T20:19:39Z nikolaus Stat-New >Verbesserung 
+三度灼傷 三度灼伤 [san1 du4 zhuo2 shang1] /Verbrennung dritten Grades (S, Med)/
 
 # ID-e96wn3M
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -425024,7 +425042,9 @@ A計劃 A计划 [A ji4 hua4] /Der Superfighter (Film)/
 # Ver 2022-11-28T11:47:48Z nikolaus Stat-New >Verbesserung 
 # 皮 皮 [pi2] /Hülle (S)/Piko- (S)/dünner Teig (S, Ess)/Leder, Haut (S)/
 # Ver 2025-12-17T17:36:05Z nikolaus Stat-New >Verbesserung
-皮 皮 [pi2] /Hülle, Umschlag (S)/Haut (S, Anat)/Schale, Pelle (S, Bot)/Piko- (Symbol p) (Vorsilbe)/dünner Teig (S, Ess)/Leder, Haut (S)/
+# 皮 皮 [pi2] /Hülle, Umschlag (S)/Haut (S, Anat)/Schale, Pelle (S, Bot)/Piko- (Symbol p) (Vorsilbe)/dünner Teig (S, Ess)/Leder, Haut (S)/
+# Ver 2026-12-14T16:23:41Z nikolaus Stat-New >Verbesserung 
+皮 皮 [pi2] /Hülle, Umschlag (S)/Haut (S, Anat)/Schale, Pelle (S, Bot)/Piko (Vorsatz für Maßeinheiten) (S, Phys)/Piko- (Symbol p) (Vorsilbe)/dünner Teig (S, Ess)/Leder, Haut (S)/
 
 # ID-f98VA3m
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -474043,6 +474063,10 @@ DNA分析 DNA分析 [D N A fen1 xi1] /DNA-Analyse (S, Med)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 點亮 点亮 [dian3 liang4] /anheizen (V)/leicht, beleuchten (V)/
 
+# ID-g66AG2E
+# Ver 2026-12-14T17:00:40Z nikolaus Stat-New >Neu 
+七麵體 七面体 [qi1 mian4 ti3] /Heptaeder, Siebenflächner (S, Math)/
+
 # ID-g66AZ5c
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 銅版彫刻 铜版雕刻 [tong2 ban3 diao1 ke4] /Chalkografie (u.E.) (V)/
@@ -474791,7 +474815,9 @@ DNA分析 DNA分析 [D N A fen1 xi1] /DNA-Analyse (S, Med)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 嚴重灼傷 严重灼伤 [yan2 zhong4 zhuo2 shang1] /schwere Verbrennung (u.E.) (S)/Verbrennung dritten Grades (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-嚴重灼傷 严重灼伤 [yan2 zhong4 zhuo2 shang1] /schwere Verbrennung (S)/Verbrennung dritten Grades (S)/
+# 嚴重灼傷 严重灼伤 [yan2 zhong4 zhuo2 shang1] /schwere Verbrennung (S)/Verbrennung dritten Grades (S)/
+# Ver 2026-12-14T20:20:21Z nikolaus Stat-New >Verbesserung 
+嚴重灼傷 严重灼伤 [yan2 zhong4 zhuo2 shang1] /schwere Verbrennung (S, Med)/Verbrennung dritten Grades (S, Med)/
 
 # ID-g67Dj3n
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -535951,6 +535977,10 @@ B級 B级 [B ji2] /B-Klasse (S)/
 # 玲 玲 [ling2] /exquisit (u.E.) (Adj, Lit); Bsp.: 小巧玲瓏 小巧玲珑 -- klein und fein/das Klingeln aneinander stoßender Jadesteine (u.E.) (S); Bsp.: 玲玲盈耳 玲玲盈耳 -- die Ohren voll haben mit dem Klingeln aneinander stoßender Jadesteine/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 玲 玲 [ling2] /exquisit (Adj, Lit); Bsp.: 小巧玲瓏 小巧玲珑 -- klein und fein/das Klingeln aneinander stoßender Jadesteine (S); Bsp.: 玲玲盈耳 玲玲盈耳 -- die Ohren voll haben mit dem Klingeln aneinander stoßender Jadesteine/
+
+# ID-h53Lq0n
+# Ver 2026-12-14T16:38:28Z nikolaus Stat-New >Neu 
+十麵體 十面体 [shi2 mian4 ti3] /Dekaeder, Zehnflächner (S, Math)/
 
 # ID-h53Lr4a
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -614991,7 +615021,9 @@ ccd電荷耦合器件照相機 CCD电荷耦合器件照相机 [c c d dian4 he2 o
 # Ver 2021-12-30T14:24:58Z nikolaus Stat-New >Wortart
 # 發射臺 发射台 [fa1 she4 tai2] /Abschussrampe, Startrampe (Rakete) (S, Techn)/
 # Ver 2022-02-10T14:31:07Z nikolaus Stat-New >Verbesserung 
-發射臺 发射台 [fa1 she4 tai2] /Abschussrampe, Startrampe (Rakete) (S, Tech)/
+# 發射臺 发射台 [fa1 she4 tai2] /Abschussrampe, Startrampe (Rakete) (S, Tech)/
+# Ver 2026-12-14T08:33:57Z nikolaus Stat-New >Verbesserung 
+發射臺 发射台 [fa1 she4 tai2] /Abschussrampe, Abschussbasis, Startrampe (Rakete) (S, Tech)/
 
 # ID-i63Qf0G
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -700798,6 +700830,10 @@ A片 A片 [A pian4] /Pornofilm, Film für Erwachsene (A=Adults) (S, Film)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 引道 引道 [yin3 dao4] /Zutritt (S, Tech)/
 
+# ID-j83De2k
+# Ver 2026-12-14T16:56:26Z nikolaus Stat-New >Neu
+五麵體 五面体 [wu3 mian4 ti3] /Pentaeder, Fünfflächner, Fünfflach (S, Math)/
+
 # ID-j83DI8f
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 斯德哥爾摩 斯德哥尔摩 [si1 de2 ge1 er3 mo2] /Stockholm (u.E.) (Geo)/
@@ -723871,7 +723907,9 @@ I型印刷機組 I型印刷机组 [I xing2 yin4 shua4 ji1 zu3] /I-Druckwerk (S, 
 # Ver 2024-09-27T21:32:43Z nikolaus Stat-New >Verbesserung 
 # 致死量 致死量 [zhi4 si3 liang2] /letale Dosis (S)/
 # Ver 2024-09-27T21:33:04Z nikolaus Stat-New >Verbesserung 
-致死量 致死量 [zhi4 si3 liang2] /letale Dosis (S, Med)/
+# 致死量 致死量 [zhi4 si3 liang2] /letale Dosis (S, Med)/
+# Ver 2026-12-14T08:28:50Z nikolaus Stat-New >Verbesserung 
+致死量 致死量 [zhi4 si3 liang2] /letale Dosis, Überdosis (S, Med)/
 
 # ID-k15Jo7y
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -889258,6 +889296,10 @@ EP油脂 EP油脂 [E P you2 zhi1] /EP-Fett (EP extreme pressure) (S)/
 # Ver 2024-07-07T19:30:13Z nikolaus Stat-New >Verbesserung 
 帶甜味 带甜味 [dai4 tian2 wei4] /süßlich, süß (Adj)/
 
+# ID-m50ZS9q
+# Ver 2026-12-14T17:33:36Z nikolaus Stat-New >Neu 
+截半大十二麵體 截半大十二面体 [jie2 ban4 da4 shi2 er4 mian4 ti3] /Dodekadodekaeder (S, Math)/
+
 # ID-m51aw6H
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 詹姆斯高威 詹姆斯高威 [zhan1 mu3 si1 gao1 wei1] /James Galway (u.E.) (Eig, Pers, 1939 - )/
@@ -1033683,6 +1033725,10 @@ T恤 T恤 [T xu4] /T-Shirt (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 過於認真的人 过于认真的人 [guo4 yu2 ren4 zhen1 de5 ren2] /ein bierernster Typ (S, vulg)/
 
+# ID-o53VP6w
+# Ver 2026-12-14T20:27:37Z nikolaus Stat-New >Neu
+十一麵體 十一面体 [shi2 yi1 mian4 ti3] /Undekaeder, Hendekaeder, Elfflächner (S, Math)/
+
 # ID-o53VQ7X
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 王國 王国 [wang2 guo2] /Königreich, Königtum (u.E.) (S)/Monarchie (u.E.) (S)/Reich (u.E.) (S, Geo)/
@@ -1035147,7 +1035193,9 @@ DM單 DM单 [D M dan1] /Broschüre (S)/Flyer (S)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 記錄員 记录员 [ji4 lu4 yuan2] /Protokollant (u.E.) (S, Org)/Protokollführer (u.E.) (S, Org)/Schriftführer (u.E.) (S, Org)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-記錄員 记录员 [ji4 lu4 yuan2] /Protokollant (S, Org)/Protokollführer (S, Org)/Schriftführer (S, Org)/
+# 記錄員 记录员 [ji4 lu4 yuan2] /Protokollant (S, Org)/Protokollführer (S, Org)/Schriftführer (S, Org)/
+# Ver 2026-12-14T08:39:31Z nikolaus Stat-New >Verbesserung 
+記錄員 记录员 [ji4 lu4 yuan2] /Protokollant (S, Org)/Protokollführer (S, Org)/Schriftführer (S, Org)/(alt) Amanuensis, Schreibkraft (S)/
 
 # ID-o56on9t
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -1059087,7 +1059135,9 @@ X射線光電子光譜學 X射线光电子光谱学 [X she4 xian4 guang1 dian4 z
 # Ver 2017-12-01T22:02:07Z msp Stat-New >Ergänzungen
 # 十 十 [shi2] /(Num) zehn; Bsp.: 十本書 十本书 -- zehn Bücher; Bsp.: 十倍 十倍 -- zehnfach/oberst; höchst; Bsp.: 十分 十分 -- sehr; völlig; ganz; Bsp.: 十成 十成 -- hundertprozentig/
 # Ver 2020-07-09T08:16:20Z nikolaus Stat-New >Verbesserung 
-十 十 [shi2] /zehn (Num); Bsp.: 十本書 十本书 -- zehn Bücher; Bsp.: 十倍 十倍 -- zehnfach/oberst; höchst (Adj); Bsp.: 十分 十分 -- sehr; völlig; ganz; Bsp.: 十成 十成 -- hundertprozentig/
+# 十 十 [shi2] /zehn (Num); Bsp.: 十本書 十本书 -- zehn Bücher; Bsp.: 十倍 十倍 -- zehnfach/oberst; höchst (Adj); Bsp.: 十分 十分 -- sehr; völlig; ganz; Bsp.: 十成 十成 -- hundertprozentig/
+# Ver 2026-12-14T16:32:39Z nikolaus Stat-New >Verbesserung 
+十 十 [shi2] /zehn (Num); Bsp.: 十本書 十本书 -- zehn Bücher; Bsp.: 十倍 十倍 -- zehnfach/oberst; höchst (Adj); Bsp.: 十分 十分 -- sehr; völlig; ganz; Bsp.: 十成 十成 -- hundertprozentig/Deka (Vorsatz für Maßeinheiten) (S, Phys)/
 
 # ID-o90Ny4U
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
