@@ -1,7 +1,7 @@
 ﻿# HanDeDict
 # Kollaborativ entwickeltes, freies chinesisch-deutsches Wörterbuch
 # Veröffentlicht von Gábor L Ugray
-# Datenstand: 2026-12-15T02:30:01Z
+# Datenstand: 2026-12-16T02:30:01Z
 #
 # Lizenz: CC-BY-SA 3.0
 # https://creativecommons.org/licenses/by-sa/3.0/deed.de
@@ -69610,6 +69610,10 @@ DE匯流排關閉 DE汇流排关闭 [D E hui4 liu2 pai2 guan1 bi4] /DE-Schiene g
 # 預感到 预感到 [yu4 gan3 dao4] /gewittert/wittern (V)/
 # Ver 2022-01-28T10:24:35Z nikolaus Stat-New >Wortart
 預感到 预感到 [yu4 gan3 dao4] /gewittert (Adj)/wittern (V)/
+
+# ID-a97eJ9P
+# Ver 2026-12-15T16:12:19Z nikolaus Stat-New >Neu
+階躍函數 阶跃函数 [jie1 yue4 han2 shu4] /Treppenfunktion (S, Math)/
 
 # ID-a97eR0F
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -146037,6 +146041,10 @@ MP5衝鋒槍 MP5冲锋枪 [M P 5 chong1 feng1 qiang1] /HK MP5 (Maschinengewehr) 
 # Ver 2021-10-31T12:06:55Z nikolaus Stat-Verif 004>4000+ neue Einträge
 罩 罩 [zhao4] /Abdeckung (S)/Fischfalle, Reuse (S)/Schatten, Abschirmung (S)/
 
+# ID-c07ot3C
+# Ver 2026-12-15T16:57:23Z nikolaus Stat-New >Neu
+相似關係 相似关系 [xiang1 shi4 guan1 xi4] /Ähnlichkeitsrelation, Ähnlichkeitsbeziehung (S, Math)/
+
 # ID-c07pb0a
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 背蔭 背荫 [bei4 yin4] /schattig (u.E.) (Adj)/
@@ -146560,6 +146568,10 @@ SVD狙擊步槍 SVD狙击步枪 [S V D ju1 ji1 bu4 qiang1] /Dragunov (Mil)/SVD D
 # 蓋瑞巴洛 蓋瑞巴洛 [gai4 rui4 ba1 luo4] /Gary Barlow (Sänger) (u.E.) (Eig, Pers, 1971 - )/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 蓋瑞巴洛 蓋瑞巴洛 [gai4 rui4 ba1 luo4] /Gary Barlow (Sänger) (Eig, Pers, 1971 -)/
+
+# ID-c08fE4J
+# Ver 2026-12-15T16:51:30Z nikolaus Stat-New >Neu
+伴侶關係 伴侣关系 [ban4 lü3 guan1 xi4] /Zweierbeziehung, Paarbeziehung (S)/
 
 # ID-c08fM8U
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -156691,6 +156703,10 @@ X射線管 X射线管 [X she4 xian4 guan3] /Röntgenstrahler (S, Tech)/
 # 插圖出血 插图出血 [cha1 tu2 chu1 xie3] /Anschnitt, mit Anschnitt (EDV)/
 # Ver 2025-12-03T17:32:27Z nikolaus Stat-New >Verbesserung 
 插圖出血 插图出血 [cha1 tu2 chu1 xie3] /Anschnitt, mit Anschnitt (S, EDV)/
+
+# ID-c22jg2f
+# Ver 2026-12-15T22:16:43Z nikolaus Stat-New >Neu
+組內相關 组内相关 [zu3 nei4 xiang1 guan1] /Binnenkorrelation, Intraklassen-Korrelation (ICC) (S, Math)/
 
 # ID-c22js3A
 # Ver 2023-09-11T17:47:22Z nikolaus Stat-New >Neu
@@ -256345,7 +256361,9 @@ US地產抵押危機 US地产抵押危机 [U S di4 chan3 di3 ya1 wei1 ji1] /US-H
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 正十二面體 正十二面体 [zheng4 shi2 er4 mian4 ti3] /Dodekaeder/
 # Ver 2019-12-12T21:40:25Z nikolaus Stat-New >Verbesserung
-正十二面體 正十二面体 [zheng4 shi2 er4 mian4 ti3] /Dodekaeder (S, Math)/
+# 正十二面體 正十二面体 [zheng4 shi2 er4 mian4 ti3] /Dodekaeder (S, Math)/
+# Ver 2026-12-15T09:46:22Z nikolaus Stat-New >Verbesserung 
+正十二面體 正十二面体 [zheng4 shi2 er4 mian4 ti3] /Dodekaeder, Zwölfflach, Zwölfflächner (S, Math)/
 
 # ID-d62Ac8M
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -258522,6 +258540,10 @@ US地產抵押危機 US地产抵押危机 [U S di4 chan3 di3 ya1 wei1 ji1] /US-H
 # 天主教香港教區 天主教香港教区 [tian1 zhu3 jiao4 xiang1 gang3 jiao4 qu1] /Bistum Hongkong (Philos)/
 # Ver 2024-08-08T07:19:08Z nikolaus Stat-New >Verbesserung 
 天主教香港教區 天主教香港教区 [tian1 zhu3 jiao4 xiang1 gang3 jiao4 qu1] /Katholisches Bistum Hongkong (Org, Rel)/
+
+# ID-d65Of0k
+# Ver 2026-12-15T15:40:52Z nikolaus Stat-New >Neu
+粗麵方石 粗面方石 [cu1 mian4 fang1 shi2] /Rustikaquader, grobflächiger Quaderstein (S, Arch)/
 
 # ID-d65Oj2N
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -324944,6 +324966,10 @@ X電容 X电容 [X dian4 rong2] /X-Kondensator (S, Tech)/
 # 一千八百八十七 一千八百八十七 [yi1 qian1 ba1 bai3 ba1 shi2 qi1] /1887 (tausendachthundertsiebenundachtzig) (u.E.)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 一千八百八十七 一千八百八十七 [yi1 qian1 ba1 bai3 ba1 shi2 qi1] /1887 (tausendachthundertsiebenundachtzig)/
+
+# ID-e57Le5N
+# Ver 2026-12-15T17:18:06Z nikolaus Stat-New >Neu
+聯想關係 联想关系 [lian2 xiang3 guan1 xi4] /Assoziativrelation, Assoziation (S, Sprachw)/
 
 # ID-e57Lp4t
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -392640,7 +392666,9 @@ V形皮帶傳動 V形皮带传动 [V xing2 pi2 dai4 chuan2 dong4] /Keilriemenant
 # Ver 2020-07-19T11:02:12Z nikolaus Stat-New >Verbesserung 
 # 相關 相关 [xiang1 guan1] /in Wechselbeziehung stehend (S)/korrelieren (V, Math)/
 # Ver 2022-12-12T09:59:46Z nikolaus Stat-New >Verbesserung
-相關 相关 [xiang1 guan1] /in Wechselbeziehung stehen (V)/korrelieren (V, Math)/
+# 相關 相关 [xiang1 guan1] /in Wechselbeziehung stehen (V)/korrelieren (V, Math)/
+# Ver 2026-12-15T17:03:13Z nikolaus Stat-New >Verbesserung 
+相關 相关 [xiang1 guan1] /in Wechselbeziehung stehen (V)/korrelieren (V, Math)/Korrelation (S, Math)/
 
 # ID-f53HI6G
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -396327,6 +396355,10 @@ X光散射 X光散射 [X guang1 san4 she4] /Röntgenbeugung, Röntgenstreuung (S
 # 口蘑科 口蘑科 [kou3 mo2 ke1] /Ritterlingsverwandte (Tricholomataceae) (S, Bio)/
 # Ver 2025-04-17T12:32:46Z nikolaus Stat-New >Verbesserung
 口蘑科 口蘑科 [kou3 mo2 ke1] /Ritterlingsverwandte (lat: Tricholomataceae) (S, Bot)/
+
+# ID-f58RZ0i
+# Ver 2026-12-15T10:01:57Z nikolaus Stat-New >Neu
+超方形 超方形 [chao1 fang1 xing2] /Hyperwürfel, n-dimensionaler Würfel (S, Math)/
 
 # ID-f58Sv4n
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -815886,6 +815918,10 @@ DNA芯片 DNA芯片 [D N A xin4 pian4] /Biochip (S, Med)/
 # Ver 2024-08-29T07:58:27Z nikolaus Stat-New >Verbesserung 
 以賽亞書 以赛亚书 [yi3 sai4 ya3 shu1] /Buch Jesaja (Bibel) (Rel, Werk)/
 
+# ID-l46fr1V
+# Ver 2026-12-15T09:50:45Z nikolaus Stat-New >Neu
+三棱體 三棱体 [san1 leng2 ti3] /Trieder, Dreiflächner, Dreiflach (S, Math)/
+
 # ID-l46ft7F
 # Ver 2025-01-23T17:55:55Z nikolaus Stat-New >Neu
 菲斯滕費爾德布魯剋 菲斯滕费尔德布鲁克 [fei3 si1 teng2 fei4 er3 de2 bu4 lu3 ke4] /Fürstenfeldbruck (Stadt in Deutschland) (Geo)/
@@ -849769,7 +849805,9 @@ DE匯流排開啟 DE汇流排开启 [D E hui4 liu2 pai2 kai1 qi3] /DE-Schiene of
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 方糖 方糖 [fang1 tang2] /Würfelzucker (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-方糖 方糖 [fang1 tang2] /Würfelzucker (S)/
+# 方糖 方糖 [fang1 tang2] /Würfelzucker (S)/
+# Ver 2026-12-15T10:08:34Z nikolaus Stat-New >Verbesserung 
+方糖 方糖 [fang1 tang2] /Würfelzucker, Zuckerwürfel (S, Ess)/
 
 # ID-l93xu1U
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -866778,7 +866816,9 @@ CT機 CT机 [C T ji1] /Computertomograf (S)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 三角關係 三角关系 [san1 jiao3 guan1 xi5] /Dreiecksbeziehung (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-三角關係 三角关系 [san1 jiao3 guan1 xi5] /Dreiecksbeziehung (S)/
+# 三角關係 三角关系 [san1 jiao3 guan1 xi5] /Dreiecksbeziehung (S)/
+# Ver 2026-12-15T16:54:00Z nikolaus Stat-New >Verbesserung 
+三角關係 三角关系 [san1 jiao3 guan1 xi5] /Dreiecksbeziehung, Dreierbeziehung (S)/
 
 # ID-m18bJ2m
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -1071849,7 +1071889,9 @@ IBM敷設電纜系統 IBM敷设电缆系统 [I B M fu1 she4 dian4 lan3 xi4 tong3
 # Ver 2019-12-12T21:41:34Z nikolaus Stat-New >Wikipedia
 # 十二面體 十二面体 [shi2 er4 mian4 ti3] /Ikosaeder (S, Math)/
 # Ver 2020-01-11T15:31:22Z nikolaus Stat-New >Verbesserung
-十二面體 十二面体 [shi2 er4 mian4 ti3] /Dodekaeder (S, Math)/
+# 十二面體 十二面体 [shi2 er4 mian4 ti3] /Dodekaeder (S, Math)/
+# Ver 2026-12-15T09:47:06Z nikolaus Stat-New >Verbesserung 
+十二面體 十二面体 [shi2 er4 mian4 ti3] /Dodekaeder, Zwölfflach, Zwölfflächner (S, Math)/
 
 # ID-p08kL6N
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
