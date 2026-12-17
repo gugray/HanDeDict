@@ -1,7 +1,7 @@
 ﻿# HanDeDict
 # Kollaborativ entwickeltes, freies chinesisch-deutsches Wörterbuch
 # Veröffentlicht von Gábor L Ugray
-# Datenstand: 2026-12-16T02:30:01Z
+# Datenstand: 2026-12-17T02:30:01Z
 #
 # Lizenz: CC-BY-SA 3.0
 # https://creativecommons.org/licenses/by-sa/3.0/deed.de
@@ -106831,7 +106831,9 @@ AA制 AA制 [A A zhi4] /Jeder zahlt für sich selbst (Redew)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 大氣壓 大气压 [da4 qi4 ya1] /Luftdruck (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-大氣壓 大气压 [da4 qi4 ya1] /Luftdruck (S)/
+# 大氣壓 大气压 [da4 qi4 ya1] /Luftdruck (S)/
+# Ver 2026-12-16T17:46:23Z nikolaus Stat-New >Verbesserung
+大氣壓 大气压 [da4 qi4 ya1] /Luftdruck (S, Phys)/
 
 # ID-b50DK5L
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -111439,7 +111441,9 @@ IP電話 IP电话 [I P dian4 hua4] /IP-Telefonie (Internet-Protokoll-Telefonie),
 
 # ID-b57NY9I
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
-牛脂 牛脂 [niu2 zhi1] /Talg (Rinderfett) (S)/
+# 牛脂 牛脂 [niu2 zhi1] /Talg (Rinderfett) (S)/
+# Ver 2026-12-16T16:26:03Z nikolaus Stat-Verif >Verbesserung 
+牛脂 牛脂 [niu2 zhi1] /Talg, Unschlitt (S)/Rinderfett, Rindertalg (S)/
 
 # ID-b57OL8h
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -150107,7 +150111,9 @@ SVD狙擊步槍 SVD狙击步枪 [S V D ju1 ji1 bu4 qiang1] /Dragunov (Mil)/SVD D
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 仿射變換 仿射变换 [fang3 she4 bian4 huan4] /Affine Abbildung (u.E.) (S, Math)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-仿射變換 仿射变换 [fang3 she4 bian4 huan4] /Affine Abbildung (S, Math)/
+# 仿射變換 仿射变换 [fang3 she4 bian4 huan4] /Affine Abbildung (S, Math)/
+# Ver 2026-12-16T17:09:57Z nikolaus Stat-New >Verbesserung
+仿射變換 仿射变换 [fang3 she4 bian4 huan4] /Affine Abbildung, Affinität (S, Math)/
 
 # ID-c13cC0P
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -153635,6 +153641,10 @@ CNN國際新聞網絡 CNN国际新闻网络 [C N N guo2 ji4 xin1 wen2 wang3 luo4
 # 驛站 驿站 [yi4 zhan4] /Poststation (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 驛站 驿站 [yi4 zhan4] /Poststation (S)/
+
+# ID-c17RE6W
+# Ver 2026-12-16T17:48:51Z nikolaus Stat-New >Neu
+側麵積 侧面积 [ce4 mian4 ji1] /Mantel, Mantelfläche (S, Math)/
 
 # ID-c17RX0X
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -162484,7 +162494,9 @@ mm地面以上 mm地面以上 [m m di4 mian4 yi3 shang4] /mm Höhe über Boden (
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 鏡像 镜像 [jing4 xiang4] /Spiegelbild (S)/Spiegelung (V)/
 # Ver 2022-11-06T08:02:08Z nikolaus Stat-New >Verbesserung
-鏡像 镜像 [jing4 xiang4] /Spiegelbild (S)/Spiegelung (S, Math)/
+# 鏡像 镜像 [jing4 xiang4] /Spiegelbild (S)/Spiegelung (S, Math)/
+# Ver 2026-12-16T18:10:52Z nikolaus Stat-New >Verbesserung
+鏡像 镜像 [jing4 xiang4] /Spiegelbild, Spiegelung (S, Math)/
 
 # ID-c30zi9Y
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -171986,7 +171998,9 @@ mm地面以上 mm地面以上 [m m di4 mian4 yi3 shang4] /mm Höhe über Boden (
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 抬角 抬角 [tai2 jiao3] /Anstiegswinkel/
 # Ver 2024-07-06T09:09:03Z nikolaus Stat-New >Verbesserung 
-抬角 抬角 [tai2 jiao3] /Anstiegswinkel (S)/
+# 抬角 抬角 [tai2 jiao3] /Anstiegswinkel (S)/
+# Ver 2026-12-16T17:13:51Z nikolaus Stat-New >Verbesserung
+抬角 抬角 [tai2 jiao3] /Anstiegswinkel (S, Math)/
 
 # ID-c43wE0W
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -176066,7 +176080,9 @@ y坐標 y坐标 [y zuo4 biao1] /y-Koordinate (S, Math)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 計算錯誤 计算错误 [ji4 suan4 cuo4 wu4] /Kalkulationsfehler (u.E.) (S)/Rechenfehler (u.E.) (S)/Rundungsfehler (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-計算錯誤 计算错误 [ji4 suan4 cuo4 wu4] /Kalkulationsfehler (S)/Rechenfehler (S)/Rundungsfehler (S)/
+# 計算錯誤 计算错误 [ji4 suan4 cuo4 wu4] /Kalkulationsfehler (S)/Rechenfehler (S)/Rundungsfehler (S)/
+# Ver 2026-12-16T10:41:49Z nikolaus Stat-New >Verbesserung
+計算錯誤 计算错误 [ji4 suan4 cuo4 wu4] /Kalkulationsfehler (S, Math)/Rechenfehler (S, Math)/Rundungsfehler (S, Math)/
 
 # ID-c49Fc0U
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -238967,7 +238983,9 @@ A型沸石 A型沸石 [A xing2 fei4 shi2] /Zeolith A (S, Chem)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 回視 回视 [hui2 shi4] /Regression, Rückbildung (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-回視 回视 [hui2 shi4] /Regression, Rückbildung (S)/
+# 回視 回视 [hui2 shi4] /Regression, Rückbildung (S)/
+# Ver 2026-12-16T18:07:36Z nikolaus Stat-New >Verbesserung
+回視 回视 [hui2 shi4] /Regression (S, Math) /Rückbildung (S)/
 
 # ID-d38Lk9F
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -244547,7 +244565,9 @@ X射線斷層掃描儀 X射线断层扫描仪 [X she4 xian4 duan4 ceng2 sao4 mia
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 二次曲面 二次曲面 [er4 ci4 qu1 mian4] /Quadratische Form (S)/
 # Ver 2020-05-18T14:52:02Z nikolaus Stat-New >Verbesserung 
-二次曲面 二次曲面 [er4 ci4 qu1 mian4] /Quadratische Form (S, Math)/
+# 二次曲面 二次曲面 [er4 ci4 qu1 mian4] /Quadratische Form (S, Math)/
+# Ver 2026-12-16T18:19:18Z nikolaus Stat-New >Kleinschreibung
+二次曲面 二次曲面 [er4 ci4 qu1 mian4] /quadratische Form (S, Math)/
 
 # ID-d46rN4o
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -245729,7 +245749,9 @@ X射線斷層掃描儀 X射线断层扫描仪 [X she4 xian4 duan4 ceng2 sao4 mia
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 鞍點 鞍点 [an1 dian3] /Sattelpunkt (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-鞍點 鞍点 [an1 dian3] /Sattelpunkt (S)/
+# 鞍點 鞍点 [an1 dian3] /Sattelpunkt (S)/
+# Ver 2026-12-16T10:43:26Z nikolaus Stat-New >Verbesserung
+鞍點 鞍点 [an1 dian3] /Sattelpunkt (S, Math)/
 
 # ID-d47Za2r
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -356781,6 +356803,10 @@ A柱 A柱 [A zhu4] /A-Säule (S, Kfz)/
 # Ver 2026-01-31T13:53:04Z nikolaus Stat-New >Verbesserung 
 改編文學 改编文学 [gai3 bian1 wen2 xue2] /Sekundärliteratur (S, Lit)/
 
+# ID-f02Wr9n
+# Ver 2026-12-16T17:57:21Z nikolaus Stat-New >Neu
+負性 负性 [fu4 xing4] /Negativität (S, Math)/
+
 # ID-f02Yh0r
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 短路環 短路环 [duan3 lu4 huan2] /Kurzschlussring (u.E.)/
@@ -466488,6 +466514,10 @@ H型印刷機組 H型印刷机组 [H xing2 yin4 shua4 ji1 zu3] /H-Druckwerk (S, 
 # Ver 2025-01-19T10:00:03Z nikolaus Stat-New >Verbesserung 
 補酵素 补酵素 [bu3 xiao4 su4] /Coenzym (S, Bio, Chem)/
 
+# ID-g55Xz1e
+# Ver 2026-12-16T17:36:40Z nikolaus Stat-New >Verbesserung
+有利事件 有利事件 [you3 li4 shi4 jian4] /günstiges Ereignis (S, Math)/
+
 # ID-g55Xz4v
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 軟臥 软卧 [ruan3 wo4] /Schlafwagenplatz ("Weichlieger": 4 Plätze im Abteil) (u.E.)/
@@ -476727,7 +476757,9 @@ DNA分析 DNA分析 [D N A fen1 xi1] /DNA-Analyse (S, Med)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 壓縮 压缩 [ya1 suo1] /komprimieren (u.E.) (V)/quetschen, verpressen (u.E.) (V)/straffen; kürzen (u.E.) (V)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-壓縮 压缩 [ya1 suo1] /komprimieren (V)/quetschen, verpressen (V)/straffen; kürzen (V)/
+# 壓縮 压缩 [ya1 suo1] /komprimieren (V)/quetschen, verpressen (V)/straffen; kürzen (V)/
+# Ver 2026-12-16T18:14:48Z nikolaus Stat-New >Verbesserung
+壓縮 压缩 [ya1 suo1] /komprimieren (V)/quetschen, verpressen (V)/straffen, kürzen (V)/Stauchung (S, Math)/
 
 # ID-g70wn4x
 # Ver 2026-11-05T14:31:08Z nikolaus Stat-New >Neu
@@ -482935,7 +482967,9 @@ C大調 C大调 [C da4 diao4] /C-Dur (S, Mus)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 證明 证明 [kai1 shi4] /Beweis, Nachweis, Bestätigung, Dokument (u.E.) (S)/beweisen, nachweisen, bestätigen, bezeugen (u.E.) (V)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-證明 证明 [kai1 shi4] /Beweis, Nachweis, Bestätigung, Dokument (S)/beweisen, nachweisen, bestätigen, bezeugen (V)/
+# 證明 证明 [kai1 shi4] /Beweis, Nachweis, Bestätigung, Dokument (S)/beweisen, nachweisen, bestätigen, bezeugen (V)/
+# Ver 2026-12-16T17:24:14Z nikolaus Stat-New >Verbesserung
+證明 证明 [zheng4 ming2] /Beweis (S, Math)/Nachweis, Bestätigung, Dokument (S)/beweisen, nachweisen, bestätigen, bezeugen (V)/
 
 # ID-g79bU2e
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -519240,7 +519274,9 @@ B級 B级 [B ji2] /B-Klasse (S)/
 # Ver 2020-03-19T20:29:10Z nikolaus Stat-New >Wikipedia
 # 單射 单射 [dan1 she4] /Injektivität (A, Math)/
 # Ver 2021-06-07T10:43:26Z nikolaus Stat-New >Verbesserung
-單射 单射 [dan1 she4] /Injektivität (S, Math)/
+# 單射 单射 [dan1 she4] /Injektivität (S, Math)/
+# Ver 2026-12-16T17:41:04Z nikolaus Stat-New >Verbesserung
+單射 单射 [dan1 she4] /Injektivität, Injektion (S, Math)/
 
 # ID-h29He2m
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -630565,7 +630601,9 @@ CAS號 CAS号 [C A S hao4] /CAS-Nummer (S, Chem)/Chemical Abstract Services Chem
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 估計價值 估计价值 [gu1 ji4 jia4 zhi2] /Schätzwert (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-估計價值 估计价值 [gu1 ji4 jia4 zhi2] /Schätzwert (S)/
+# 估計價值 估计价值 [gu1 ji4 jia4 zhi2] /Schätzwert (S)/
+# Ver 2026-12-16T18:09:04Z nikolaus Stat-New >Verbesserung
+估計價值 估计价值 [gu1 ji4 jia4 zhi2] /Schätzwert, Näherungswert (S, Math)/
 
 # ID-i85WA4d
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -664713,7 +664751,9 @@ V型腱鞘炎 V型腱鞘炎 [V xing2 jian4 qiao4 yan2] /V-Phlegmone (eitrische E
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 接觸面 接触面 [jie1 chu4 mian4] /Anbaufläche, Anlagefläche, Anschlagfläche, Berührungsfläche (u.E.) (S)/Anschlussfläche (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-接觸面 接触面 [jie1 chu4 mian4] /Anbaufläche, Anlagefläche, Anschlagfläche, Berührungsfläche (S)/Anschlussfläche (S)/
+# 接觸面 接触面 [jie1 chu4 mian4] /Anbaufläche, Anlagefläche, Anschlagfläche, Berührungsfläche (S)/Anschlussfläche (S)/
+# Ver 2026-12-16T17:17:29Z nikolaus Stat-New >Verbesserung
+接觸面 接触面 [jie1 chu4 mian4] /Anbaufläche, Anlagefläche, Anschlagfläche, /Berührungsfläche (S, Math)/Anschlussfläche (S)/
 
 # ID-j33cK8k
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -719437,7 +719477,9 @@ I型印刷機組 I型印刷机组 [I xing2 yin4 shua4 ji1 zu3] /I-Druckwerk (S, 
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 不對稱 不对称 [bu4 dui4 chen4] /Asymmetrie (S)/Ungleichmässigkeit (S)/asymmetrisch (Adj)/unsymmetrisch (Adj)/
 # Ver 2021-03-28T14:31:08Z nikolaus Stat-New >Verbesserung
-不對稱 不对称 [bu4 dui4 chen4] /Asymmetrie (S)/Ungleichmäßigkeit (S)/asymmetrisch (Adj)/unsymmetrisch (Adj)/
+# 不對稱 不对称 [bu4 dui4 chen4] /Asymmetrie (S)/Ungleichmäßigkeit (S)/asymmetrisch (Adj)/unsymmetrisch (Adj)/
+# Ver 2026-12-16T17:26:14Z nikolaus Stat-New >Verbesserung
+不對稱 不对称 [bu4 dui4 chen4] /Asymmetrie (S, Math)/Ungleichmäßigkeit (S)/asymmetrisch (Adj, Math)/unsymmetrisch (Adj)/
 
 # ID-k09rE7f
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -781956,7 +781998,9 @@ CRT陰極射線管曝光機 CRT阴极射线管曝光机 [C R T yin1 ji2 she4 xia
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 天底 天底 [tian1 di3] /Tiefstand (u.E.) (S, Astron)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-天底 天底 [tian1 di3] /Tiefstand (S, Astron)/
+# 天底 天底 [tian1 di3] /Tiefstand (S, Astron)/
+# Ver 2026-12-16T17:53:08Z nikolaus Stat-New >Verbesserung
+天底 天底 [tian1 di3] /Tiefstand, Nadir (S, Astron)/
 
 # ID-k98HR6r
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
@@ -793312,7 +793356,9 @@ U池 U池 [U chi2] /Halfpipe (S)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 冬 冬 [dong1] /Winter (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-冬 冬 [dong1] /Winter (S)/
+# 冬 冬 [dong1] /Winter (S)/
+# Ver 2026-12-16T10:38:57Z nikolaus Stat-New >Verbesserung
+冬 冬 [dong1] /Winter (S, Met)/
 
 # ID-l14FS4d
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -863400,7 +863446,9 @@ DAX指數 DAX指数 [D A X zhi3 shu4] /DAX (S)/Deutsche Aktienindex (S, Wirtsch)
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 靜電 静电 [jing4 dian4] /statische Elektrizität, elektrostatisch (Adj)/
 # Ver 2020-09-18T16:33:02Z nikolaus Stat-New >Verbesserung 
-靜電 静电 [jing4 dian4] /statische Elektrizität (S), elektrostatisch (Adj)/
+# 靜電 静电 [jing4 dian4] /statische Elektrizität (S), elektrostatisch (Adj)/
+# Ver 2026-12-16T18:11:34Z nikolaus Stat-New >Verbesserung
+靜電 静电 [jing4 dian4] /statische Elektrizität (S, Phys), elektrostatisch (Adj, Phys)/
 
 # ID-m13kP2p
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -873560,6 +873608,10 @@ D日 D日 [D ri4] /D-Day (S, temp)/
 # 甫士 甫士 [fu3 shi4] /eine Pose einnehmen, sich in Positur werfen/
 # Ver 2020-06-27T17:45:09Z nikolaus Stat-New >Verbesserung 
 甫士 甫士 [fu3 shi4] /eine Pose einnehmen, sich in Positur werfen (V)/
+
+# ID-m27sX4r
+# Ver 2026-12-16T10:50:35Z nikolaus Stat-New >Neu
+千分之 千分之 [qian1 fen1 zhi1] /Promille (Symbol ‰) (S, Math)/
 
 # ID-m27tP2r
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -902270,7 +902322,9 @@ CD音樂 CD音乐 [C D yin1 yue4] /Compact Disc (S)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 默冬章 默冬章 [mo4 dong1 zhang1] /Metonischer Zyklus (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-默冬章 默冬章 [mo4 dong1 zhang1] /Metonischer Zyklus (S)/
+# 默冬章 默冬章 [mo4 dong1 zhang1] /Metonischer Zyklus (S)/
+# Ver 2026-12-16T11:41:20Z nikolaus Stat-New >Verbesserung
+默冬章 默冬章 [mo4 dong1 zhang1] /Metonischer Zyklus (S, Astron)/
 
 # ID-m68Wb8Z
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -903072,7 +903126,9 @@ QR快速剝離效應 QR快速剥离效应 [Q R kuai4 su4 bo1 li2 xiao4 ying4] /Q
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 縱軸 纵轴 [zong1 zhou2] /Längsachse, Längswelle (S)/
 # Ver 2024-09-01T16:50:37Z eingu Stat-New >zòng
-縱軸 纵轴 [zong4 zhou2] /Längsachse, Längswelle (S)/
+# 縱軸 纵轴 [zong4 zhou2] /Längsachse, Längswelle (S)/
+# Ver 2026-12-16T17:44:52Z nikolaus Stat-New >Verbesserung
+縱軸 纵轴 [zong4 zhou2] /Längsachse, y-Achse, vertikale Achse (S, Math)/Längswelle (S, tech)/
 
 # ID-m69VL2e
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -916495,7 +916551,9 @@ B小調 B小调 [B xiao3 diao4] /H-Moll (S, Mus)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 心算 心算 [xin1 suan4] /Kopfrechnen (u.E.) (S)/kopfrechnen (u.E.) (V)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-心算 心算 [xin1 suan4] /Kopfrechnen (S)/kopfrechnen (V)/
+# 心算 心算 [xin1 suan4] /Kopfrechnen (S)/kopfrechnen (V)/
+# Ver 2026-12-16T17:42:37Z nikolaus Stat-New >Verbesserung
+心算 心算 [xin1 suan4] /Kopfrechnen (S, Math)/kopfrechnen (V, Math)/
 
 # ID-m89mz3y
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -955674,7 +955732,9 @@ USB電纜 USB电缆 [U S B dian4 lan3] /USB-Kabel (S, EDV)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 探明 探明 [tan4 ming2] /ermitteln, erkunden/Stauchung (S)/
 # Ver 2021-12-15T10:25:56Z nikolaus Stat-New >Wortart
-探明 探明 [tan4 ming2] /ermitteln, erkunden (V)/Stauchung (S)/
+# 探明 探明 [tan4 ming2] /ermitteln, erkunden (V)/Stauchung (S)/
+# Ver 2026-12-16T18:13:59Z nikolaus Stat-New >Verbesserung
+探明 探明 [tan4 ming2] /ermitteln, erkunden, eruieren (V)/
 
 # ID-n43Wg1y
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -961668,7 +961728,9 @@ B柱 B柱 [B zhu4] /B-Säule (S, Kfz)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 千分之一 千分之一 [qian1 fen1 zhi1 yi1] /ein Tausendstel/
 # Ver 2019-12-23T17:52:24Z nikolaus Stat-New >Verbesserung
-千分之一 千分之一 [qian1 fen1 zhi1 yi1] /ein Tausendstel (1\1000) (Num)/
+# 千分之一 千分之一 [qian1 fen1 zhi1 yi1] /ein Tausendstel (1\1000) (Num)/
+# Ver 2026-12-16T10:49:10Z nikolaus Stat-New >Verbesserung
+千分之一 千分之一 [qian1 fen1 zhi1 yi1] /ein Tausendstel (1\1000) (Num)/Promille (Symbol ‰) (S, Math)/
 
 # ID-n52sZ4Z
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -971880,7 +971942,9 @@ delta變種病毒 delta变种病毒 [bian4 zhong3 bing4 du2] /Delta Variante (B.
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 有限性 有限性 [you3 xian4 xing4] /Endlichkeit (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-有限性 有限性 [you3 xian4 xing4] /Endlichkeit (S)/
+# 有限性 有限性 [you3 xian4 xing4] /Endlichkeit (S)/
+# Ver 2026-12-16T17:32:38Z nikolaus Stat-New >Verbesserung
+有限性 有限性 [you3 xian4 xing4] /Endlichkeit (S, Math)/
 
 # ID-n66xC5S
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -1079513,7 +1079577,9 @@ NPD禁止程序 NPD禁止程序 [N P D jin4 zhi3 cheng2 xu4] /NPD-Verbotsverfahr
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 初値問題 初值问题 [chu1 zhi2 wen4 ti2] /Anfangswertaufgabe (S)/Anfangswertproblem (S)/
 # Ver 2024-08-05T21:11:58Z eingu Stat-New >值
-初值問題 初值问题 [chu1 zhi2 wen4 ti2] /Anfangswertaufgabe (S)/Anfangswertproblem (S)/
+# 初值問題 初值问题 [chu1 zhi2 wen4 ti2] /Anfangswertaufgabe (S)/Anfangswertproblem (S)/
+# Ver 2026-12-16T17:11:36Z nikolaus Stat-New >Verbesserung
+初值問題 初值问题 [chu1 zhi2 wen4 ti2] /Anfangswertaufgabe (S, Math)/Anfangswertproblem (S, Math)/
 
 # ID-p19kU0R
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
