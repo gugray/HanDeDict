@@ -1,7 +1,7 @@
 ﻿# HanDeDict
 # Kollaborativ entwickeltes, freies chinesisch-deutsches Wörterbuch
 # Veröffentlicht von Gábor L Ugray
-# Datenstand: 2026-12-17T02:30:01Z
+# Datenstand: 2026-12-18T02:30:01Z
 #
 # Lizenz: CC-BY-SA 3.0
 # https://creativecommons.org/licenses/by-sa/3.0/deed.de
@@ -95335,7 +95335,9 @@ X線 X线 [X xian4] /Röntgenstrahl, Röntgenstrahlung (S, Med)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 絕對速度 绝对速度 [jue2 dui4 su4 du4] /Absolutgeschwindigkeit (S)/
 # Ver 2021-10-26T11:51:02Z nikolaus Stat-New >Verbesserung 
-絕對速度 绝对速度 [jue2 dui4 su4 du4] /Absolutgeschwindigkeit (S, Phys)/
+# 絕對速度 绝对速度 [jue2 dui4 su4 du4] /Absolutgeschwindigkeit (S, Phys)/
+# Ver 2026-12-17T15:11:20Z nikolaus Stat-New >Verbesserung
+絕對速度 绝对速度 [jue2 dui4 su4 du4] /Absolutgeschwindigkeit (S, Phys)/absolute Geschwindigkeit (S, Phys)/
 
 # ID-b34wJ9q
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -119967,7 +119969,9 @@ x截距 x截距 [x jie2 ju4] /x-Achsenabschnitt (S, Math)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 抽象代數 抽象代数 [chou1 xiang4 dai4 shu4] /Abstrakte Algebra/
 # Ver 2019-11-30T16:47:18Z nikolaus Stat-New >Wikipedia
-抽象代數 抽象代数 [chou1 xiang4 dai4 shu4] /Abstrakte Algebra (S, Math)/
+# 抽象代數 抽象代数 [chou1 xiang4 dai4 shu4] /Abstrakte Algebra (S, Math)/
+# Ver 2026-12-17T15:22:54Z nikolaus Stat-New >Kleinschreibung
+抽象代數 抽象代数 [chou1 xiang4 dai4 shu4] /abstrakte Algebra (S, Math)/
 
 # ID-b69HP7r
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -180523,6 +180527,10 @@ y坐標 y坐标 [y zuo4 biao1] /y-Koordinate (S, Math)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 延安市 延安市 [yan2 an1 shi4] /Yan'an (Stadt in der Provinz Shaanxi, China) (Eig, Geo)/
 
+# ID-c55Ow8D
+# Ver 2026-12-17T21:28:31Z nikolaus Stat-New >Neu
+打牌的人 打牌的人 [da3 pai2 de5 ren2] /Kartenspieler (S, Spiel)/
+
 # ID-c55QA0D
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 有線電視 有线电视 [you3 xian4 dian4 shi4] /Kabelfernsehen (u.E.) (S)/
@@ -193877,6 +193885,10 @@ x線檢驗 x线检验 [x xian4 jian3 yan4] /Röntgenprüfung (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 話費 话费 [hua4 fei4] /Telefongebühr (S)/
 
+# ID-c74rz1V
+# Ver 2026-12-17T14:59:40Z nikolaus Stat-New >Neu
+變化率 变化率 [bian4 hua4 lü4] /Änderungsrate (S, Math)/
+
 # ID-c74ut6R
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 知名度 知名度 [zhi1 ming2 du4] /Publizität, Bekanntheitsgrad, Bekanntheitsgrad, Volkstümlichkeit (u.E.) (S)/
@@ -194304,6 +194316,10 @@ x線檢驗 x线检验 [x xian4 jian3 yan4] /Röntgenprüfung (S)/
 # 全國民主聯盟 全国民主联盟 [quan2 guo2 min2 zhu3 lian2 meng2] /National League for Democracy/
 # Ver 2022-03-23T09:33:28Z nikolaus Stat-New >Verbesserung
 全國民主聯盟 全国民主联盟 [quan2 guo2 min2 zhu3 lian2 meng2] /National League for Democracy (Org)/
+
+# ID-c75al5O
+# Ver 2026-12-17T15:45:48Z nikolaus Stat-New >Neu
+阿基米德的 阿基米德的 [a1 ji1 mi3 de2 de5] /archimedisch (Adj, Math)/
 
 # ID-c75aH2v
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -215360,7 +215376,9 @@ CCI計算機控制油墨裝置 CCI计算机控制油墨装置 [C C I ji4 suan4 j
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 彈吉他 弹吉他 [tan2 ji2 ta1] /Gitarre spielen (S, Mus)/
 # Ver 2020-07-16T12:24:34Z nikolaus Stat-New >Verbesserung 
-彈吉他 弹吉他 [tan2 ji2 ta1] /Gitarre spielen (V, Mus)/
+# 彈吉他 弹吉他 [tan2 ji2 ta1] /Gitarre spielen (V, Mus)/
+# Ver 2026-12-17T18:42:49Z nikolaus Stat-New >Verbesserung 
+彈吉他 弹吉他 [tan2 ji2 ta1] /Gitarre spielen (V, Mus)/Gitarrenspiel (S, Mus)/
 
 # ID-d04Qx7Y
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -246842,6 +246860,10 @@ X射線斷層掃描儀 X射线断层扫描仪 [X she4 xian4 duan4 ceng2 sao4 mia
 # Ver 2025-11-09T14:23:17Z nikolaus Stat-New >Verbesserung
 彩色紙板 彩色纸板 [cai3 se4 zhi3 ban3] /Chromokarton (S, Druckw)/
 
+# ID-d49ui9N
+# Ver 2026-12-17T15:54:54Z nikolaus Stat-New >Neu
+星形線 星形线 [xing1 xing2 xian4] /Astroide, Sternkurve (S, Math)/
+
 # ID-d49uA1Z
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 印模鍛造 印模锻造 [yin4 mo2 duan4 zao4] /Fallhammer (u.E.) (S)/
@@ -264536,6 +264558,10 @@ US地產抵押危機 US地产抵押危机 [U S di4 chan3 di3 ya1 wei1 ji1] /US-H
 # 交錯 交错 [jiao1 cuo4] /verflechten (u.E.) (V)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 交錯 交错 [jiao1 cuo4] /verflechten (V)/
+
+# ID-d74td2z
+# Ver 2026-12-17T18:49:08Z nikolaus Stat-New >Neu
+典型例子 典型例子 [dian3 xing2 li4 zi3] /Musterbeispiel, Paradebeispiel (S)/
 
 # ID-d74tG8O
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -282529,7 +282555,9 @@ n階行列式 n阶行列式 [n jie1 hang2 lie4 shi4] /Determinante der Ordnung n
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 彈道 弹道 [dan4 dao4] /ballistisch, Geschossbahn (Adj)/
 # Ver 2020-09-18T13:48:58Z nikolaus Stat-New >Verbesserung 
-彈道 弹道 [dan4 dao4] /ballistisch (Adj), Geschossbahn (S)/
+# 彈道 弹道 [dan4 dao4] /ballistisch (Adj), Geschossbahn (S)/
+# Ver 2026-12-17T16:07:42Z nikolaus Stat-New >Verbesserung
+彈道 弹道 [dan4 dao4] /ballistisch (Adj, Phys), Geschossbahn (S, Phys)/
 
 # ID-d98VO9s
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -351461,6 +351489,10 @@ A柱 A柱 [A zhu4] /A-Säule (S, Kfz)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 華攝林 华摄林 [hua2 she4 lin2] /Vaseline (phonetisch) (S, Gesch)/
 
+# ID-e95qi7x
+# Ver 2026-12-17T15:16:55Z nikolaus Stat-New >Neu
+絕對值的平方 绝对值的平方 [jue2 dui4 zhi2 de5 ping2 fang1] /absolutes Quadrat (S, Math)/
+
 # ID-e95qm3G
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 開渠 开渠 [kai1 qu2] /Schleuse (u.E.) (S)/schleusen (u.E.) (V)/
@@ -387556,7 +387588,9 @@ V形皮帶傳動 V形皮带传动 [V xing2 pi2 dai4 chuan2 dong4] /Keilriemenant
 # 對手 对手 [dui4 shou3] /Gegner; Rivale; Widersacher; Bsp.: 戰勝對手 战胜对手 -- seinen Rivalen besiegen/
 # Ver 2018-06-04T14:05:03Z msp Stat-New >Format der Beispiele (wie im ursprünglichen HanDeDict):\nBsp.: <traditionell> <vereinfacht> -- <deutsche Umschreibung>\nBitte Format nicht ändern, da sonst Parser nicht mehr korrekt arbeiten, die die HanDeDict-Textdatei einlesen.
 # Ver 2022-03-17T13:48:02Z nikolaus Stat-New >Verbesserung
-對手 对手 [dui4 shou3] /Gegner, Rivale, Widersacher (S); Bsp.: 戰勝對手 战胜对手 -- seinen Rivalen besiegen/
+# 對手 对手 [dui4 shou3] /Gegner, Rivale, Widersacher (S); Bsp.: 戰勝對手 战胜对手 -- seinen Rivalen besiegen/
+# Ver 2026-12-17T21:33:59Z nikolaus Stat-New >Verbesserung
+對手 对手 [dui4 shou3] /Gegner, Gegenspieler, Rivale, Widersacher (S); Bsp.: 戰勝對手 战胜对手 -- seinen Rivalen besiegen/
 
 # ID-f46hT7u
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -400474,7 +400508,9 @@ X光散射 X光散射 [X guang1 san4 she4] /Röntgenbeugung, Röntgenstreuung (S
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 多米諾骨牌 多米诺骨牌 [duo1 mi3 nuo4 gu3 pai2] /Domino (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-多米諾骨牌 多米诺骨牌 [duo1 mi3 nuo4 gu3 pai2] /Domino (S)/
+# 多米諾骨牌 多米诺骨牌 [duo1 mi3 nuo4 gu3 pai2] /Domino (S)/
+# Ver 2026-12-17T21:12:10Z nikolaus Stat-New >Verbesserung 
+多米諾骨牌 多米诺骨牌 [duo1 mi3 nuo4 gu3 pai2] /Domino, Dominospiel (S, Spiel)/
 
 # ID-f64vt3T
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -411834,6 +411870,10 @@ Ct機 Ct机 [C t ji1] /Computertomograph, CT (S, Med, Tech)/
 # 環保專家 环保专家 [huan2 bao3 zhuan1 jia1] /Umweltschutzexperte (S)/
 # Ver 2026-02-04T20:06:33Z nikolaus Stat-New >Verbesserung 
 環保專家 环保专家 [huan2 bao3 zhuan1 jia1] /Umweltschutzexperte (S, Ecol)/
+
+# ID-f80bs7B
+# Ver 2026-12-17T21:43:37Z nikolaus Stat-New >Neu
+手風琴手 手风琴手 [shou3 feng1 qin2 shou3] /Akkordeonist, Akkordeonspieler (S, Mus)/
 
 # ID-f80bN4R
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -428315,6 +428355,10 @@ ATM卡 ATM卡 [A T M ka3] /ATM Karte (S)/Bankomatkarte (Schweiz, Österr.) (S)/G
 # ID-g03ih0W
 # Ver 2024-11-14T16:58:10Z nikolaus Stat-New >Neu 
 貝格施特拉瑟縣 贝格施特拉瑟县 [bei4 ge2 shi1 te4 la1 se4 xian4] /Bergstraße (Landkreis in Deutschland) (Geo)/
+
+# ID-g03iN8i
+# Ver 2026-12-17T17:58:05Z nikolaus Stat-New >Neu
+恩斯特布洛赫 恩斯特布洛赫 [en1 si1 te4 bu4 luo4 he4] /Ernst Bloch (dt. Philosoph) (Eig, Pers, 1885-1977)/
 
 # ID-g03iW0s
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
@@ -513037,7 +513081,9 @@ B級 B级 [B ji2] /B-Klasse (S)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 絕對 绝对 [jue2 dui4] /absolut (u.E.) (Adj)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-絕對 绝对 [jue2 dui4] /absolut (Adj)/
+# 絕對 绝对 [jue2 dui4] /absolut (Adj)/
+# Ver 2026-12-17T15:09:15Z nikolaus Stat-New >Verbesserung
+絕對 绝对 [jue2 dui4] /absolut (Adj, Math)/
 
 # ID-h21ad1L
 # Ver 2025-04-12T07:27:57Z nikolaus Stat-New >Neu
@@ -567423,6 +567469,10 @@ BP機 BP机 [B P ji1] /Piepser (S)/
 # 拖地 拖地 [tuo1 di4] /aufwischen (u.E.) (V)/den Boden wischen (u.E.) (V)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 拖地 拖地 [tuo1 di4] /aufwischen (V)/den Boden wischen (V)/
+
+# ID-h97Cc4R
+# Ver 2026-12-17T16:09:45Z nikolaus Stat-New >Neu
+彈道曲線 弹道曲线 [dan4 dao4 qu1 xian4] /ballistische Kurve (S, Math)/
 
 # ID-h97Cv4D
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -664753,7 +664803,9 @@ V型腱鞘炎 V型腱鞘炎 [V xing2 jian4 qiao4 yan2] /V-Phlegmone (eitrische E
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 接觸面 接触面 [jie1 chu4 mian4] /Anbaufläche, Anlagefläche, Anschlagfläche, Berührungsfläche (S)/Anschlussfläche (S)/
 # Ver 2026-12-16T17:17:29Z nikolaus Stat-New >Verbesserung
-接觸面 接触面 [jie1 chu4 mian4] /Anbaufläche, Anlagefläche, Anschlagfläche, /Berührungsfläche (S, Math)/Anschlussfläche (S)/
+# 接觸面 接触面 [jie1 chu4 mian4] /Anbaufläche, Anlagefläche, Anschlagfläche, /Berührungsfläche (S, Math)/Anschlussfläche (S)/
+# Ver 2026-12-17T06:50:26Z nikolaus Stat-New >Formatfehler
+接觸面 接触面 [jie1 chu4 mian4] /Anbaufläche, Anlagefläche, Anschlagfläche (S) /Berührungsfläche (S, Math)/Anschlussfläche (S)/
 
 # ID-j33cK8k
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -688037,6 +688089,10 @@ X光照片 X光照片 [X guang1 zhao4 pian4] /Röntgenaufnahme (S)/
 # 司鴻 司鸿 [si1 hong2] /Sihong (u.E.) (Eig, Fam)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 司鴻 司鸿 [si1 hong2] /Sihong (Eig, Fam)/
+
+# ID-j64Su3H
+# Ver 2026-12-17T13:19:39Z nikolaus Stat-New >Neu
+擺線 摆线 [bai3 xian4] /Zykloide (S, Math)/
 
 # ID-j64SB1U
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -711799,7 +711855,9 @@ I型印刷機組 I型印刷机组 [I xing2 yin4 shua4 ji1 zu3] /I-Druckwerk (S, 
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 地球同步軌道 地球同步轨道 [di4 qiu2 tong2 bu4 gui3 dao4] /Geosynchrone Umlaufbahn (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-地球同步軌道 地球同步轨道 [di4 qiu2 tong2 bu4 gui3 dao4] /Geosynchrone Umlaufbahn (S)/
+# 地球同步軌道 地球同步轨道 [di4 qiu2 tong2 bu4 gui3 dao4] /Geosynchrone Umlaufbahn (S)/
+# Ver 2026-12-17T16:02:27Z nikolaus Stat-New >Verbesserung
+地球同步軌道 地球同步轨道 [di4 qiu2 tong2 bu4 gui3 dao4] /geosynchrone Umlaufbahn (S, Astron)/
 
 # ID-j98Yg5Z
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -718000,6 +718058,10 @@ I型印刷機組 I型印刷机组 [I xing2 yin4 shua4 ji1 zu3] /I-Druckwerk (S, 
 # 心痒痒 心痒痒 [xin1 yang3 yang5] /prickeln (u.E.) (V)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 心痒痒 心痒痒 [xin1 yang3 yang5] /prickeln (V)/
+
+# ID-k07jd5B
+# Ver 2026-12-17T21:05:19Z nikolaus Stat-New >Neu
+飛鏢靶 飞镖靶 [fei1 biao1 ba3] /Dartscheibe (S, Sport)/
 
 # ID-k07jP9w
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -735588,7 +735650,9 @@ Ct掃描儀 Ct扫描仪 [C t sao4 miao2 yi2] /Computertomograf, CT, CT-Scanner (
 
 # ID-k32zC1G
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
-足球運動員 足球运动员 [zu2 qiu2 yun4 dong4 yuan2] /Fußballer; Fußballspieler (S)/
+# 足球運動員 足球运动员 [zu2 qiu2 yun4 dong4 yuan2] /Fußballer; Fußballspieler (S)/
+# Ver 2026-12-17T21:35:43Z nikolaus Stat-Verif >Verbesserung
+足球運動員 足球运动员 [zu2 qiu2 yun4 dong4 yuan2] /Fußballer, Fußballspieler (S, Sport)/
 
 # ID-k32Ae3p
 # Ver 2025-10-23T17:42:07Z nikolaus Stat-New >Neu
@@ -770723,7 +770787,9 @@ CRT陰極射線管曝光機 CRT阴极射线管曝光机 [C R T yin1 ji2 she4 xia
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 絕對收斂 绝对收敛 [jue2 dui4 shou1 lian4] /absolut konvergent (u.E.) (Adj, Math)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-絕對收斂 绝对收敛 [jue2 dui4 shou1 lian4] /absolut konvergent (Adj, Math)/
+# 絕對收斂 绝对收敛 [jue2 dui4 shou1 lian4] /absolut konvergent (Adj, Math)/
+# Ver 2026-12-17T15:12:59Z nikolaus Stat-New >Verbesserung
+絕對收斂 绝对收敛 [jue2 dui4 shou1 lian4] /absolut konvergent (Adj, Math)/absolute Konvergenz (S, Math)/
 
 # ID-k82xr3G
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
@@ -790672,6 +790738,10 @@ U池 U池 [U chi2] /Halfpipe (S)/
 # Ver 2023-10-05T06:56:22Z nikolaus Stat-New >Space
 富拉爾基區 富拉尔基区 [fu4 la1 er3 ji1 qu1] /Hulan Ergi (Stadtbezirk in der bezirksfreien Stadt Qiqihar, Provinz Heilongjiang) (Geo)/
 
+# ID-l10Vx5h
+# Ver 2026-12-17T18:56:30Z nikolaus Stat-New >Neu
+飛鏢游戲 飞镖游戏 [fei1 biao1 you2 xi4] /Dartsspiel, Darts, Pfeilwurfspiel (S, Sport)/
+
 # ID-l10VW5d
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 中非共和國國旗 中非共和国国旗 [zhong1 fei1 gong4 he2 guo2 guo2 qi2] /Flagge der Zentralafrikanischen Republik (u.E.) (S)/
@@ -792508,7 +792578,9 @@ U池 U池 [U chi2] /Halfpipe (S)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 運行軌道 运行轨道 [yun4 xing2 gui3 dao4] /Umlaufbahn (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-運行軌道 运行轨道 [yun4 xing2 gui3 dao4] /Umlaufbahn (S)/
+# 運行軌道 运行轨道 [yun4 xing2 gui3 dao4] /Umlaufbahn (S)/
+# Ver 2026-12-17T16:03:53Z nikolaus Stat-New >Verbesserung
+運行軌道 运行轨道 [yun4 xing2 gui3 dao4] /Umlaufbahn, Orbit (S, Astron)/
 
 # ID-l13zZ7u
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -798625,6 +798697,10 @@ U池 U池 [U chi2] /Halfpipe (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 四千七百十五 四千七百十五 [si4 qian1 qi1 bai3 shi2 wu3] /4715 (viertausendsiebenhundertfünfzehn)/
 
+# ID-l21Xr3W
+# Ver 2026-12-17T21:38:42Z nikolaus Stat-New >Neu
+手球運動員 手球运动员 [shou3 qiu2 yun4 dong4 yuan2] /Handballer, Handballspieler (S, Sport)/
+
 # ID-l21Ys2x
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 吸紙杆 吸纸杆 [xi1 zhi3 gan1] /Saugstange (u.E.) (S)/
@@ -802942,6 +803018,10 @@ U池 U池 [U chi2] /Halfpipe (S)/
 # 深情款款 深情款款 [shen1 qing2 kuan3 kuan3] /liebevoll/
 # Ver 2024-01-16T16:20:07Z nikolaus Stat-New >Verbesserung 
 深情款款 深情款款 [shen1 qing2 kuan3 kuan3] /liebevoll, fürsorglich (S)/
+
+# ID-l27RD1m
+# Ver 2026-12-17T15:51:12Z nikolaus Stat-New >Neu
+輻角函數 辐角函数 [fu2 jiao3 han2 shu4] /Argumentfunktion (S, Math)/
 
 # ID-l27RH1C
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -821750,6 +821830,12 @@ DNA芯片 DNA芯片 [D N A xin4 pian4] /Biochip (S, Med)/
 # 室內裝修 室内装修 [shi4 nei4 zhuang1 xiu1] /Innendekoration (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 室內裝修 室内装修 [shi4 nei4 zhuang1 xiu1] /Innendekoration (S)/
+
+# ID-l53OH4o
+# Ver 2026-12-17T15:58:32Z nikolaus Stat-New >Vorläufig
+# 進製展開 进制展开 [jin4 zhi4 zhan3 kai1] /b-adische Entwicklung, b-adische Darstellung (S, Math)/
+# Ver 2026-12-17T15:59:08Z nikolaus Stat-New >Verbesserung
+b進製展開 b进制展开 [jin4 zhi4 zhan3 kai1] /b-adische Entwicklung, b-adische Darstellung (S, Math)/
 
 # ID-l53OP5F
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -854350,6 +854436,10 @@ DE匯流排開啟 DE汇流排开启 [D E hui4 liu2 pai2 kai1 qi3] /DE-Schiene of
 # Ver 2022-01-01T13:40:26Z nikolaus Stat-New >Wortart
 警備 警备 [jing3 bei4] /bewachen, schützen (V)/Besatzung (S)/
 
+# ID-l99Ke1L
+# Ver 2026-12-17T15:04:31Z nikolaus Stat-New >Neu
+埃及數字 埃及数字 [ai1 ji2 shu4 zi4] /ägyptische Zahlen (S, Math)/
+
 # ID-l99Kq4p
 # Ver 2021-10-31T12:06:55Z nikolaus Stat-Verif 004>4000+ neue Einträge
 呉 呉 [wu2] /japanische Variante von 吳|吴 (X)/
@@ -866780,7 +866870,11 @@ CT機 CT机 [C T ji1] /Computertomograf (S)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 行星軌道 行星轨道 [xing2 xing1 gui3 dao4] /Umlaufbahn (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-行星軌道 行星轨道 [xing2 xing1 gui3 dao4] /Umlaufbahn (S)/
+# 行星軌道 行星轨道 [xing2 xing1 gui3 dao4] /Umlaufbahn (S)/
+# Ver 2026-12-17T16:04:52Z nikolaus Stat-New >Verbesserung
+# 行星軌道 行星轨道 [xing2 xing1 gui3 dao4] /Umlaufbahn, Planetenbahnen (S, Astron)/
+# Ver 2026-12-17T16:05:08Z nikolaus Stat-New >Verbesserung
+行星軌道 行星轨道 [xing2 xing1 gui3 dao4] /Umlaufbahn, Planetenbahn (S, Astron)/
 
 # ID-m17To5l
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -873840,6 +873934,12 @@ D日 D日 [D ri4] /D-Day (S, temp)/
 # 序文 序文 [xu4 wen2] /Geleitwort (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 序文 序文 [xu4 wen2] /Geleitwort (S)/
+
+# ID-m27Lt6m
+# Ver 2026-12-17T14:55:36Z nikolaus Stat-New >Neu
+# 乘乘 乘乘 [cheng2 cheng2] /a mal b/
+# Ver 2026-12-17T14:56:59Z nikolaus Stat-New >Verbesserung
+a乘b a乘b [a cheng2 b] /a mal b (Math)/
 
 # ID-m27LJ3r
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -895561,7 +895661,9 @@ LG集團 LG集团 [L G ji2 tuan2] /L.G. Mart Co. Ltd. (Org, Wirtsch)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 彈豎琴者 弹竖琴者 [dan4 shu4 qin2 zhe3] /Harfner (S)/
 # Ver 2022-02-04T05:15:28Z nikolaus Stat-New >Verbesserung 
-彈豎琴者 弹竖琴者 [dan4 shu4 qin2 zhe3] /Harfner (S, Mus)/
+# 彈豎琴者 弹竖琴者 [dan4 shu4 qin2 zhe3] /Harfner (S, Mus)/
+# Ver 2026-12-17T21:32:23Z nikolaus Stat-New >Verbesserung
+彈豎琴者 弹竖琴者 [dan4 shu4 qin2 zhe3] /Harfner, Harfenist, Harfenspieler (S, Mus)/
 
 # ID-m59qQ7j
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -907399,6 +907501,10 @@ QR快速剝離效應 QR快速剥离效应 [Q R kuai4 su4 bo1 li2 xiao4 ying4] /Q
 # 辛酸 辛酸 [xin1 suan1] /bitter (Adj)/traurig (Adj)/
 # Ver 2026-03-24T08:35:49Z nikolaus Stat-New >Verbesserung
 辛酸的 辛酸的 [xin1 suan1 de5] /bitter (Adj)/traurig (Adj)/
+
+# ID-m76gt3b
+# Ver 2026-12-17T15:15:07Z nikolaus Stat-New >Neu
+絕對範數 绝对范数 [jue2 dui4 fan4 shu4] /absolute Norm (S, Math)/
 
 # ID-m76gP2V
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -932293,6 +932399,10 @@ Java遠程方法調用 Java远程方法调用 [J a v a yuan3 cheng2 fang1 fa3 di
 # 官方否認 官方否认 [guan1 fang1 fou3 ren4] /Dementi (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 官方否認 官方否认 [guan1 fang1 fou3 ren4] /Dementi (S)/
+
+# ID-n11zy3O
+# Ver 2026-12-17T18:35:03Z nikolaus Stat-New >Neu
+國際跳棋 国际跳棋 [guo2 ji4 tiao4 qi2] /Dame, Damespiel (S, Spiel)/
 
 # ID-n11zR9t
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -965610,7 +965720,9 @@ delta變種病毒 delta变种病毒 [bian4 zhong3 bing4 du2] /Delta Variante (B.
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 隊友 队友 [dui4 you3] /Arbeitskollege (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-隊友 队友 [dui4 you3] /Arbeitskollege (S)/
+# 隊友 队友 [dui4 you3] /Arbeitskollege (S)/
+# Ver 2026-12-17T21:25:52Z nikolaus Stat-New >Verbesserung
+隊友 队友 [dui4 you3] /Arbeitskollege, Teamkollege, Mitspieler  (S)/
 
 # ID-n57rO2h
 # Ver 2023-10-02T14:44:39Z nikolaus Stat-New >Neu
@@ -969563,6 +969675,10 @@ delta變種病毒 delta变种病毒 [bian4 zhong3 bing4 du2] /Delta Variante (B.
 # 感情移入 感情移入 [gan3 qing2 yi2 ru4] /einfühlsam (u.E.) (Adj)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 感情移入 感情移入 [gan3 qing2 yi2 ru4] /einfühlsam (Adj)/
+
+# ID-n62WQ6N
+# Ver 2026-12-17T17:58:36Z nikolaus Stat-New >Neu
+布洛赫 布洛赫 [bu4 luo4 he4] /Bloch (Eig, Fam)/
 
 # ID-n62Xi3m
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -986422,7 +986538,9 @@ DA匯流排閉合 DA汇流排闭合 [D A hui4 liu2 pai2 bi4 he2] /DA-Schiene ges
 # Ver 2022-09-14T12:47:39Z BiGF00T Stat-New >neue Bedeutung, Quelle: https://www.ableton.com/zh-cn/manual/mixing/
 # 軌道 轨道 [gui3 dao4] /Gleis, Schiene, Bahn (S); gleisgebunden (Adj, Tech)/Spur, Tonspur (S, Mus)/
 # Ver 2025-12-18T08:43:08Z nikolaus Stat-New >Verbesserung
-軌道 轨道 [gui3 dao4] /Gleis, Schiene, Bahn (S, Infra)/gleisgebunden (Adj, Tech)/Spur, Tonspur (S, Mus)/
+# 軌道 轨道 [gui3 dao4] /Gleis, Schiene, Bahn (S, Infra)/gleisgebunden (Adj, Tech)/Spur, Tonspur (S, Mus)/
+# Ver 2026-12-17T16:01:55Z nikolaus Stat-New >Verbesserung
+軌道 轨道 [gui3 dao4] /Gleis, Schiene, Bahn (S, Infra)/gleisgebunden (Adj, Tech)/Spur, Tonspur (S, Mus)/Orbit, Umlaufbahn (S, Astron)/
 
 # ID-n86rE6h
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -1011505,6 +1011623,10 @@ X射線天文學 X射线天文学 [X she4 xian4 tian1 wen2 xue2] /Röntgenastron
 # Ver 2021-05-01T22:02:26Z nikolaus Stat-New >Verbesserung
 站 站 [zhan4] /Haltestelle, Bahnhof, Station (S, Infra)/stehen, stehen bleiben (V)/
 
+# ID-o23cH3Y
+# Ver 2026-12-17T15:49:31Z nikolaus Stat-New >Neu
+反三角函數 反三角函数 [fan3 san1 jiao3 han2 shu4] /Arcusfunktion, Arcusfunktionen (S, Math)/Arkusfunktion, Arkusfunktionen (S, Math)//
+
 # ID-o23cO3K
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 預測 预测 [zheng1 zhao4] /Prognose (u.E.) (S)/Voraussage (u.E.) (S)/
@@ -1021266,7 +1021388,9 @@ pH值 pH值 [p H zhi2] /pH-Wert (S, Chem)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 巴掌 巴掌 [ba1 zhang3] /Handfläche; Ohrfeige (S)/
 # Ver 2022-11-06T16:37:57Z nikolaus Stat-New >Verbesserung 
-巴掌 巴掌 [ba1 zhang3] /Handfläche, Handballer (S)/Ohrfeige (S)/
+# 巴掌 巴掌 [ba1 zhang3] /Handfläche, Handballer (S)/Ohrfeige (S)/
+# Ver 2026-12-17T21:39:57Z nikolaus Stat-New >Verbesserung
+巴掌 巴掌 [ba1 zhang3] /Handfläche, Handteller (S, Anat)/Ohrfeige (S)/
 
 # ID-o36KS0p
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
