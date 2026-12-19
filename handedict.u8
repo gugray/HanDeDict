@@ -1,7 +1,7 @@
 ﻿# HanDeDict
 # Kollaborativ entwickeltes, freies chinesisch-deutsches Wörterbuch
 # Veröffentlicht von Gábor L Ugray
-# Datenstand: 2026-12-18T02:30:01Z
+# Datenstand: 2026-12-19T02:30:01Z
 #
 # Lizenz: CC-BY-SA 3.0
 # https://creativecommons.org/licenses/by-sa/3.0/deed.de
@@ -31001,7 +31001,9 @@ BB式滾筒結構 BB式滚筒结构 [B B shi4 gun3 tong3 jie2 gou4] /Gummigummi 
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 遊戲設計 游戏设计 [you2 xi4 she4 ji4] /Gamedesign/
 # Ver 2024-01-28T09:03:19Z nikolaus Stat-New >Verbesserung 
-遊戲設計 游戏设计 [you2 xi4 she4 ji4] /Gamedesign (Spiel)/
+# 遊戲設計 游戏设计 [you2 xi4 she4 ji4] /Gamedesign (Spiel)/
+# Ver 2026-12-18T22:10:39Z nikolaus Stat-New >Verbesserung 
+遊戲設計 游戏设计 [you2 xi4 she4 ji4] /Gamedesign, Spieldesign (S, Spiel)/
 
 # ID-a42Sl4q
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -49081,6 +49083,10 @@ U盤 U盘 [U pan2] /Memory stick (S, EDV)/USB-Stick (S, EDV)/
 # Ver 2026-01-11T09:26:57Z nikolaus Stat-New >Verbesserung
 酒石酸氫銨 酒石酸氢铵 [jiu3 shi2 suan1 qing1 an3] /Ammoniumhydrogentatrat (C4H9NO6) (S, Chem)/
 
+# ID-a68kS9p
+# Ver 2026-12-18T12:15:45Z nikolaus Stat-New >Neu
+艾特肯插值公式 艾特肯插值公式 [ai4 te4 ken3 cha1 zhi2 gong1 shi4] /Aitkensche Interpolationsformel (S, Math)/
+
 # ID-a68mv7L
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 九千六百五十五 九千六百五十五 [jiu3 qian1 liu4 bai3 wu3 shi2 wu3] /9655 (neuntausendsechshundertfünfundfünfzig) (u.E.)/
@@ -60421,6 +60427,10 @@ U盤 U盘 [U pan2] /Memory stick (S, EDV)/USB-Stick (S, EDV)/
 # 妙芙 妙芙 [miao4 fu2] /Muffin (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 妙芙 妙芙 [miao4 fu2] /Muffin (S)/
+
+# ID-a84wi1K
+# Ver 2026-12-18T13:53:33Z nikolaus Stat-New >Neu
+鋁殼蜡燭 铝壳蜡烛 [lü3 ke2 la4 zhu2] /Teelicht (in einer Aluminiumhülle) (S, Tech)/
 
 # ID-a84xA2J
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -128869,7 +128879,9 @@ M16突擊步槍 M16突击步枪 [M 1 6 tu1 ji1 bu4 qiang1] /M16 Sturmgewehr (S, 
 # Ver 2017-12-02T07:28:39Z msp Stat-Verif >Ergänzungen
 # 電影 电影 [dian4 ying3] /Film; Bsp.: 電影節 电影节 -- Filmfestival; Filmfestspiele; Bsp.: 電影票 电影票 -- Kinokarte; Bsp.: 電影院 电影院 -- Kino; Bsp.: 一場電影 一场电影 -- eine Filmvorführung; Bsp.: 看電影 看电影 -- einen Film anschauen; Bsp.: 導演一部電影 导演一部电影 -- in einem Film Regie führen/
 # Ver 2020-05-16T12:42:48Z nikolaus Stat-Verif >Verbesserung 
-電影 电影 [dian4 ying3] /Film (S); Bsp.: 電影節 电影节 -- Filmfestival; Filmfestspiele; Bsp.: 電影票 电影票 -- Kinokarte; Bsp.: 電影院 电影院 -- Kino; Bsp.: 一場電影 一场电影 -- eine Filmvorführung; Bsp.: 看電影 看电影 -- einen Film anschauen; Bsp.: 導演一部電影 导演一部电影 -- in einem Film Regie führen/
+# 電影 电影 [dian4 ying3] /Film (S); Bsp.: 電影節 电影节 -- Filmfestival; Filmfestspiele; Bsp.: 電影票 电影票 -- Kinokarte; Bsp.: 電影院 电影院 -- Kino; Bsp.: 一場電影 一场电影 -- eine Filmvorführung; Bsp.: 看電影 看电影 -- einen Film anschauen; Bsp.: 導演一部電影 导演一部电影 -- in einem Film Regie führen/
+# Ver 2026-12-18T17:05:52Z nikolaus Stat-Verif >Verbesserung 
+電影 电影 [dian4 ying3] /Film, Filme (S, Film); Bsp.: 電影節 电影节 -- Filmfestival; Filmfestspiele; Bsp.: 電影票 电影票 -- Kinokarte; Bsp.: 電影院 电影院 -- Kino; Bsp.: 一場電影 一场电影 -- eine Filmvorführung; Bsp.: 看電影 看电影 -- einen Film anschauen; Bsp.: 導演一部電影 导演一部电影 -- in einem Film Regie führen/
 
 # ID-b82Sm6p
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -168562,6 +168574,10 @@ mm地面以上 mm地面以上 [m m di4 mian4 yi3 shang4] /mm Höhe über Boden (
 # Ver 2025-01-31T18:47:49Z nikolaus Stat-New >Verbesserung 
 莫比烏斯 莫比乌斯 [mo4 bi3 wu1 si1] /Möbius (Eig, Fam)/
 
+# ID-c38TY3E
+# Ver 2026-12-18T17:19:12Z nikolaus Stat-New >Neu
+訓練賽 训练赛 [xun4 lian4 sai4] /Trainingsspiel, Testspiel (S, Sport)/
+
 # ID-c38Ua1x
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 錐子 锥子 [zhui1 zi5] /Ahle (u.E.) (S)/
@@ -177715,6 +177731,10 @@ y坐標 y坐标 [y zuo4 biao1] /y-Koordinate (S, Math)/
 # ID-c51NS1v
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
 星艦奇航記之重返地球 星舰奇航记之重返地球 [xing1 jian4 qi2 hang2 ji4 zhi1 chong2 fan3 di4 qiu2] /Star Trek: Voyager (Eig)/
+
+# ID-c51Os0R
+# Ver 2026-12-18T12:21:17Z nikolaus Stat-New >Neu
+阿基米德公理 阿基米德公理 [a1 ji1 mi3 de2 gong1 li3] /Archimedisches Axiom (S, Math)/
 
 # ID-c51OV2W
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -250982,6 +251002,10 @@ X射線斷層掃描儀 X射线断层扫描仪 [X she4 xian4 duan4 ceng2 sao4 mia
 # Ver 2022-01-26T13:14:40Z nikolaus Stat-New >Wortart
 萬象 万象 [wan4 xiang4] /Vientiane (Hauptstadt von Laos) (Geo)/alle Naturerscheinungen (S)/
 
+# ID-d55ac6A
+# Ver 2026-12-18T21:34:42Z nikolaus Stat-New >Neu
+數字示例 数字示例 [shu4 zi4 shi4 li4] /Zahlenbeispiel (S, Math)/
+
 # ID-d55aO6G
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 酸橙冰淇淋 酸橙冰淇淋 [suan1 cheng2 bing1 qi2 lin2] /Limoneneis (u.E.) (S, Ess)/
@@ -266757,7 +266781,9 @@ US地產抵押危機 US地产抵押危机 [U S di4 chan3 di3 ya1 wei1 ji1] /US-H
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 故事書 故事书 [gu4 shi5 shu1] /Märchenbuch (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-故事書 故事书 [gu4 shi5 shu1] /Märchenbuch (S)/
+# 故事書 故事书 [gu4 shi5 shu1] /Märchenbuch (S)/
+# Ver 2026-12-18T14:21:37Z nikolaus Stat-New >Verbesserung
+故事書 故事书 [gu4 shi4 shu1] /Märchenbuch (S, Lit)/
 
 # ID-d77vk0u
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -335897,6 +335923,10 @@ X射線晶體學 X射线晶体学 [X she4 xian4 jing1 ti3 xue2] /Röntgenkristal
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 外來語 外来语 [wai4 lai2 yu3] /Fremdwort (S, Sprachw)/
 
+# ID-e73GI5G
+# Ver 2026-12-18T14:06:20Z nikolaus Stat-New >Neu
+調解員 调解员 [diao4 jie3 yuan2] /Streitschlichter (S)/
+
 # ID-e73GP4w
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 政府部委 政府部委 [zheng4 fu3 bu4 wei3] /Ministerien (u.E.)/
@@ -401758,7 +401788,9 @@ X光散射 X光散射 [X guang1 san4 she4] /Röntgenbeugung, Röntgenstreuung (S
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 首回合 首回合 [shou3 hui2 he2] /erste Runde (u.E.) (S, Sport)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-首回合 首回合 [shou3 hui2 he2] /erste Runde (S, Sport)/
+# 首回合 首回合 [shou3 hui2 he2] /erste Runde (S, Sport)/
+# Ver 2026-12-18T21:44:31Z nikolaus Stat-New >Verbesserung 
+首回合 首回合 [shou3 hui2 he2] /erste Runde, Hinspiel (S, Sport)/
 
 # ID-f66cd5E
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -427962,7 +427994,9 @@ ATM卡 ATM卡 [A T M ka3] /ATM Karte (S)/Bankomatkarte (Schweiz, Österr.) (S)/G
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 喜劇 喜剧 [xi3 ju4] /Comedy (u.E.) (S)/Farce (u.E.) (S)/Komödie (u.E.) (S, Lit)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-喜劇 喜剧 [xi3 ju4] /Comedy (S)/Farce (S)/Komödie (S, Lit)/
+# 喜劇 喜剧 [xi3 ju4] /Comedy (S)/Farce (S)/Komödie (S, Lit)/
+# Ver 2026-12-18T17:13:02Z nikolaus Stat-New >Verbesserung 
+喜劇 喜剧 [xi3 ju4] /Comedy (S)/Farce (S)/Komödie, Lustspiel (S, Lit)/
 
 # ID-g02Di6H
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -444630,7 +444664,9 @@ v形皮帶 V形皮带 [v xing2 pi2 dai4] /Keilriemen (S, Tech)/
 # Ver 2017-05-13T07:46:46Z msp Stat-New >新汉德词典
 # 親熱 亲热 [qin1 re4] /warmherzig; intim; innig; liebevoll/
 # Ver 2020-06-10T20:53:00Z nikolaus Stat-New >Verbesserung 
-親熱 亲热 [qin1 re4] /warmherzig; intim; innig; liebevoll (Adj)/
+# 親熱 亲热 [qin1 re4] /warmherzig; intim; innig; liebevoll (Adj)/
+# Ver 2026-12-18T17:16:48Z nikolaus Stat-New >Verbesserung 
+親熱 亲热 [qin1 re4] /warmherzig, intim, innig, liebevoll (Adj)/Liebesspiel (S)/
 
 # ID-g25Hq4m
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -451658,6 +451694,10 @@ X射線防護 X射线防护 [X she4 xian4 fang2 hu4] /Schutz vor Röntgenstrahle
 # 伊盧利薩特 伊卢利萨特 [yi1 lu2 li4 sa4 te4] /Ilulissat (Geo)/
 # Ver 2023-09-24T14:23:46Z nikolaus Stat-New >Verbesserung 
 伊盧利薩特 伊卢利萨特 [yi1 lu2 li4 sa4 te4] /Ilulissat (Stadt in Grönland) (Geo)/
+
+# ID-g35Hl4b
+# Ver 2026-12-18T14:48:03Z nikolaus Stat-New >Neu
+有聲電影 有声电影 [you3 sheng1 dian4 ying3] /Tonfilm (S, Film)/
 
 # ID-g35HA6r
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -499407,6 +499447,10 @@ UV幅射器 UV幅射器 [U V fu2 she4 qi4] /UV-Strahler (S, Tech)/
 # Ver 2023-09-09T07:54:29Z nikolaus Stat-New >Verbesserung 
 甘肅 甘肃 [gan1 su4] /Gansu (Provinz in China) (Geo)/
 
+# ID-h01Ea2E
+# Ver 2026-12-18T12:19:37Z nikolaus Stat-New >Neu
+阿基米德圓 阿基米德圆 [a1 ji1 mi3 de2 yuan2] /Archimedische Kreise (S, Math)/
+
 # ID-h01Ec8d
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 寧欺白鬚公莫欺少年窮 宁欺白须公莫欺少年穷 [ning2 qi1 bai2 xu1 gong1 mo4 qi1 shao3 nian2 qiong2] /Lieber die Alten ärgern aber nicht  die Jugend des Armuts wegen geringschätzen ( hier: Armut = Alles was sie noch nicht besitzen ) (u.E.) (Adj, Sprichw)/Nicht die Jugend gering schätzen (u.E.) (Adj, Sprichw)/Nicht die Jugend geringschätzen (u.E.) (Adj, Sprichw)/
@@ -502032,6 +502076,10 @@ UV幅射器 UV幅射器 [U V fu2 she4 qi4] /UV-Strahler (S, Tech)/
 # 太極拳 太极拳 [tai4 ji2 quan2] /Taijiquan  [ Taichi ] (u.E.) (S, Sport); Bsp.: 太極拳是中國的一種武術 太极拳是中国的一种武术 -- Taijiquan ( Taichi ) ist einer der chinesischen Wushu Arten./
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 太極拳 太极拳 [tai4 ji2 quan2] /Taijiquan (Taichi) (S, Sport); Bsp.: 太極拳是中國的一種武術 太极拳是中国的一种武术 -- Taijiquan (Taichi) ist einer der chinesischen Wushu Arten./
+
+# ID-h05jo4E
+# Ver 2026-12-18T21:49:28Z nikolaus Stat-New >Neu
+馬球比賽 马球比赛 [ma3 qiu2 bi3 sai4] /Polospiel (S, Sport)/
 
 # ID-h05jU7D
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -523762,7 +523810,9 @@ B級 B级 [B ji2] /B-Klasse (S)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
 # 後視鏡 后视镜 [hou4 shi4 jing4] /Rückspiegel (S)/
 # Ver 2021-12-15T10:32:37Z SciencePark Stat-Verif >zus. Begriffe
-後視鏡 后视镜 [hou4 shi4 jing4] /Rückspiegel, Seitenspiegel, Außenspiegel (S)/
+# 後視鏡 后视镜 [hou4 shi4 jing4] /Rückspiegel, Seitenspiegel, Außenspiegel (S)/
+# Ver 2026-12-18T21:39:53Z nikolaus Stat-Verif >Verbesserung 
+後視鏡 后视镜 [hou4 shi4 jing4] /Rückspiegel, Seitenspiegel, Außenspiegel (S, Kfz)/
 
 # ID-h36jg6S
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -524216,7 +524266,9 @@ B級 B级 [B ji2] /B-Klasse (S)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 紅燈 红灯 [hong2 deng1] /rote Ampel (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-紅燈 红灯 [hong2 deng1] /rote Ampel (S)/
+# 紅燈 红灯 [hong2 deng1] /rote Ampel (S)/
+# Ver 2026-12-18T13:50:53Z nikolaus Stat-New >Verbesserung
+紅燈 红灯 [hong2 deng1] /rote Ampel (S, Kfz)/Rotlicht (S, Tech)/
 
 # ID-h36Ss3i
 # Ver 2021-10-31T12:06:55Z nikolaus Stat-Verif 004>4000+ neue Einträge
@@ -558434,7 +558486,9 @@ SIM卡 SIM卡 [S I M ka3] /SIM-Karte (Lehnwort) (S, EDV)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 目力 目力 [mu4 li4] /Sehen (u.E.) (S)/Sehkraft (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-目力 目力 [mu4 li4] /Sehen (S)/Sehkraft (S)/
+# 目力 目力 [mu4 li4] /Sehen (S)/Sehkraft (S)/
+# Ver 2026-12-18T13:45:10Z nikolaus Stat-New >Verbesserung
+目力 目力 [mu4 li4] /Sehen (S)/Sehkraft, Augenlicht (S)/
 
 # ID-h84LE3m
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -609091,6 +609145,10 @@ X射線譜學 X射线谱学 [X she4 xian4 pu3 xue2] /Röntgenspektroskopie (S, P
 # Ver 2025-12-27T17:08:23Z nikolaus Stat-New >Verbesserung
 地殼 地壳 [di4 qiao4] /Erdrinde, Erdmantel, Erdkruste, Kruste (S, Geol)/
 
+# ID-i54Os2U
+# Ver 2026-12-18T14:26:29Z nikolaus Stat-New >Neu
+童話人物 童话人物 [tong2 hua4 ren2 wu4] /Märchenfigur, Märchengestalt (S, Lit)/
+
 # ID-i54Pu2A
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 世界七大奇觀 世界七大奇观 [shi4 jie4 qi1 da4 qi2 guan1] /die 7 Weltwunder (u.E.) (S, Sprachw)/
@@ -646849,6 +646907,10 @@ IT系統經紀師 IT系统经纪师 [I T xi4 tong3 jing1 ji4 shi1] /IT-Systemkau
 # Ver 2020-12-01T16:58:53Z nikolaus Stat-New >Verbesserung 
 凹面 凹面 [ao1 mian4] /konkav(e Oberfläche) (Adj, Math)/
 
+# ID-j08xB3M
+# Ver 2026-12-18T14:23:19Z nikolaus Stat-New >Neu
+童話片 童话片 [tong2 hua4 pian4] /Märchenfilm (S, Film)/
+
 # ID-j08yf9A
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 烏桕 乌桕 [wu1 jiu4] /Chinesischer Talgbaum (u.E.) (S, Agrar)/
@@ -673970,6 +674032,10 @@ BB式印刷機組 BB式印刷机组 [B B shi4 yin4 shua4 ji1 zu3] /Gummi-gegen�
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 導電體 导电体 [dao3 dian4 ti3] /Ableiter (S)/
 
+# ID-j45FX4q
+# Ver 2026-12-18T17:24:46Z nikolaus Stat-New >Neu
+客場比賽 客场比赛 [ke4 chang3 bi3 sai4] /Auswärtsspiel (S, Sport)/
+
 # ID-j45Gq0D
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 私營企業主 私营企业主 [si1 ying2 qi3 ye4 zhu3] /Inhaber (u.E.) (S)/
@@ -675176,7 +675242,9 @@ X光照片 X光照片 [X guang1 zhao4 pian4] /Röntgenaufnahme (S)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 噴泉 喷泉 [pen1 quan2] /Springbrunnen (u.E.) (S, Kunst)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-噴泉 喷泉 [pen1 quan2] /Springbrunnen (S, Kunst)/
+# 噴泉 喷泉 [pen1 quan2] /Springbrunnen (S, Kunst)/
+# Ver 2026-12-18T22:15:30Z nikolaus Stat-New >Verbesserung 
+噴泉 喷泉 [pen1 quan2] /Springbrunnen (S, Kunst)/Wasserspiele (s)/
 
 # ID-j47BN2W
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -711836,6 +711904,10 @@ I型印刷機組 I型印刷机组 [I xing2 yin4 shua4 ji1 zu3] /I-Druckwerk (S, 
 # ID-j98UQ4n
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
 拉丁字母 拉丁字母 [la1 ding1 zi4 mu3] /lateinisches Alphabet (S, Sprachw)/
+
+# ID-j98UV2I
+# Ver 2026-12-18T12:09:11Z nikolaus Stat-New >Neu
+亞噹斯圓 亚当斯圆 [ya4 dang1 si1 yuan2] /Adamsscher Kreis (S, Math)/
 
 # ID-j98Vl7R
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -807693,7 +807765,9 @@ DVD驅動器 DVD驱动器 [D V D qu1 dong4 qi4] /DVD-Laufwerk (S, EDV)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 遊戲 游戏 [you2 xi4] /Spiel, Vergnügen (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-遊戲 游戏 [you2 xi4] /Spiel, Vergnügen (S)/
+# 遊戲 游戏 [you2 xi4] /Spiel, Vergnügen (S)/
+# Ver 2026-12-18T22:08:03Z nikolaus Stat-New >Verbesserung 
+遊戲 游戏 [you2 xi4] /Spiel, Spiele (S)/Vergnügen (S)/
 
 # ID-l34Br5Q
 # Ver 2023-10-14T16:14:11Z nikolaus Stat-New >Neu
@@ -829787,7 +829861,9 @@ ISDN接口 ISDN接口 [I S D N e1 kou3] /ISDN-Schnittstelle, ISDN-Buchse, ISDN-A
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 逆光 逆光 [ni4 guang1] /Unterlicht (Kamera)/
 # Ver 2022-01-23T09:48:42Z nikolaus Stat-New >Wortart
-逆光 逆光 [ni4 guang1] /Unterlicht (Kamera) (S)/
+# 逆光 逆光 [ni4 guang1] /Unterlicht (Kamera) (S)/
+# Ver 2026-12-18T13:48:17Z nikolaus Stat-New >Verbesserung
+逆光 逆光 [ni4 guang1] /Unterlicht (Kamera) (S)/Gegenlicht (S, Tech)/
 
 # ID-l65jj6z
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -833018,7 +833094,9 @@ n次方根 n次方根 [n ci4 fang1 gen1] /n-te Wurzel (S, Math)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 近光燈 近光灯 [jin4 guang1 deng1] /Abblendlicht (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-近光燈 近光灯 [jin4 guang1 deng1] /Abblendlicht (S)/
+# 近光燈 近光灯 [jin4 guang1 deng1] /Abblendlicht (S)/
+# Ver 2026-12-18T13:42:28Z nikolaus Stat-New >Verbesserung
+近光燈 近光灯 [jin4 guang1 deng1] /Abblendlicht (S, Kfz)/
 
 # ID-l69Va8v
 # Ver 2021-10-31T12:06:55Z nikolaus Stat-Verif 004>4000+ neue Einträge
@@ -855186,6 +855264,10 @@ DE匯流排開啟 DE汇流排开启 [D E hui4 liu2 pai2 kai1 qi3] /DE-Schiene of
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 聚集 聚集 [ju4 ji2] /Erfassung (S)/Häufung (S)/Schar (S)/aggregieren (V)/scharen (V)/versammeln (V)/kollektiv (Adj)/
 
+# ID-m00MW9R
+# Ver 2026-12-18T21:51:49Z nikolaus Stat-New >Neu
+競猜游戲 竞猜游戏 [jing4 cai1 you2 xi4] /Tippspiel (S, Spiel)/
+
 # ID-m00MZ6V
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
 投機倒把 投机倒把 [tou2 ji1 dao3 ba3] /durch Horten von Waren und Spekulation den Warenpreis auf dem Markt zu steuern, um einen hohen Preis betrügerisch zu gewinnen (V, Wirtsch)/
@@ -859086,7 +859168,9 @@ DE匯流排開啟 DE汇流排开启 [D E hui4 liu2 pai2 kai1 qi3] /DE-Schiene of
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 局 局 [ju2] /Amt, Behörde/
 # Ver 2023-11-16T12:37:30Z nikolaus Stat-New >Wortart 
-局 局 [ju2] /Amt, Behörde (S)/
+# 局 局 [ju2] /Amt, Behörde (S)/
+# Ver 2026-12-18T22:03:21Z nikolaus Stat-New >Verbesserung 
+局 局 [ju2] /Amt, Behörde (S)/Situation, Umstände (S)/
 
 # ID-m06Eu0P
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -868678,7 +868762,9 @@ D日 D日 [D ri4] /D-Day (S, temp)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 悲劇 悲剧 [bei1 ju4] /Tragödie (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-悲劇 悲剧 [bei1 ju4] /Tragödie (S)/
+# 悲劇 悲剧 [bei1 ju4] /Tragödie (S)/
+# Ver 2026-12-18T17:30:04Z nikolaus Stat-New >Verbesserung 
+悲劇 悲剧 [bei1 ju4] /Tragödie, Trauerspiel (S, Lit)/
 
 # ID-m20Bj1x
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -871831,6 +871917,10 @@ D日 D日 [D ri4] /D-Day (S, temp)/
 # 莎拉公主 莎拉公主 [sha1 la1 gong1 zhu3] /Die kleine Prinzessin Sara (Gesch)/
 # Ver 2026-01-28T08:17:43Z nikolaus Stat-New >Verbesserung 
 莎拉公主 莎拉公主 [sha1 la1 gong1 zhu3] /Die kleine Prinzessin Sara (Manga) (Film)/
+
+# ID-m24OH1l
+# Ver 2026-12-18T21:42:28Z nikolaus Stat-New >Neu
+次回合 次回合 [ci4 hui2 he2] /Rückspiel, zweiter Durchgang (S, Sport)/
 
 # ID-m24OP0B
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -885592,6 +885682,10 @@ EP油脂 EP油脂 [E P you2 zhi1] /EP-Fett (EP extreme pressure) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 違法有罪 违法有罪 [wei2 fa3 you3 zui4] /Strafbarkeit (S)/
 
+# ID-m45gC1H
+# Ver 2026-12-18T14:11:08Z nikolaus Stat-New >Neu
+光刻機 光刻机 [guang1 ke4 ji1] /Wafer-Belichter, Belichter (S, Tech) /
+
 # ID-m45gV4C
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 疏解 疏解 [shu1 jie3] /vermitteln (u.E.) (V)/
@@ -897149,6 +897243,10 @@ CCD電荷耦合器件照相機 CCD电荷耦合器件照相机 [C C D dian4 he2 o
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 八千五百十二 八千五百十二 [ba1 qian1 wu3 bai3 shi2 er4] /8512 (achttausendfünfhundertzwölf)/
 
+# ID-m61NW7M
+# Ver 2026-12-18T21:57:23Z nikolaus Stat-New >Neu
+迷局 迷局 [mi2 ju2] /Verwirrspiel, verwirrende Situation (S)/
+
 # ID-m61Oc5D
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 零售店 零售店 [ling2 shou4 dian4] /Einzelhandelsgeschäft (u.E.) (S)/Warenhandlung (u.E.) (S)/
@@ -899452,7 +899550,9 @@ CCD電荷耦合器件照相機 CCD电荷耦合器件照相机 [C C D dian4 he2 o
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 視力 视力 [shi4 li4] /Sehkraft, Sehvermögen, Sehschärfe (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-視力 视力 [shi4 li4] /Sehkraft, Sehvermögen, Sehschärfe (S)/
+# 視力 视力 [shi4 li4] /Sehkraft, Sehvermögen, Sehschärfe (S)/
+# Ver 2026-12-18T13:45:46Z nikolaus Stat-New >Verbesserung
+視力 视力 [shi4 li4] /Sehkraft, Sehvermögen, Augenlicht (S)/Sehschärfe (S)/
 
 # ID-m64Xx5O
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
@@ -923443,7 +923543,9 @@ Java遠程方法調用 Java远程方法调用 [J a v a yuan3 cheng2 fang1 fa3 di
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 悲慘事件 悲惨事件 [bei1 can3 shi4 jian4] /Tragödie (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-悲慘事件 悲惨事件 [bei1 can3 shi4 jian4] /Tragödie (S)/
+# 悲慘事件 悲惨事件 [bei1 can3 shi4 jian4] /Tragödie (S)/
+# Ver 2026-12-18T17:32:01Z nikolaus Stat-New >Verbesserung 
+悲慘事件 悲惨事件 [bei1 can3 shi4 jian4] /Tragödie, tragisches Ereignis (S)/
 
 # ID-m98EK4i
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -947287,6 +947389,10 @@ CD播放機 CD播放机 [C D bo1 fang4 ji1] /CD-Player (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 燒鴨 燒鴨 [shao1 ya1] /gegrillte Ente (S, Ess)/Grillente (S, Ess)/
 
+# ID-n32rf3m
+# Ver 2026-12-18T17:22:24Z nikolaus Stat-New >Neu
+資格賽 资格赛 [zi1 ge2 sai4] /Qualifikationsspiel (S)/
+
 # ID-n32rg1V
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 雙贏效果 双赢效果 [shuang1 ying2 xiao4 guo3] /Win-win-Situation (u.E.) (S)/
@@ -965722,7 +965828,9 @@ delta變種病毒 delta变种病毒 [bian4 zhong3 bing4 du2] /Delta Variante (B.
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 隊友 队友 [dui4 you3] /Arbeitskollege (S)/
 # Ver 2026-12-17T21:25:52Z nikolaus Stat-New >Verbesserung
-隊友 队友 [dui4 you3] /Arbeitskollege, Teamkollege, Mitspieler  (S)/
+# 隊友 队友 [dui4 you3] /Arbeitskollege, Teamkollege, Mitspieler  (S)/
+# Ver 2026-12-18T07:44:19Z nikolaus Stat-New >Space
+隊友 队友 [dui4 you3] /Arbeitskollege, Teamkollege, Mitspieler (S)/
 
 # ID-n57rO2h
 # Ver 2023-10-02T14:44:39Z nikolaus Stat-New >Neu
@@ -999656,7 +999764,9 @@ IT系統電子工 IT系统电子工 [I T xi4 tong3 dian4 zi3 gong1] /IT-Systemel
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 局部麻醉 局部麻醉 [ju2 bu4 ma2 zui4] /Lokalanästhesie (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-局部麻醉 局部麻醉 [ju2 bu4 ma2 zui4] /Lokalanästhesie (S)/
+# 局部麻醉 局部麻醉 [ju2 bu4 ma2 zui4] /Lokalanästhesie (S)/
+# Ver 2026-12-18T21:59:02Z nikolaus Stat-New >Verbesserung 
+局部麻醉 局部麻醉 [ju2 bu4 ma2 zui4] /Lokalanästhesie (S, Med)/
 
 # ID-o05Ir8q
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -1033493,7 +1033603,9 @@ T恤 T恤 [T xu4] /T-Shirt (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 動畫片 动画片 [dong4 hua4 pian1] /Zeichentrickfilm, Animationsfilm/
 # Ver 2023-11-11T08:37:20Z nikolaus Stat-New >Verbesserung 
-動畫片 动画片 [dong4 hua4 pian1] /Zeichentrickfilm, Animationsfilm (S, Kunst)/
+# 動畫片 动画片 [dong4 hua4 pian1] /Zeichentrickfilm, Animationsfilm (S, Kunst)/
+# Ver 2026-12-18T14:45:02Z nikolaus Stat-New >Verbesserung 
+動畫片 动画片 [dong4 hua4 pian1] /Zeichentrickfilm, Trickfim, Animationsfilm (S, Kunst)/
 
 # ID-o53oA1F
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
