@@ -1,7 +1,7 @@
 ﻿# HanDeDict
 # Kollaborativ entwickeltes, freies chinesisch-deutsches Wörterbuch
 # Veröffentlicht von Gábor L Ugray
-# Datenstand: 2026-12-19T02:30:01Z
+# Datenstand: 2026-12-20T02:30:01Z
 #
 # Lizenz: CC-BY-SA 3.0
 # https://creativecommons.org/licenses/by-sa/3.0/deed.de
@@ -252642,6 +252642,10 @@ X射線斷層掃描儀 X射线断层扫描仪 [X she4 xian4 duan4 ceng2 sao4 mia
 # ID-d57kl4r
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
 重婚者 重婚者 [chong2 hun1 zhe3] /Bigamist (S)/
+
+# ID-d57ku6S
+# Ver 2026-12-19T13:25:10Z nikolaus Stat-New >Neu
+二進製字段 二进制字段 [er4 jin4 zhi4 zi4 duan4] /Binärfeld (S, EDV)/
 
 # ID-d57kz1p
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -675244,7 +675248,9 @@ X光照片 X光照片 [X guang1 zhao4 pian4] /Röntgenaufnahme (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 噴泉 喷泉 [pen1 quan2] /Springbrunnen (S, Kunst)/
 # Ver 2026-12-18T22:15:30Z nikolaus Stat-New >Verbesserung 
-噴泉 喷泉 [pen1 quan2] /Springbrunnen (S, Kunst)/Wasserspiele (s)/
+# 噴泉 喷泉 [pen1 quan2] /Springbrunnen (S, Kunst)/Wasserspiele (s)/
+# Ver 2026-12-19T07:23:11Z nikolaus Stat-New >Verbesserung
+噴泉 喷泉 [pen1 quan2] /Springbrunnen (S, Kunst)/Wasserspiele (S)/
 
 # ID-j47BN2W
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -730867,6 +730873,10 @@ Ct掃描儀 Ct扫描仪 [C t sao4 miao2 yi2] /Computertomograf, CT, CT-Scanner (
 # 競選成就 竞选成就 [jing4 xuan3 cheng2 jiu4] /Wahlerfolg (u.E.) (S, Pol)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 競選成就 竞选成就 [jing4 xuan3 cheng2 jiu4] /Wahlerfolg (S, Pol)/
+
+# ID-k25jd2e
+# Ver 2026-12-19T13:22:48Z nikolaus Stat-New >Neu
+文字方塊 文字方块 [wen2 zi4 fang1 kuai4] /Textbox, Textfeld (S, EDV)/
 
 # ID-k25jv8v
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -1033605,7 +1033615,9 @@ T恤 T恤 [T xu4] /T-Shirt (S)/
 # Ver 2023-11-11T08:37:20Z nikolaus Stat-New >Verbesserung 
 # 動畫片 动画片 [dong4 hua4 pian1] /Zeichentrickfilm, Animationsfilm (S, Kunst)/
 # Ver 2026-12-18T14:45:02Z nikolaus Stat-New >Verbesserung 
-動畫片 动画片 [dong4 hua4 pian1] /Zeichentrickfilm, Trickfim, Animationsfilm (S, Kunst)/
+# 動畫片 动画片 [dong4 hua4 pian1] /Zeichentrickfilm, Trickfim, Animationsfilm (S, Kunst)/
+# Ver 2026-12-19T07:15:50Z nikolaus Stat-New >Fehler
+動畫片 动画片 [dong4 hua4 pian1] /Zeichentrickfilm, Trickfilm, Animationsfilm (S, Kunst)/
 
 # ID-o53oA1F
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
