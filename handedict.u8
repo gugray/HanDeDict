@@ -1,7 +1,7 @@
 ﻿# HanDeDict
 # Kollaborativ entwickeltes, freies chinesisch-deutsches Wörterbuch
 # Veröffentlicht von Gábor L Ugray
-# Datenstand: 2026-12-20T02:30:01Z
+# Datenstand: 2026-12-21T02:30:01Z
 #
 # Lizenz: CC-BY-SA 3.0
 # https://creativecommons.org/licenses/by-sa/3.0/deed.de
@@ -19801,7 +19801,9 @@ PC機 PC机 [P C ji1] /PC (S)/
 # Ver 2019-12-01T14:49:57Z nikolaus Stat-New >Verbesserung
 # 大於 大于 [da4 yu2] /größer als (>) (Math)/(English: (idiom) used between nouns to indicate relative size or importance, A is greater than B)//
 # Ver 2022-04-07T11:28:00Z nikolaus Stat-New >Verbesserung 
-大於 大于 [da4 yu2] /Größer als (>) (S, Math)/(A > B: A ist größer als B)/
+# 大於 大于 [da4 yu2] /Größer als (>) (S, Math)/(A > B: A ist größer als B)/
+# Ver 2026-12-20T21:17:51Z nikolaus Stat-New >Verbesserung
+大於 大于 [da4 yu2] /größer als (>) (S, Math)/(A > B: A ist größer als B)/
 
 # ID-a27nQ5T
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -113678,6 +113680,10 @@ IP電話 IP电话 [I P dian4 hua4] /IP-Telefonie (Internet-Protokoll-Telefonie),
 # 阿斯頓大學 阿斯顿大学 [a1 si1 dun4 da4 xue2] /Universität Aston/
 # Ver 2023-11-08T21:16:36Z nikolaus Stat-New >Verbesserung 
 阿斯頓大學 阿斯顿大学 [a1 si1 dun4 da4 xue2] /Universität Aston (Edu)/
+
+# ID-b61aB2E
+# Ver 2026-12-20T20:15:28Z nikolaus Stat-New >Neu
+閉包算子 闭包算子 [bi4 bao1 suan4 zi3] /Hüllenoperator (S, Math)/
 
 # ID-b61aB2G
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -249120,7 +249126,9 @@ X射線斷層掃描儀 X射线断层扫描仪 [X she4 xian4 duan4 ceng2 sao4 mia
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
 # 無理數 无理数 [wu2 li3 shu4] /irrationale Zahl (S)/
 # Ver 2020-02-02T15:26:33Z nikolaus Stat-Verif >Verbesserung
-無理數 无理数 [wu2 li3 shu4] /irrationale Zahl (S, Math)/
+# 無理數 无理数 [wu2 li3 shu4] /irrationale Zahl (S, Math)/
+# Ver 2026-12-20T21:29:04Z nikolaus Stat-Verif >Verbesserung
+無理數 无理数 [wu2 li3 shu4] /irrationale Zahl (S, Math)/Menge der irrationalen Zahlen (Symbol I) (S, Math)/
 
 # ID-d52DQ8i
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -252573,7 +252581,9 @@ X射線斷層掃描儀 X射线断层扫描仪 [X she4 xian4 duan4 ceng2 sao4 mia
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 捕人陷阱 捕人陷阱 [bu3 ren2 xian4 jing3] /Fussangel (S)/
 # Ver 2021-03-28T08:39:26Z nikolaus Stat-New >Verbesserung
-捕人陷阱 捕人陷阱 [bu3 ren2 xian4 jing3] /Fußangel (S)/
+# 捕人陷阱 捕人陷阱 [bu3 ren2 xian4 jing3] /Fußangel (S)/
+# Ver 2026-12-20T07:37:55Z nikolaus Stat-New >Verbesserung
+捕人陷阱 捕人陷阱 [bu3 ren2 xian4 jing3] /Fußangel (S)/Menschenfalle, Grubenfalle (S)/
 
 # ID-d57hd0O
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -252623,7 +252633,9 @@ X射線斷層掃描儀 X射线断层扫描仪 [X she4 xian4 duan4 ceng2 sao4 mia
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 羅蘭德科赫 罗兰德科赫 [luo2 lan2 de2 ke1 he4] /Roland Koch (u.E.) (Eig, Pers, 1958 - )/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-羅蘭德科赫 罗兰德科赫 [luo2 lan2 de2 ke1 he4] /Roland Koch (Eig, Pers, 1958 -)/
+# 羅蘭德科赫 罗兰德科赫 [luo2 lan2 de2 ke1 he4] /Roland Koch (Eig, Pers, 1958 -)/
+# Ver 2026-12-20T07:34:38Z nikolaus Stat-New >Verbesserung
+羅蘭德科赫 罗兰德科赫 [luo2 lan2 de2 ke1 he4] /Roland Koch (dt. Politiker) (Eig, Pers, 1958-)/
 
 # ID-d57jO6J
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -259321,7 +259333,9 @@ US地產抵押危機 US地产抵押危机 [U S di4 chan3 di3 ya1 wei1 ji1] /US-H
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 孛 孛 [bo4] /Komet (S)/
 # Ver 2021-10-13T22:57:43Z nikolaus Stat-New >Verbesserung 
-孛 孛 [bo4] /Komet (S, Astron)/
+# 孛 孛 [bo4] /Komet (S, Astron)/
+# Ver 2026-12-20T11:35:17Z nikolaus Stat-New >Löschen
+孛 孛 [bo4] /*** löschen (X)/
 
 # ID-d66VG3B
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -261311,7 +261325,9 @@ US地產抵押危機 US地产抵押危机 [U S di4 chan3 di3 ya1 wei1 ji1] /US-H
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 欃槍 欃枪 [chan1 qiang1] /Komet (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-欃槍 欃枪 [chan1 qiang1] /Komet (S)/
+# 欃槍 欃枪 [chan1 qiang1] /Komet (S)/
+# Ver 2026-12-20T11:43:31Z nikolaus Stat-New >Verbesserung 
+欃槍 欃枪 [chan2 qiang1] /Komet (S, Astron)/
 
 # ID-d69AY9A
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -305852,6 +305868,10 @@ GOOGLE的容量為1G的郵箱 GOOGLE的容量为1G的邮箱 [G O O G L E de5 ron
 # 5月17日 5月17日 [5 yue4 1 7 ri4] /17. Mai/
 # Ver 2023-11-14T16:24:23Z nikolaus Stat-Verif >Wortart 
 5月17日 5月17日 [5 yue4 1 7 ri4] /17. Mai (temp)/
+
+# ID-e31yu6S
+# Ver 2026-12-20T11:22:11Z nikolaus Stat-New >Neu
+係外衛星 系外卫星 [xi4 wai4 wei4 xing1] /extrasolarer Mond, Exomond (S, Astron)/
 
 # ID-e31yy5E
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -550758,7 +550778,9 @@ DE匯流排拉緊 DE汇流排拉紧 [D E hui4 liu2 pai2 la1 jin3] /DE-Schiene ge
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 孛 孛 [bei4] /Komet (u.E.) (S)/Bei (u.E.) (Eig, Fam)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-孛 孛 [bei4] /Komet (S)/Bei (Eig, Fam)/
+# 孛 孛 [bei4] /Komet (S)/Bei (Eig, Fam)/
+# Ver 2026-12-20T11:35:40Z nikolaus Stat-New >Verbesserung 
+孛 孛 [bei4] /Komet (S, Astron)/Bei (Eig, Fam)/
 
 # ID-h73VL7w
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -613763,7 +613785,9 @@ ccd電荷耦合器件照相機 CCD电荷耦合器件照相机 [c c d dian4 he2 o
 # Ver 2024-08-05T21:12:36Z eingu Stat-New >值
 # 等值 等值 [deng3 zhi2] /Gleichwertigkeit, Äquivalent (S)/gegenwertigen (Adj)/
 # Ver 2026-11-29T21:51:02Z nikolaus Stat-New >Verbesserung
-等值 等值 [deng3 zhi2] /Gleichwertigkeit, Äquivalent (S, Math)/gleichwertigen, äquivalent (Adj, Math)/
+# 等值 等值 [deng3 zhi2] /Gleichwertigkeit, Äquivalent (S, Math)/gleichwertigen, äquivalent (Adj, Math)/
+# Ver 2026-12-20T20:09:06Z nikolaus Stat-New >Verbesserung
+等值 等值 [deng3 zhi2] /Gleichwertigkeit, Äquivalent (S, Math)/gleichwertig, äquivalent (Adj, Math)/
 
 # ID-i61Cg1N
 # Ver 2023-01-01T19:07:52Z nikolaus Stat-New >Neu
@@ -679896,7 +679920,9 @@ X光照片 X光照片 [X guang1 zhao4 pian4] /Röntgenaufnahme (S)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 見解 见解 [jian4 jie3] /Meinung, Anschauung, Überzeugung (u.E.) (S, Phys)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-見解 见解 [jian4 jie3] /Meinung, Anschauung, Überzeugung (S, Phys)/
+# 見解 见解 [jian4 jie3] /Meinung, Anschauung, Überzeugung (S, Phys)/
+# Ver 2026-12-20T08:05:46Z nikolaus Stat-New >Verbesserung
+見解 见解 [jian4 jie3] /Meinung, Anschauung, Überzeugung (S, Philos)/
 
 # ID-j53SF0s
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -750882,7 +750908,9 @@ ANSI標準代號 ANSI标准代号 [A N S I biao1 zhun3 dai4 hao4] /ANSI-Code (S,
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 彗 彗 [hui4] /Komet (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-彗 彗 [hui4] /Komet (S)/
+# 彗 彗 [hui4] /Komet (S)/
+# Ver 2026-12-20T11:39:29Z nikolaus Stat-New >Verbesserung 
+彗 彗 [hui4] /Besen (S)/Komet (S, Astron)/
 
 # ID-k54wn8M
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -831977,7 +832005,9 @@ n次方根 n次方根 [n ci4 fang1 gen1] /n-te Wurzel (S, Math)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 哈雷彗星 哈雷彗星 [ha1 lei2 hui4 xing1] /Halleyscher Komet (u.E.) (Eig, Astron)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-哈雷彗星 哈雷彗星 [ha1 lei2 hui4 xing1] /Halleyscher Komet (Eig, Astron)/
+# 哈雷彗星 哈雷彗星 [ha1 lei2 hui4 xing1] /Halleyscher Komet (Eig, Astron)/
+# Ver 2026-12-20T11:32:28Z nikolaus Stat-New >Verbesserung 
+哈雷彗星 哈雷彗星 [ha1 lei2 hui4 xing1] /Halleyscher Komet (S, Astron)/
 
 # ID-l68sm7O
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -851144,7 +851174,9 @@ DE匯流排開啟 DE汇流排开启 [D E hui4 liu2 pai2 kai1 qi3] /DE-Schiene of
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 封閉性 封闭性 [feng1 bi4 xing4] /Hüllenoperator (u.E.) (S, Math)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-封閉性 封闭性 [feng1 bi4 xing4] /Hüllenoperator (S, Math)/
+# 封閉性 封闭性 [feng1 bi4 xing4] /Hüllenoperator (S, Math)/
+# Ver 2026-12-20T20:16:57Z nikolaus Stat-New >Verbesserung
+封閉性 封闭性 [feng1 bi4 xing4] /Abgeschlossenheit (S, Math)/Exklusivität, Abschottung (S)/
 
 # ID-l95cb3R
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
@@ -1038675,7 +1038707,9 @@ DM單 DM单 [D M dan1] /Broschüre (S)/Flyer (S)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 恩克彗星 恩克彗星 [en1 ke4 hui4 xing1] /Enckescher Komet (u.E.) (Eig, Astron)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-恩克彗星 恩克彗星 [en1 ke4 hui4 xing1] /Enckescher Komet (Eig, Astron)/
+# 恩克彗星 恩克彗星 [en1 ke4 hui4 xing1] /Enckescher Komet (Eig, Astron)/
+# Ver 2026-12-20T11:45:08Z nikolaus Stat-New >Verbesserung 
+恩克彗星 恩克彗星 [en1 ke4 hui4 xing1] /Enckescher Komet (S, Astron)/
 
 # ID-o60sD8r
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
