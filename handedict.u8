@@ -1,7 +1,7 @@
 ﻿# HanDeDict
 # Kollaborativ entwickeltes, freies chinesisch-deutsches Wörterbuch
 # Veröffentlicht von Gábor L Ugray
-# Datenstand: 2026-12-21T02:30:01Z
+# Datenstand: 2026-12-22T02:30:01Z
 #
 # Lizenz: CC-BY-SA 3.0
 # https://creativecommons.org/licenses/by-sa/3.0/deed.de
@@ -179200,6 +179200,10 @@ y坐標 y坐标 [y zuo4 biao1] /y-Koordinate (S, Math)/
 # Ver 2021-10-31T12:06:55Z nikolaus Stat-Verif 004>4000+ neue Einträge
 賾 赜 [ze2] /geheimnisvoll, rätselhaft (Adj)/
 
+# ID-c53Wg2u
+# Ver 2026-12-21T17:49:47Z nikolaus Stat-New >Neu
+母野豬 母野猪 [mu3 ye3 zhu1] /Bache, weibliches Wildschwein (S, Zool)/
+
 # ID-c53Wg3n
 # Ver 2026-03-05T21:56:31Z nikolaus Stat-New >Neu
 盟約義務 盟约义务 [meng2 yue1 yi4 wu4] /Bündnisfall, Verpflichtung aus einem Bündnisvertrag (S, Pol)/
@@ -253761,7 +253765,9 @@ X射線斷層掃描儀 X射线断层扫描仪 [X she4 xian4 duan4 ceng2 sao4 mia
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 直接網點分色片 直接网点分色片 [zhi2 jie1 wang3 dian3 fen1 se4 pian4] /Direktrasterauszug/
 # Ver 2022-03-29T10:14:40Z nikolaus Stat-New >Wortart
-直接網點分色片 直接网点分色片 [zhi2 jie1 wang3 dian3 fen1 se4 pian4] /Direktrasterauszug (S)/
+# 直接網點分色片 直接网点分色片 [zhi2 jie1 wang3 dian3 fen1 se4 pian4] /Direktrasterauszug (S)/
+# Ver 2026-12-21T11:52:29Z nikolaus Stat-New >Verbesserung
+直接網點分色片 直接网点分色片 [zhi2 jie1 wang3 dian3 fen1 se4 pian4] /Direktrasterauszug (S, Druckw)/
 
 # ID-d58Ms0U
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -415015,7 +415021,9 @@ Ct機 Ct机 [C t ji1] /Computertomograph, CT (S, Med, Tech)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 山澗 山涧 [shan1 jian4] /Gebirgsbach , Bergbach (S)/
 # Ver 2022-10-31T20:15:08Z BiGF00T Stat-New >Kein Leerzeichen vor Komma.
-山澗 山涧 [shan1 jian4] /Gebirgsbach, Bergbach (S)/
+# 山澗 山涧 [shan1 jian4] /Gebirgsbach, Bergbach (S)/
+# Ver 2026-12-21T17:34:18Z nikolaus Stat-New >Verbesserung 
+山澗 山涧 [shan1 jian4] /Gebirgsbach, Bergbach (S, Geo)/
 
 # ID-f84Jq9Q
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -450330,7 +450338,9 @@ X射線防護 X射线防护 [X she4 xian4 fang2 hu4] /Schutz vor Röntgenstrahle
 
 # ID-g33NM8u
 # Ver 2020-09-01T15:47:57Z nikolaus Stat-Verif 003>Fehlende HSK6 Vokabeln
-當心 当心 [dang4 xin1] /aufpassen, vorsichtig sein (V)/
+# 當心 当心 [dang4 xin1] /aufpassen, vorsichtig sein (V)/
+# Ver 2026-12-21T17:54:20Z nikolaus Stat-Verif >Verbesserung 
+當心 当心 [dang4 xin1] /aufpassen, vorsichtig sein (V)/Obacht (S)/
 
 # ID-g33NQ1B
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -582822,7 +582832,9 @@ N乙酰神經氨酸 N乙酰神经氨酸 [N yi3 xian1 shen2 jing1 an1 suan1] /N-A
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 澗 涧 [jian4] /Bergbach (S)/Zahlwort für 10^36/
 # Ver 2020-02-02T12:47:41Z nikolaus Stat-New >Verbesserung
-澗 涧 [jian4] /Bergbach (S)/eine Sextillion (10^36) (Num)/
+# 澗 涧 [jian4] /Bergbach (S)/eine Sextillion (10^36) (Num)/
+# Ver 2026-12-21T17:35:20Z nikolaus Stat-New >Verbesserung 
+澗 涧 [jian4] /Bergbach, Gebirgsbach (S, Geo)/eine Sextillion (10^36) (Num)/
 
 # ID-i18Qj5d
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -586729,7 +586741,9 @@ N乙酰神經氨酸 N乙酰神经氨酸 [N yi3 xian1 shen2 jing1 an1 suan1] /N-A
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 注意 注意 [zhu4 yi4] /Achtung, Anmerkung. achten, beachten, aufpassen, Aufmerksamkeit schenken (S)/
 # Ver 2021-01-24T09:23:27Z nikolaus Stat-New >Verbesserung
-注意 注意 [zhu4 yi4] /Achtung, Anmerkung (S)/achten, beachten, aufpassen, Aufmerksamkeit schenken (V)/
+# 注意 注意 [zhu4 yi4] /Achtung, Anmerkung (S)/achten, beachten, aufpassen, Aufmerksamkeit schenken (V)/
+# Ver 2026-12-21T17:56:52Z nikolaus Stat-New >Verbesserung 
+注意 注意 [zhu4 yi4] /Achtung, Obacht (S)/Anmerkung (S)/achten, beachten, aufpassen, Aufmerksamkeit schenken (V)/
 
 # ID-i24mo9m
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -753520,7 +753534,9 @@ ANSI標準代號 ANSI标准代号 [A N S I biao1 zhun3 dai4 hao4] /ANSI-Code (S,
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 全能 全能 [quan2 neng2] /allmächtig (u.E.) (Adj)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-全能 全能 [quan2 neng2] /allmächtig (Adj)/
+# 全能 全能 [quan2 neng2] /allmächtig (Adj)/
+# Ver 2026-12-21T17:59:24Z nikolaus Stat-New >Verbesserung 
+全能 全能 [quan2 neng2] /allmächtig (Adj)/Allmacht (S)/
 
 # ID-k58pR7u
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -892872,7 +892888,9 @@ LG集團 LG集团 [L G ji2 tuan2] /L.G. Mart Co. Ltd. (Org, Wirtsch)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 山洪 山洪 [shan1 hong2] /reißender Strom (Geol)/Sturzflut (S)/
 # Ver 2022-03-25T19:43:49Z nikolaus Stat-New >Verbesserung 
-山洪 山洪 [shan1 hong2] /reißender Strom (S, Geol)/Sturzflut (S)/
+# 山洪 山洪 [shan1 hong2] /reißender Strom (S, Geol)/Sturzflut (S)/
+# Ver 2026-12-21T17:38:08Z nikolaus Stat-New >Verbesserung 
+山洪 山洪 [shan1 hong2] /reißender Strom (S, Geol)/Sturzflut (S)/Sturzbach, Wildbach (S)/
 
 # ID-m55lV1t
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -1073948,6 +1073966,10 @@ B超檢查 B超检查 [B chao1 jian3 cha2] /Ultraschall-Untersuchung (S, Med)/
 # 細菌冶金法 细菌冶金法 [xi1 jun1 ye3 jin1 fa3] /bakterielle Laugung (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 細菌冶金法 细菌冶金法 [xi1 jun1 ye3 jin1 fa3] /bakterielle Laugung (S)/
+
+# ID-p10xR9z
+# Ver 2026-12-21T17:43:59Z nikolaus Stat-New >Neu
+冰川溪流 冰川溪流 [bing1 chuan1 xi1 liu2] /Gletscherbach (S, Geo)/
 
 # ID-p10xY5B
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
