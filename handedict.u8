@@ -1,7 +1,7 @@
 ﻿# HanDeDict
 # Kollaborativ entwickeltes, freies chinesisch-deutsches Wörterbuch
 # Veröffentlicht von Gábor L Ugray
-# Datenstand: 2026-12-22T02:30:01Z
+# Datenstand: 2026-12-23T02:30:01Z
 #
 # Lizenz: CC-BY-SA 3.0
 # https://creativecommons.org/licenses/by-sa/3.0/deed.de
@@ -50330,6 +50330,10 @@ U盤 U盘 [U pan2] /Memory stick (S, EDV)/USB-Stick (S, EDV)/
 # 貝氏體 贝氏体 [bei4 shi4 ti3] /Bainit (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 貝氏體 贝氏体 [bei4 shi4 ti3] /Bainit (S)/
+
+# ID-a70gk4B
+# Ver 2026-12-22T21:26:42Z nikolaus Stat-New >Neu
+水母柱樹 水母柱树 [shui3 mu3 zhu4 shu4] /Quallenbaum (lat: Medusagyne oppositifolia) (S, Bot)/
 
 # ID-a70hi5e
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -223325,7 +223329,9 @@ CCI計算機控制油墨裝置 CCI计算机控制油墨装置 [C C I ji4 suan4 j
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 奴隸 奴隶 [nu2 li4] /Diener, Sklave (u.E.) (S)/Habe (u.E.) (S)/Kuli (u.E.) (S)/Leibeigene (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-奴隸 奴隶 [nu2 li4] /Diener, Sklave (S)/Habe (S)/Kuli (S)/Leibeigene (S)/
+# 奴隸 奴隶 [nu2 li4] /Diener, Sklave (S)/Habe (S)/Kuli (S)/Leibeigene (S)/
+# Ver 2026-12-22T21:12:23Z nikolaus Stat-New >Verbesserung 
+奴隸 奴隶 [nu2 li4] /Diener, Sklave, Sklavin (S, Gesch)/Habe (S)/Kuli (S)/Leibeigene (S, Gesch)/
 
 # ID-d15XY6v
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -392550,6 +392556,10 @@ V形皮帶傳動 V形皮带传动 [V xing2 pi2 dai4 chuan2 dong4] /Keilriemenant
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 三峽鎮 三峡镇 [san1 xia2 zhen4] /Sanhsia (Ort in Taiwan) (Eig, Geo)/
 
+# ID-f53rK4t
+# Ver 2026-12-22T17:11:21Z nikolaus Stat-New >Neu
+撥碼開關 拨码开关 [bo1 ma3 kai1 guan1] /DIP-Schalter (S, Tech)/
+
 # ID-f53rW2b
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 五千七百六十 五千七百六十 [wu3 qian1 qi1 bai3 liu4 shi2] /5760 (fünftausendsiebenhundertsechzig) (u.E.)/
@@ -473796,6 +473806,10 @@ DNA分析 DNA分析 [D N A fen1 xi1] /DNA-Analyse (S, Med)/
 # Ver 2026-03-28T07:39:27Z nikolaus Stat-New >Neu
 環戊二烯 环戊二烯 [huan2 wu4 er4 xi1] /Cyclopentadien (S, Chem)/
 
+# ID-g65RU6I
+# Ver 2026-12-22T21:09:02Z nikolaus Stat-New >Neu
+奴隸商隊 奴隶商队 [nu2 li4 shang1 dui4] /Sklawenkarawane (S, Gesch)/
+
 # ID-g65Si7F
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 商業文件書信 商业文件书信 [shang1 ye4 wen2 jian4 shu1 xin4] /kaufmännischer Schriftverkehr (u.E.) (S)/
@@ -499069,6 +499083,10 @@ UV幅射器 UV幅射器 [U V fu2 she4 qi4] /UV-Strahler (S, Tech)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 浮動利率債券 浮动利率债券 [fu2 dong4 li4 lü4 zhai4 quan4] /FRN (S)/Variabel verzinsliche Anleihe (S)/
 
+# ID-h00Yh3e
+# Ver 2026-12-22T21:38:37Z nikolaus Stat-New >Neu
+黑鳳頭鸚鵡 黑凤头鹦鹉 [hei1 feng4 tou2 ying1 wu3] /Rabenkakadu (lat: Calyptorhynchus) (S, Zool)/
+
 # ID-h00Yq9Q
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 氣墊滾筒 气垫滚筒 [qi4 dian4 gun3 tong3] /Luftkissentrommel (u.E.) (S)/
@@ -517400,7 +517418,9 @@ B級 B级 [B ji2] /B-Klasse (S)/
 
 # ID-h27dQ2T
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
-皮公尺 皮公尺 [pi2 gong1 chi3] /Pikometer (pm, eine Längeneinheit) (S, Phys)/
+# 皮公尺 皮公尺 [pi2 gong1 chi3] /Pikometer (pm, eine Längeneinheit) (S, Phys)/
+# Ver 2026-12-22T15:39:16Z nikolaus Stat-Verif >Verbesserung 
+皮公尺 皮公尺 [pi2 gong1 chi3] /Picometer, Pikometer (Symbol pm, eine Längeneinheit) (S, Phys)/
 
 # ID-h27dX1o
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -588543,7 +588563,9 @@ z截距 z截距 [z jie2 ju4] /z-Achsenabschnitt (S, Math)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 小嘴烏鴉 小嘴乌鸦 [xiao3 zui3 wu1 ya1] /Aaskrähe (S)/
 # Ver 2020-02-24T13:37:10Z nikolaus Stat-New >Verbesserung
-小嘴烏鴉 小嘴乌鸦 [xiao3 zui3 wu1 ya1] /Aaskrähe (S, Zool)/
+# 小嘴烏鴉 小嘴乌鸦 [xiao3 zui3 wu1 ya1] /Aaskrähe (S, Zool)/
+# Ver 2026-12-22T21:35:31Z nikolaus Stat-New >Verbesserung 
+小嘴烏鴉 小嘴乌鸦 [xiao3 zui3 wu1 ya1] /Aaskrähe, Rabenkrähe (lat: Corvus corone corone) (S, Zool)/
 
 # ID-i26TS5Y
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -604923,6 +604945,10 @@ X射線譜學 X射线谱学 [X she4 xian4 pu3 xue2] /Röntgenspektroskopie (S, P
 # 哭 哭 [ku1] /Weinen (Psych)/weinen, heulen (V)/
 # Ver 2020-07-15T20:41:19Z nikolaus Stat-New >Verbesserung 
 哭 哭 [ku1] /Weinen (S, Psych)/weinen, heulen (V)/
+
+# ID-i49nd4y
+# Ver 2026-12-22T21:15:45Z nikolaus Stat-New >Neu
+奴隸船 奴隶船 [nu2 li4 chuan2] /Sklavenschiff, Sklavenboot (S, Naut)/
 
 # ID-i49no0V
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -701362,7 +701388,9 @@ A片 A片 [A pian4] /Pornofilm, Film für Erwachsene (A=Adults) (S, Film)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 微量 微量 [wei2 liang4] /Spuren-, Mikro-, Fein- (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-微量 微量 [wei2 liang4] /Spuren-, Mikro-, Fein- (S)/
+# 微量 微量 [wei2 liang4] /Spuren-, Mikro-, Fein- (S)/
+# Ver 2026-12-22T15:34:53Z nikolaus Stat-New >Verbesserung 
+微量 微量 [wei1 liang4] /Spurenmenge, Spuren (S)/geringe Menge, winzige Menge (S)/
 
 # ID-j83Yk1h
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -735135,6 +735163,10 @@ Ct掃描儀 Ct扫描仪 [C t sao4 miao2 yi2] /Computertomograf, CT, CT-Scanner (
 # 讓位 让位 [rang4 wei4] /Abdankung (u.E.) (S)/abdanken, abtreten (u.E.) (V)/seine Posten aufgeben, seine Stelle aufgeben (u.E.) (V)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 讓位 让位 [rang4 wei4] /Abdankung (S)/abdanken, abtreten (V)/seine Posten aufgeben, seine Stelle aufgeben (V)/
+
+# ID-k31GE3n
+# Ver 2026-12-22T21:03:37Z nikolaus Stat-New >Neu
+奴隸販子 奴隶贩子 [nu2 li4 fan4 zi3] /Sklavenhändler (S, Gesch)/
 
 # ID-k31GL7D
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -798397,7 +798429,9 @@ U池 U池 [U chi2] /Halfpipe (S)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 奴隸制 奴隶制 [nu2 li4 zhi4] /Sklaverei (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-奴隸制 奴隶制 [nu2 li4 zhi4] /Sklaverei (S)/
+# 奴隸制 奴隶制 [nu2 li4 zhi4] /Sklaverei (S)/
+# Ver 2026-12-22T21:06:33Z nikolaus Stat-New >Verbesserung 
+奴隸制 奴隶制 [nu2 li4 zhi4] /Sklaverei, Sklavenhaltung (S, Gesch)/
 
 # ID-l21xr7L
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
@@ -832319,7 +832353,9 @@ n次方根 n次方根 [n ci4 fang1 gen1] /n-te Wurzel (S, Math)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 奴隸貿易 奴隶贸易 [nu2 li4 mao4 yi4] /Geschichte der Sklaverei (Gesch)/
 # Ver 2026-02-02T21:27:58Z nikolaus Stat-New >Verbesserung
-奴隸貿易 奴隶贸易 [nu2 li4 mao4 yi4] /Geschichte der Sklaverei (S, Gesch)/
+# 奴隸貿易 奴隶贸易 [nu2 li4 mao4 yi4] /Geschichte der Sklaverei (S, Gesch)/
+# Ver 2026-12-22T21:01:32Z nikolaus Stat-New >Verbesserung 
+奴隸貿易 奴隶贸易 [nu2 li4 mao4 yi4] /Geschichte der Sklaverei (S, Gesch)/Sklavenhandel (S, Gesch)/
 
 # ID-l68MR3s
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
@@ -1020898,7 +1020934,9 @@ pH值 pH值 [p H zhi2] /pH-Wert (S, Chem)/
 
 # ID-o35MO2W
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
-奴隸主 奴隶主 [nu2 li4 zhu3] /Sklavenbesitzer, Sklavenbesitzerin (S)/
+# 奴隸主 奴隶主 [nu2 li4 zhu3] /Sklavenbesitzer, Sklavenbesitzerin (S)/
+# Ver 2026-12-22T20:58:15Z nikolaus Stat-Verif >Verbesserung 
+奴隸主 奴隶主 [nu2 li4 zhu3] /Sklavenbesitzer, Sklavenbesitzerin (S, Gesch)/Sklavenhalter, Sklavenhalterin (S, Gesch)/
 
 # ID-o35Ns4q
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -1040331,7 +1040369,9 @@ DM單 DM单 [D M dan1] /Broschüre (S)/Flyer (S)/
 # Ver 2020-01-11T10:10:31Z nikolaus Stat-New >Verbesserung
 # 水母 水母 [shui3 mu3] /Qualle, Meduse, engl: Jellyfish (S, Zool)/Tintenfisch (S, Zool)/
 # Ver 2020-07-29T14:16:37Z nikolaus Stat-New >Verbesserung 
-水母 水母 [shui3 mu3] /Qualle, Meduse (S, Zool)/Tintenfisch (S, Zool)/
+# 水母 水母 [shui3 mu3] /Qualle, Meduse (S, Zool)/Tintenfisch (S, Zool)/
+# Ver 2026-12-22T21:23:25Z nikolaus Stat-New >Verbesserung 
+水母 水母 [shui3 mu3] /Qualle, Quallen, Meduse, Medusa (S, Zool)/
 
 # ID-o62Ek2B
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
