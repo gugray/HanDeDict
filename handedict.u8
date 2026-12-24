@@ -1,7 +1,7 @@
 ﻿# HanDeDict
 # Kollaborativ entwickeltes, freies chinesisch-deutsches Wörterbuch
 # Veröffentlicht von Gábor L Ugray
-# Datenstand: 2026-12-23T02:30:01Z
+# Datenstand: 2026-12-24T02:30:01Z
 #
 # Lizenz: CC-BY-SA 3.0
 # https://creativecommons.org/licenses/by-sa/3.0/deed.de
@@ -37639,6 +37639,10 @@ xy平面 xy平面 [xy ping2 mian4] /xy-Ebene (S, Math)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 稅負 税负 [shui4 fu4] /Steuer (S)/
 
+# ID-a52ds3z
+# Ver 2026-12-23T11:00:30Z nikolaus Stat-New >Neu
+神經遺傳學 神经遗传学 [shen2 jing1 yi2 chuan2 xue2] /Neurogenetik (S, Med)/
+
 # ID-a52eA9A
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 訂做 订做 [ding4 zuo4] /etw. anfertigen (u.E.) (V)/etw. bestellen und fertigen lassen (u.E.) (V)/
@@ -61243,7 +61247,9 @@ U盤 U盘 [U pan2] /Memory stick (S, EDV)/USB-Stick (S, EDV)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 焦慮症 焦虑症 [jiao1 lü4 zheng4] /Angststörung (u.E.) (S, Psych)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-焦慮症 焦虑症 [jiao1 lü4 zheng4] /Angststörung (S, Psych)/
+# 焦慮症 焦虑症 [jiao1 lü4 zheng4] /Angststörung (S, Psych)/
+# Ver 2026-12-23T14:31:42Z nikolaus Stat-New >Verbesserung 
+焦慮症 焦虑症 [jiao1 lü4 zheng4] /Angststörung, (alt) Angstneurose (S, Psych)/
 
 # ID-a85Ac0a
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -75059,7 +75065,9 @@ DE匯流排關閉 DE汇流排关闭 [D E hui4 liu2 pai2 guan1 bi4] /DE-Schiene g
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 神秘主義 神秘主义 [shen2 mi4 zhu3 yi4] /Mystik (u.E.) (S)/mystisch (u.E.) (Adj)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-神秘主義 神秘主义 [shen2 mi4 zhu3 yi4] /Mystik (S)/mystisch (Adj)/
+# 神秘主義 神秘主义 [shen2 mi4 zhu3 yi4] /Mystik (S)/mystisch (Adj)/
+# Ver 2026-12-23T11:15:43Z nikolaus Stat-New >Verbesserung 
+神秘主義 神秘主义 [shen2 mi4 zhu3 yi4] /Mystik (S, Philos)/Mystizismus (S, Philos)/mystisch (Adj)/
 
 # ID-b05ho4w
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -85946,6 +85954,10 @@ X線 X线 [X xian4] /Röntgenstrahl, Röntgenstrahlung (S, Med)/
 # 毛厚 毛厚 [mao2 hou4] /buschig/
 # Ver 2023-12-19T09:00:47Z nikolaus Stat-New >Verbesserung 
 毛厚 毛厚 [mao2 hou4] /buschig (Adj)/dickes Haar (S)/
+
+# ID-b20EN3h
+# Ver 2026-12-23T10:34:09Z nikolaus Stat-New >Neu
+神經官能癥患者 神经官能症患者 [shen2 jing1 guan1 neng2 zheng1 huan4 zhe3] /Neurotiker, Neurotikerin (S, Med)/
 
 # ID-b20Fs0X
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -151689,6 +151701,10 @@ SVD狙擊步槍 SVD狙击步枪 [S V D ju1 ji1 bu4 qiang1] /Dragunov (Mil)/SVD D
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 配搭 配搭 [pei4 da1] /einander ergänzen (V)/
 
+# ID-c15fe9G
+# Ver 2026-12-23T11:19:15Z nikolaus Stat-New >Neu
+哥特主義 哥特主义 [ge1 te4 zhu3 yi4] /Gotizismus (schwed. Bewegung im 16. bis 18. JH) (S, Gesch)/
+
 # ID-c15fr0p
 # Ver 2017-05-01T18:40:38Z Tibor Stat-New >也写为: 装B
 裝逼 装逼 [zhuang1 bi1] /angeben (V), prahlen (V) /
@@ -156529,6 +156545,10 @@ X射線管 X射线管 [X she4 xian4 guan3] /Röntgenstrahler (S, Tech)/
 # 反貿易聯盟者 反贸易联盟者 [fan3 mao4 yi4 lian2 meng2 zhe3] /Gewerkschaftsgegner (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 反貿易聯盟者 反贸易联盟者 [fan3 mao4 yi4 lian2 meng2 zhe3] /Gewerkschaftsgegner (S)/
+
+# ID-c21Tu9E
+# Ver 2026-12-23T14:40:00Z nikolaus Stat-New >Neu
+耳硬化癥 耳硬化症 [er3 ying4 hua4 zheng1] /Otosklerose (S, Med)/
 
 # ID-c21UM7v
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -225517,6 +225537,10 @@ C柱 C柱 [C zhu4] /C-Säule (S, Kfz)/
 # ID-d19jg3N
 # Ver 2026-03-27T09:36:25Z nikolaus Stat-New >Neu
 二碘化鉑 二碘化铂 [er4 dian3 hua4 bo2] /Platin(II)-iodid, Platindiiodid (S, Chem)/
+
+# ID-d19jj1r
+# Ver 2026-12-23T10:31:19Z nikolaus Stat-New >Neu
+神經發生 神经发生 [shen2 jing1 fa1 sheng1] /Neurogenese, Neubildung von Nervenzellen (S, Med)/
 
 # ID-d19jO7T
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -307821,6 +307845,10 @@ GOOGLE的容量為1G的郵箱 GOOGLE的容量为1G的邮箱 [G O O G L E de5 ron
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 少不更事 少不更事 [shao4 bu4 geng1 shi4] /jung und unerfahren (wörtl. junge Leute haben noch nicht viele Ereignisse erlebt) (Adj)/unreif (wörtl. junge Leute haben noch nicht viele Ereignisse erlebt) (Adj)/
 
+# ID-e34jN8Z
+# Ver 2026-12-23T14:44:32Z nikolaus Stat-New >Neu
+羅盤花 罗盘花 [luo1 pan2 hua1] /Windrose (S)/
+
 # ID-e34kl0X
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 植物園 植物园 [zhi2 wu4 yuan2] /Botanischer Garten (u.E.) (S, Bio)/
@@ -334761,7 +334789,9 @@ X射線晶體學 X射线晶体学 [X she4 xian4 jing1 ti3 xue2] /Röntgenkristal
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 熟練工 熟练工 [shu2 lian4 gong1] /Weh (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-熟練工 熟练工 [shu2 lian4 gong1] /Weh (S)/
+# 熟練工 熟练工 [shu2 lian4 gong1] /Weh (S)/
+# Ver 2026-12-23T15:23:08Z nikolaus Stat-New >Neu
+熟練工 熟练工 [shu2 lian4 gong1] /Weh (S)/Facharbeiter, Geselle (S)/
 
 # ID-e71JN0Z
 # Ver 2021-05-30T20:53:37Z nikolaus Stat-New >Neu
@@ -345675,7 +345705,9 @@ A柱 A柱 [A zhu4] /A-Säule (S, Kfz)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 硬度計 硬度计 [ying4 du4 ji4] /Härteprüfer (V)/
 # Ver 2022-10-30T16:38:35Z nikolaus Stat-New >Verbesserung 
-硬度計 硬度计 [ying4 du4 ji4] /Härteprüfer, Härteprüfer (S)/
+# 硬度計 硬度计 [ying4 du4 ji4] /Härteprüfer, Härteprüfer (S)/
+# Ver 2026-12-23T10:00:45Z nikolaus Stat-New >Verbesserung 
+硬度計 硬度计 [ying4 du4 ji4] /Härteprüfer, Härteprüfgerät, Sklerometer (S, Tech)/
 
 # ID-e87jZ0K
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -382642,6 +382674,10 @@ US房地產危機 US房地产危机 [U S fang2 di4 chan3 wei1 ji1] /US-Immobilie
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 生長環境 生长环境 [sheng1 zhang3 huan2 jing4] /Lebenssituation (S)/Lebensumstände (S)/Wohnumgebung (S)/Wohnumstände (S)/
 
+# ID-f38Pq7E
+# Ver 2026-12-23T09:45:05Z nikolaus Stat-New >Neu
+殼硬蛋白 壳硬蛋白 [ke2 ying4 dan4 bai2] /Sklerotin (Protein) (S, Bio)/
+
 # ID-f38PH2S
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 帷 帷 [wei2] /Gardine (u.E.) (S)/Vorhang, Behang (u.E.) (S)/Zelt (u.E.) (S)/
@@ -388000,6 +388036,10 @@ V形皮帶傳動 V形皮带传动 [V xing2 pi2 dai4 chuan2 dong4] /Keilriemenant
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 上石蠟 上石蜡 [shang4 shi2 la4] /paraffinieren (V)/
 
+# ID-f46Kx8d
+# Ver 2026-12-23T10:36:06Z nikolaus Stat-New >Neu
+神經母細胞 神经母细胞 [shen2 jing1 mu3 xi4 bao1] /Neuroblast (S, Anat)/
+
 # ID-f46KP3C
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 凡事 凡事 [fan2 shi4] /alles (u.E.)/
@@ -388013,6 +388053,10 @@ V形皮帶傳動 V形皮带传动 [V xing2 pi2 dai4 chuan2 dong4] /Keilriemenant
 # 百萬 百万 [bai3 wan4] /eine Million, hundert mal zehntausend (1.000.000, 10^6) (Num)/
 # Ver 2024-12-05T17:25:09Z nikolaus Stat-New >Verbesserung 
 百萬 百万 [bai3 wan4] /Million (hundert mal zehntausend, 1.000.000, 10^6) (Num)/
+
+# ID-f46Lt1R
+# Ver 2026-12-23T14:25:51Z nikolaus Stat-New >Neu
+阿爾卑斯杜鵑花 阿尔卑斯杜鹃花 [a1 er3 bei1 si1 du4 juan1 hua1] /Alpenrose (lat: Rhododendron hirsutum) (S, Bot)/
 
 # ID-f46Lw2h
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -402080,7 +402124,9 @@ X光散射 X光散射 [X guang1 san4 she4] /Röntgenbeugung, Röntgenstreuung (S
 
 # ID-f66vT0q
 # Ver 2025-08-23T20:28:25Z nikolaus Stat-New >Neu
-髖關節骨關節炎 髋关节骨关节炎 [kuan1 guan1 jie2 gu3 guan1 jie2 yan2] /Hüftgelenksarthrose, Coxarthrose (S, Med)/
+# 髖關節骨關節炎 髋关节骨关节炎 [kuan1 guan1 jie2 gu3 guan1 jie2 yan2] /Hüftgelenksarthrose, Coxarthrose (S, Med)/
+# Ver 2026-12-23T14:36:58Z nikolaus Stat-New >Verbesserung 
+髖關節骨關節炎 髋关节骨关节炎 [kuan1 guan1 jie2 gu3 guan1 jie2 yan2] /Hüftgelenksarthrose, Hüftarthrose, Coxarthrose (S, Med)/
 
 # ID-f66wI7i
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -444936,6 +444982,10 @@ v形皮帶 V形皮带 [v xing2 pi2 dai4] /Keilriemen (S, Tech)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 秀而不實 秀而不实 [xiu4 er2 bu4 shi2] /Trotz guter Voraussetzung nur einen Teil schaffen (wörtl. Getreide, die zwar Blüten tragen, aber leider keine Früchte tragen) (S, Sprichw)/
 
+# ID-g26aq0c
+# Ver 2026-12-23T14:48:15Z nikolaus Stat-New >Neu
+沙漠玫瑰 沙漠玫瑰 [sha1 mo4 mei2 gui1] /Wüstenrose (lat: Adenium obesum) (S, Bot)/
+
 # ID-g26bc9C
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
 # 量子數 量子数 [liang4 zi3 shu4] /Quantenzahl (S)/
@@ -473808,7 +473858,9 @@ DNA分析 DNA分析 [D N A fen1 xi1] /DNA-Analyse (S, Med)/
 
 # ID-g65RU6I
 # Ver 2026-12-22T21:09:02Z nikolaus Stat-New >Neu
-奴隸商隊 奴隶商队 [nu2 li4 shang1 dui4] /Sklawenkarawane (S, Gesch)/
+# 奴隸商隊 奴隶商队 [nu2 li4 shang1 dui4] /Sklawenkarawane (S, Gesch)/
+# Ver 2026-12-23T08:45:32Z nikolaus Stat-New >Fehler
+奴隸商隊 奴隶商队 [nu2 li4 shang1 dui4] /Sklavenkarawane (S, Gesch)/
 
 # ID-g65Si7F
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -701322,6 +701374,10 @@ A片 A片 [A pian4] /Pornofilm, Film für Erwachsene (A=Adults) (S, Film)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 噴墨打印機 喷墨打印机 [pen1 mo4 da3 yin4 ji1] /Tintenstrahldrucker (S)/
 
+# ID-j83Sg4t
+# Ver 2026-12-23T11:40:57Z nikolaus Stat-New >Neu
+施托德欽肯山 施托德钦肯山 [shi1 tuo1 de2 qin1 ken3 shan1] /Stoderzinken (Berggipfel in Österreich) (Geo)/
+
 # ID-j83SO3M
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 銑鑽 铣钻 [xi3 zuan1] /Fräser (u.E.) (S)/
@@ -710590,6 +710646,10 @@ DIP外殼機體 DIP外壳机体 [D I P wai4 ke2 ji1 ti3] /Dip-Gehäuse (S, Tech)
 # 大江南北 大江南北 [da4 jiang1 nan2 bei3] /ganz China (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 大江南北 大江南北 [da4 jiang1 nan2 bei3] /ganz China (S)/
+
+# ID-j97aE1x
+# Ver 2026-12-23T15:24:10Z nikolaus Stat-New >Neu
+熟練工的傳統游曆 熟练工的传统游历 [shu2 lian4 gong1 de5 chuan2 tong3 you2 li4] /Wanderjahre, Walz (S)/
 
 # ID-j97bF3r
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -743132,6 +743192,10 @@ DA轉換器 DA转换器 [D A zhuan3 huan4 qi4] /Digital-Analog-Wandler (S, Phys)
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
 家庭婦女 家庭妇女 [jia1 ting2 fu4 nü3] /Hausfrau (S)/
 
+# ID-k43nE5z
+# Ver 2026-12-23T10:36:56Z nikolaus Stat-New >Neu
+神經母細胞瘤 神经母细胞瘤 [shen2 jing1 mu3 xi4 bao1 liu2] /Neuroblastom (S, Med)/
+
 # ID-k43nE8U
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 策略上 策略上 [ce4 lüe4 shang4] /taktisch (u.E.)/
@@ -746205,6 +746269,10 @@ B大調 B大调 [B da4 diao4] /H-Dur (S, Mus)/
 # 小錨 小锚 [xiao3 mao2] /Wurfanker (S)/
 # Ver 2026-02-21T16:20:55Z nikolaus Stat-New >Verbesserung 
 小錨 小锚 [xiao3 mao2] /Wurfanker (S, Naut)/
+
+# ID-k47Lz3r
+# Ver 2026-12-23T11:23:55Z nikolaus Stat-New >Neu
+唯美主義者 唯美主义者 [wei2 mei3 zhu3 yi4 zhe3] /Ästhetizist, Anhänger des Ästhetizismus (S)/
 
 # ID-k47Mi6S
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -812657,7 +812725,9 @@ DVD驅動器 DVD驱动器 [D V D qu1 dong4 qi4] /DVD-Laufwerk (S, EDV)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 關節炎 关节炎 [guan1 jie2 yan2] /Arthritis, entzündliche Gelenkerkrankung (u.E.) (S, Med)/Arthrose (u.E.) (S)/Gliederschmerz (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-關節炎 关节炎 [guan1 jie2 yan2] /Arthritis, entzündliche Gelenkerkrankung (S, Med)/Arthrose (S)/Gliederschmerz (S)/
+# 關節炎 关节炎 [guan1 jie2 yan2] /Arthritis, entzündliche Gelenkerkrankung (S, Med)/Arthrose (S)/Gliederschmerz (S)/
+# Ver 2026-12-23T14:33:56Z nikolaus Stat-New >Verbesserung 
+關節炎 关节炎 [guan1 jie2 yan2] /Arthritis, entzündliche Gelenkerkrankung (S, Med)/Arthrose (S, Med)/Gliederschmerz (S, Med)/
 
 # ID-l41gX0t
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -844775,7 +844845,9 @@ DE匯流排開啟 DE汇流排开启 [D E hui4 liu2 pai2 kai1 qi3] /DE-Schiene of
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 硬化 硬化 [ying4 hua4] /erhärten, festmachen (u.E.) (V)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-硬化 硬化 [ying4 hua4] /erhärten, festmachen (V)/
+# 硬化 硬化 [ying4 hua4] /erhärten, festmachen (V)/
+# Ver 2026-12-23T09:41:38Z nikolaus Stat-New >Verbesserung 
+硬化 硬化 [ying4 hua4] /erhärten, festmachen (V)/Sklerose (lat: sclerosis) (S, Med)/
 
 # ID-l86gF8D
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -907065,6 +907137,10 @@ QR快速剝離效應 QR快速剥离效应 [Q R kuai4 su4 bo1 li2 xiao4 ying4] /Q
 # 昌盛年 昌盛年 [chang1 sheng4 nian2] /Boomjahr (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 昌盛年 昌盛年 [chang1 sheng4 nian2] /Boomjahr (S)/
+
+# ID-m75oy9i
+# Ver 2026-12-23T11:09:44Z nikolaus Stat-New >Neu
+歐洲懷疑主義 欧洲怀疑主义 [ou1 zhou1 huai2 yi2 zhu3 yi4] /EU-Skepsis, Euroskeptizismus (S, Pol)/
 
 # ID-m75oB5V
 # Ver 2020-05-13T09:36:28Z nikolaus Stat-New >Neu
@@ -1004659,7 +1004735,9 @@ X射線天文學 X射线天文学 [X she4 xian4 tian1 wen2 xue2] /Röntgenastron
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 骨關節炎 骨关节炎 [gu3 guan1 jie2 yan2] /Gelenkentzündung (S)/
 # Ver 2023-01-13T15:45:33Z nikolaus Stat-New >Verbesserung 
-骨關節炎 骨关节炎 [gu3 guan1 jie2 yan2] /Gelenkentzündung (S, Med)/
+# 骨關節炎 骨关节炎 [gu3 guan1 jie2 yan2] /Gelenkentzündung (S, Med)/
+# Ver 2026-12-23T14:35:28Z nikolaus Stat-New >Verbesserung 
+骨關節炎 骨关节炎 [gu3 guan1 jie2 yan2] /Gelenkentzündung, Arthrose (S, Med)/
 
 # ID-o12MD3A
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -1030877,6 +1030955,10 @@ T恤 T恤 [T xu4] /T-Shirt (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 雙重否定 双重否定 [shuang1 chong2 fou3 ding4] /doppelte Verneinung (S)/
 
+# ID-o49EV4H
+# Ver 2026-12-23T09:55:09Z nikolaus Stat-New >Neu
+硬化治療 硬化治疗 [ying4 hua4 zhi4 liao2] /veröden (V, Med)/Verödung, Sklerosierung, Sklerotisierung (S, Med)/
+
 # ID-o49EX9j
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 散騎常侍 散骑常侍 [san3 ji4 chang2 shi4] /königlicher Beamter (u.E.) (Eig)/
@@ -1038819,7 +1038901,9 @@ DM單 DM单 [D M dan1] /Broschüre (S)/Flyer (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 抗精神病藥 抗精神病药 [kang4 jing1 shen2 bing4 yao4] /Antipsychotikum (S, Med)/
 # Ver 2025-04-27T17:29:52Z nikolaus Stat-New >Verbesserung 
-抗精神病藥 抗精神病药 [kang4 jing1 shen2 bing4 yao4] /Antipsychotikum (S, Pharm)/
+# 抗精神病藥 抗精神病药 [kang4 jing1 shen2 bing4 yao4] /Antipsychotikum (S, Pharm)/
+# Ver 2026-12-23T11:03:33Z nikolaus Stat-New >Verbesserung 
+抗精神病藥 抗精神病药 [kang4 jing1 shen2 bing4 yao4] /Antipsychotikum, Neuroleptikum (S, Pharm)/
 
 # ID-o60xs1z
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -1069450,6 +1069534,10 @@ X射線光電子光譜學 X射线光电子光谱学 [X she4 xian4 guang1 dian4 z
 # 完好無損 完好无损 [wan2 hao3 wu2 sun3] /Unversehrtheit, einwandfreie Beschaffenheit (u.E.) (S)/unbeschädigt, einwandfrei, intakt (u.E.) (Adj)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 完好無損 完好无损 [wan2 hao3 wu2 sun3] /Unversehrtheit, einwandfreie Beschaffenheit (S)/unbeschädigt, einwandfrei, intakt (Adj)/
+
+# ID-p04rl6U
+# Ver 2026-12-23T14:29:28Z nikolaus Stat-New >Neu
+瓊脂糖 琼脂糖 [qiong2 zhi1 tang2] /Agarose (lineares Polysaccharid, Biopolymer) (S, Chem)/
 
 # ID-p04rN3W
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
