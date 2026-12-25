@@ -1,7 +1,7 @@
 ﻿# HanDeDict
 # Kollaborativ entwickeltes, freies chinesisch-deutsches Wörterbuch
 # Veröffentlicht von Gábor L Ugray
-# Datenstand: 2026-12-24T02:30:01Z
+# Datenstand: 2026-12-25T02:30:02Z
 #
 # Lizenz: CC-BY-SA 3.0
 # https://creativecommons.org/licenses/by-sa/3.0/deed.de
@@ -166028,6 +166028,10 @@ mm地面以上 mm地面以上 [m m di4 mian4 yi3 shang4] /mm Höhe über Boden (
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
 創下 创下 [chuang4 xia4] /aufstellen (V); Bsp.: 創下新的紀錄 创下新的纪录 -- einen neuen Rekord aufstellen/markieren (V)/
 
+# ID-c35pQ6k
+# Ver 2026-12-24T15:06:56Z nikolaus Stat-New >Neu
+霸權 霸权 [ba4 quan2] /Hegemonie, Vorherrschaft (S, Pol)/
+
 # ID-c35qy7L
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 勃勞恩 勃劳恩 [bo2 lao2 en1] /Braun (u.E.) (Eig, Fam)/
@@ -213944,6 +213948,10 @@ CCI計算機控制油墨裝置 CCI计算机控制油墨装置 [C C I ji4 suan4 j
 # Ver 2026-02-08T11:13:50Z nikolaus Stat-New >Verbesserung
 俄耳甫斯 俄耳甫斯 [e2 er3 fu3 si1] /Orpheus (Sänger und Dichter der griech. Mythologie) (Eig, Myth)/
 
+# ID-d02PZ0Y
+# Ver 2026-12-24T15:00:40Z nikolaus Stat-New >Neu
+殖民統治 殖民统治 [zhi2 min2 tong3 zhi4] /Kolonialherrschaft (S, Gesch)/
+
 # ID-d02Qh0N
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 本期雜誌 本期杂志 [ben3 qi1 za2 zhi4] /aktuelle Ausgabe (u.E.)/
@@ -238332,6 +238340,10 @@ A型沸石 A型沸石 [A xing2 fei4 shi2] /Zeolith A (S, Chem)/
 # 加濕氣 加湿气 [jia1 shi1 qi4] /Luftbefeuchter/
 # Ver 2024-07-25T08:05:17Z nikolaus Stat-New >Verbesserung 
 加濕氣 加湿气 [jia1 shi1 qi4] /Luftbefeuchter (S)/
+
+# ID-d37En4m
+# Ver 2026-12-24T15:04:33Z nikolaus Stat-New >Neu
+世界霸權 世界霸权 [shi4 jie4 ba4 quan2] /Weltherrschaft, Welthegemonie (S, Pol)/
 
 # ID-d37EJ1t
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -272334,6 +272346,10 @@ US地產抵押危機 US地产抵押危机 [U S di4 chan3 di3 ya1 wei1 ji1] /US-H
 # 星形連接 星形连接 [xing1 xing2 lian2 jie1] /Sternschaltung (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 星形連接 星形连接 [xing1 xing2 lian2 jie1] /Sternschaltung (S)/
+
+# ID-d84Hr4W
+# Ver 2026-12-24T15:14:07Z nikolaus Stat-New >Neu
+輕浮的人 轻浮的人 [qing1 fu2 de5 ren2] /Leichtfuß, Liftikus (S)/
 
 # ID-d84HQ1G
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -658033,7 +658049,9 @@ V型腱鞘炎 V型腱鞘炎 [V xing2 jian4 qiao4 yan2] /V-Phlegmone (eitrische E
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 恐怖統治 恐怖统治 [kong3 bu4 tong3 zhi4] /Terrorherrschaft (u.E.) (S, Gesch)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-恐怖統治 恐怖统治 [kong3 bu4 tong3 zhi4] /Terrorherrschaft (S, Gesch)/
+# 恐怖統治 恐怖统治 [kong3 bu4 tong3 zhi4] /Terrorherrschaft (S, Gesch)/
+# Ver 2026-12-24T14:57:49Z nikolaus Stat-New >Verbesserung 
+恐怖統治 恐怖统治 [kong3 bu4 tong3 zhi4] /Terrorherrschaft, Schreckensherrschaft (S, Gesch)/
 
 # ID-j23pL0Y
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -767431,7 +767449,9 @@ A大調 A大调 [A da4 diao4] /A-Dur (S, Mus)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 熟人 熟人 [shu2 ren2] /Bekannte (u.E.) (S)/Bekanntenkreis (u.E.) (S)/Bekanntschaften (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-熟人 熟人 [shu2 ren2] /Bekannte (S)/Bekanntenkreis (S)/Bekanntschaften (S)/
+# 熟人 熟人 [shu2 ren2] /Bekannte (S)/Bekanntenkreis (S)/Bekanntschaften (S)/
+# Ver 2026-12-24T14:45:05Z nikolaus Stat-New >Verbesserung 
+熟人 熟人 [shu2 ren2] /Bekannte (S)/Bekanntenkreis (S)/Bekanntschaft, Bekanntschaften (S)/
 
 # ID-k77DQ4G
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -772643,6 +772663,10 @@ CRT陰極射線管曝光機 CRT阴极射线管曝光机 [C R T yin1 ji2 she4 xia
 # 臨床實驗 临床实验 [lin2 chuang2 shi2 yan4] /Klinische Studie (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 臨床實驗 临床实验 [lin2 chuang2 shi2 yan4] /Klinische Studie (S)/
+
+# ID-k84Dt9B
+# Ver 2026-12-24T14:48:39Z nikolaus Stat-New >Neu
+單獨監禁 单独监禁 [dan1 du2 jian1 jin4] /Einzelhaft (S, Rechtsw)/
 
 # ID-k84Dy8i
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -985543,6 +985567,10 @@ X光檢查 X光检查 [X guang1 jian3 cha2] /Durchleuchtung (S)/röntgen (V)/
 # 高頻乾燥 高频干燥 [gao1 pin2 gan1 zao4] /Hochfrequenztrocknung (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 高頻乾燥 高频干燥 [gao1 pin2 gan1 zao4] /Hochfrequenztrocknung (S)/
+
+# ID-n84Dg3R
+# Ver 2026-12-24T14:51:35Z nikolaus Stat-New >Neu
+外國統治 外国统治 [wai4 guo2 tong3 zhi4] /Fremdherrschaft (S, Pol)/
 
 # ID-n84Dv3J
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
