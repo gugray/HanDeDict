@@ -1,7 +1,7 @@
 ﻿# HanDeDict
 # Kollaborativ entwickeltes, freies chinesisch-deutsches Wörterbuch
 # Veröffentlicht von Gábor L Ugray
-# Datenstand: 2026-12-25T02:30:02Z
+# Datenstand: 2026-12-26T02:30:02Z
 #
 # Lizenz: CC-BY-SA 3.0
 # https://creativecommons.org/licenses/by-sa/3.0/deed.de
@@ -61249,7 +61249,9 @@ U盤 U盘 [U pan2] /Memory stick (S, EDV)/USB-Stick (S, EDV)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 焦慮症 焦虑症 [jiao1 lü4 zheng4] /Angststörung (S, Psych)/
 # Ver 2026-12-23T14:31:42Z nikolaus Stat-New >Verbesserung 
-焦慮症 焦虑症 [jiao1 lü4 zheng4] /Angststörung, (alt) Angstneurose (S, Psych)/
+# 焦慮症 焦虑症 [jiao1 lü4 zheng4] /Angststörung, (alt) Angstneurose (S, Psych)/
+# Ver 2026-12-25T20:36:00Z nikolaus Stat-New >Verbesserung 
+焦慮症 焦虑症 [jiao1 lü4 zheng4] /Angststörung, Angstsyndrom, (alt) Angstneurose (S, Psych)/
 
 # ID-a85Ac0a
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -131063,6 +131065,10 @@ M16突擊步槍 M16突击步枪 [M 1 6 tu1 ji1 bu4 qiang1] /M16 Sturmgewehr (S, 
 # Ver 2024-07-18T10:28:42Z nikolaus Stat-New >Verbesserung 
 本著互利原則 本着互利原则 [ben3 zhe5 hu4 li4 yuan2 ze2] /Basierend auf dem Prinzip des gegenseitigen Nutzens (Redew)/
 
+# ID-b85DX6Q
+# Ver 2026-12-25T21:44:52Z nikolaus Stat-New >Neu
+語法錯誤 语法错误 [yu3 fa3 cuo4 wu4] /Syntaxfehler (S, EDV)/
+
 # ID-b85En7p
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 低微 低微 [di1 wei1] /von niedrigem Stand (u.E.)/
@@ -144260,6 +144266,10 @@ MP5衝鋒槍 MP5冲锋枪 [M P 5 chong1 feng1 qiang1] /HK MP5 (Maschinengewehr) 
 # 椿白皮 椿白皮 [chun1 bai2 pi2] /die Rinde vom Surenbaum ( Wurzel oder Stamm ) (u.E.) (S, Med)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 椿白皮 椿白皮 [chun1 bai2 pi2] /die Rinde vom Surenbaum (Wurzel oder Stamm) (S, Med)/
+
+# ID-c04Ry2g
+# Ver 2026-12-25T20:18:37Z nikolaus Stat-New >Neu
+戒斷綜合征 戒断综合征 [jie4 duan4 zong1 he2 zheng1] /Entzugssyndrom (S, Med)/
 
 # ID-c04Rz0i
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -192957,6 +192967,10 @@ y坐標 y坐标 [y zuo4 biao1] /y-Koordinate (S, Math)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 微電腦 微电脑 [wei2 dian4 nao3] /Kleinrechner (S, EDV)/
 
+# ID-c72Vh9R
+# Ver 2026-12-25T20:31:15Z nikolaus Stat-New >Neu
+幫助者綜合征 帮助者综合征 [bang1 zhu4 zhe3 zong1 he2 zheng1] /Helfersyndrom (S, Psych)/
+
 # ID-c72Vy9C
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 歁 歁 [kan3] /unbefriedigt (u.E.)/
@@ -209074,6 +209088,10 @@ CCI計算機控制油墨裝置 CCI计算机控制油墨装置 [C C I ji4 suan4 j
 # Ver 2023-10-21T19:58:08Z nikolaus Stat-New >Verbesserung 
 美國本土外小島嶼 美国本土外小岛屿 [mei3 guo2 ben3 tu3 wai4 xiao3 dao3 yu3] /Amerikanisch-Ozeanien (unbewohnte Außengebiete im Pazifik, USA) (Geo)/
 
+# ID-c95Ui6c
+# Ver 2026-12-25T20:54:18Z nikolaus Stat-New >Neu
+椎間盤綜合征 椎间盘综合征 [chui2 jian1 pan2 zong1 he2 zheng1] /Bandscheibensyndrom (S, Med)/
+
 # ID-c95Un7n
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 小球 小球 [xiao3 qiu2] /Kügelchen (u.E.) (S)/
@@ -216968,6 +216986,10 @@ CCI計算機控制油墨裝置 CCI计算机控制油墨装置 [C C I ji4 suan4 j
 # 支付困難風險 支付困难风险 [zhi1 fu4 kun4 nan5 feng1 xian3] /Illiquiditätsrisiko (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 支付困難風險 支付困难风险 [zhi1 fu4 kun4 nan5 feng1 xian3] /Illiquiditätsrisiko (S)/
+
+# ID-d06Ye9A
+# Ver 2026-12-25T21:39:08Z nikolaus Stat-New >Neu
+革命工團主義 革命工团主义 [ge2 ming4 gong1 tuan2 zhu3 yi4] /revolutionärer Syndikalismus (S, Pol)/
 
 # ID-d06Yz3y
 # Ver 2020-09-01T15:47:57Z nikolaus Stat-Verif 003>Fehlende HSK6 Vokabeln
@@ -300307,7 +300329,9 @@ GOOGLE的容量為1G的郵箱 GOOGLE的容量为1G的邮箱 [G O O G L E de5 ron
 # Ver 2022-02-27T11:50:32Z nikolaus Stat-New >Verbesserung
 # 動脈炎 动脉炎 [dong4 mai4 yan2] /Arthritis  (Physiologie) (S, Med)/
 # Ver 2023-10-05T06:49:32Z nikolaus Stat-New >Space
-動脈炎 动脉炎 [dong4 mai4 yan2] /Arthritis (Physiologie) (S, Med)/
+# 動脈炎 动脉炎 [dong4 mai4 yan2] /Arthritis (Physiologie) (S, Med)/
+# Ver 2026-12-25T20:46:06Z nikolaus Stat-New >Verbesserung 
+動脈炎 动脉炎 [dong4 mai4 yan2] /Arteriitis (Physiologie) (S, Med)/
 
 # ID-e23sp4s
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -333452,6 +333476,10 @@ X射線晶體學 X射线晶体学 [X she4 xian4 jing1 ti3 xue2] /Röntgenkristal
 # 機器打樣 机器打样 [ji1 qi4 da3 yang4] /Maschinenbogen (S)/
 # Ver 2025-11-18T09:29:19Z nikolaus Stat-New >Verbesserung
 機器打樣 机器打样 [ji1 qi4 da3 yang4] /Maschinenbogen (S, Druckw)/
+
+# ID-e69Mv1G
+# Ver 2026-12-25T20:50:13Z nikolaus Stat-New >Neu 
+主動脈弓綜合征 主动脉弓综合征 [zhu3 dong4 mai4 gong1 zong1 he2 zheng1] /Aortenbogensyndrom (S, Med)/
 
 # ID-e69Mv4Z
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -384686,6 +384714,10 @@ X光 X光 [X guang1] /Röntgen (S)/
 # Ver 2025-10-22T10:32:15Z nikolaus Stat-New >Verbesserung
 進給量 进给量 [jin4 gei3 liang2] /Vorschubweg (S, Tech)/
 
+# ID-f41DS2t
+# Ver 2026-12-25T20:20:24Z nikolaus Stat-New >Neu
+加斯佩裡尼綜合征 加斯佩里尼综合征 [jia1 si1 pei4 li3 ni2 zong1 he2 zheng1] /Gasperini-Syndrom (S, Med)/
+
 # ID-f41Ew4R
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 口腔醫學 口腔医学 [kou3 qiang1 yi1 xue2] /Zahnmedizin (u.E.) (S)/
@@ -387460,6 +387492,10 @@ V形皮帶傳動 V形皮带传动 [V xing2 pi2 dai4 chuan2 dong4] /Keilriemenant
 # Ver 2020-11-09T11:29:03Z nikolaus Stat-New >Verbesserung 
 菹 菹 [zu1] /gepökeltes Gemüse (S, Ess)/
 
+# ID-f45RG6n
+# Ver 2026-12-25T21:30:37Z nikolaus Stat-New >Neu
+塔皮亞綜合征 塔皮亚综合征 [ta3 pi2 ya4 zong1 he2 zheng1] /Tapia-Syndrom (S, Med)/
+
 # ID-f45Sa0k
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
 離散型隨機變量 离散型随机变量 [li2 san3 xing2 sui2 ji1 bian4 liang4] /diskrete Zufallsvariable (S, Math)/
@@ -389215,6 +389251,12 @@ V形皮帶傳動 V形皮带传动 [V xing2 pi2 dai4 chuan2 dong4] /Keilriemenant
 # 瀝靑混凝塗拌制鍋 沥青混凝涂拌制锅 [li4 qing1 hun4 ning2 tu2 ban4 zhi4 guo1] /Asphaltkessel (S)/
 # Ver 2024-08-06T00:46:18Z eingu Stat-New >青, 製
 瀝青混凝塗拌製鍋 沥青混凝涂拌制锅 [li4 qing1 hun4 ning2 tu2 ban4 zhi4 guo1] /Asphaltkessel (S)/
+
+# ID-f48nl5P
+# Ver 2026-12-25T12:33:10Z nikolaus Stat-New >Neu
+# 前列腺綜合征 前列腺综合征 [qian2 lie4 xian4 zong1 he2 zheng1] /Pristatasyndrom (S, Med)/
+# Ver 2026-12-25T20:32:50Z nikolaus Stat-New >Fehler
+前列腺綜合征 前列腺综合征 [qian2 lie4 xian4 zong1 he2 zheng1] /Prostatasyndrom (S, Med)/
 
 # ID-f48nC9p
 # Ver 2022-12-13T14:04:57Z nikolaus Stat-New >Neu
@@ -441424,6 +441466,10 @@ v形皮帶 V形皮带 [v xing2 pi2 dai4] /Keilriemen (S, Tech)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 廢料清理 废料清理 [fei4 liao4 qing1 li3] /Abfallbeseitigung (S)/
 
+# ID-g20Ki8H
+# Ver 2026-12-25T11:54:43Z nikolaus Stat-New >Neu
+卡姆 卡姆 [ka3 mu3] /Cham (Gemeinde in der Schweiz) (Geo)/
+
 # ID-g20Kn4C
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 幻燈片 幻灯片 [huan4 deng1 pian4] /Diapositiv, Dia (u.E.) (S)/
@@ -452910,6 +452956,10 @@ X射線防護 X射线防护 [X she4 xian4 fang2 hu4] /Schutz vor Röntgenstrahle
 # ID-g37tr6A
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
 三氯乙烯 三氯乙烯 [san1 lü4 yi3 xi1] /Trichlorethylen, Trichlorethen, Ethylentrichlorid, Acetylentrichlorid (S, Chem)/
+
+# ID-g37tC5U
+# Ver 2026-12-25T20:27:43Z nikolaus Stat-New >Neu
+烏巴爾多加斯佩裡尼 乌巴尔多加斯佩里尼 [wu1 ba1 er3 duo1 jia1 si1 pei4 li3 ni2] /Ubaldo Gasperini (ital. Arzt) (Eig, Pers, 1880–1918)/
 
 # ID-g37tG9F
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -509533,7 +509583,9 @@ B級 B级 [B ji2] /B-Klasse (S)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 學者 学者 [xue2 zhe3] /Akademiker, Gelehrter, Wissenschaftler (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-學者 学者 [xue2 zhe3] /Akademiker, Gelehrter, Wissenschaftler (S)/
+# 學者 学者 [xue2 zhe3] /Akademiker, Gelehrter, Wissenschaftler (S)/
+# Ver 2026-12-25T21:02:53Z nikolaus Stat-New >Verbesserung 
+學者 学者 [xue2 zhe3] /Akademiker, Gelehrter, Wissenschaftler (S)/Savant (S)/
 
 # ID-h15Hz6y
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -568470,7 +568522,9 @@ BP機 BP机 [B P ji1] /Piepser (S)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 自閉學者 自闭学者 [zi4 bi4 xue2 zhe3] /Inselbegabung (u.E.) (Eig, Pers)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-自閉學者 自闭学者 [zi4 bi4 xue2 zhe3] /Inselbegabung (Eig, Pers)/
+# 自閉學者 自闭学者 [zi4 bi4 xue2 zhe3] /Inselbegabung (Eig, Pers)/
+# Ver 2026-12-25T21:00:25Z nikolaus Stat-New >Verbesserung 
+自閉學者 自闭学者 [zi4 bi4 xue2 zhe3] /Inselbegabter, autistischer Savant (S, Med)/
 
 # ID-h98KC4n
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -595964,6 +596018,10 @@ Y染色體 Y染色体 [Y ran3 se4 ti3] /Y-Chromosom (S, Bio)/
 # 遠程傳輸 远程传输 [yuan3 cheng2 chuan2 shu1] / Fernübertragung (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 遠程傳輸 远程传输 [yuan3 cheng2 chuan2 shu1] /Fernübertragung (S)/
+
+# ID-i36VK4y
+# Ver 2026-12-25T21:27:03Z nikolaus Stat-New >Neu
+擠壓癥候群 挤压症候群 [ji3 ya1 zheng1 hou4 qun2] /Crush-Syndrom, Kompressionssyndrom, (alt) Quetschungssyndrom (S, Med)/
 
 # ID-i36VR1e
 # Ver 2026-08-27T14:48:17Z nikolaus Stat-New >Neu
@@ -680232,6 +680290,10 @@ X光照片 X光照片 [X guang1 zhao4 pian4] /Röntgenaufnahme (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 指鹿為馬 指鹿为马 [zhi3 lu4 wei2 ma3] /ein X für ein U vormachen (Sprichw)/
 
+# ID-j54js9U
+# Ver 2026-12-25T14:15:29Z nikolaus Stat-New >Neu
+小麵館 小面馆 [xiao3 mian4 guan3] /kleines Nudelrestaurant (S)/
+
 # ID-j54ki6S
 # Ver 2022-11-19T15:39:45Z nikolaus Stat-New >Neu Mathematik
 長軸 长轴 [zhang3 zhou2] /Hauptachse (S, Math)/
@@ -741721,6 +741783,10 @@ DA轉換器 DA转换器 [D A zhuan3 huan4 qi4] /Digital-Analog-Wandler (S, Phys)
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 排氣口 排气口 [pai2 qi4 kou3] /Abgasöffnung, Abluftöffnung (S, Tech)/
 
+# ID-k41dL2m
+# Ver 2026-12-25T21:05:26Z nikolaus Stat-New >Neu
+學者綜合征 学者综合征 [xue2 zhe3 zong1 he2 zheng1] /Savant-Syndrom, Inselbegabung (S, Med)/
+
 # ID-k41eh2C
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 自由意志 自由意志 [zi4 you2 yi4 zhi4] /Freier Wille (u.E.) (S, Philos)/Freiwilligkeit (u.E.) (S)/
@@ -761494,6 +761560,10 @@ A大調 A大调 [A da4 diao4] /A-Dur (S, Mus)/
 # 單線 单线 [dan1 xian4] /eingleisiger Leitweg, eingleisige Route/
 # Ver 2020-06-26T20:36:08Z nikolaus Stat-New >Verbesserung 
 單線 单线 [dan1 xian4] /eingleisiger Leitweg, eingleisige Route (S)/
+
+# ID-k69je4j
+# Ver 2026-12-25T20:23:01Z nikolaus Stat-New >Neu
+加斯佩裡尼 加斯佩里尼 [jia1 si1 pei4 li3 ni2] /Gasperini (Eig, Fam)/
 
 # ID-k69jA0y
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -857560,6 +857630,10 @@ DE匯流排開啟 DE汇流排开启 [D E hui4 liu2 pai2 kai1 qi3] /DE-Schiene of
 # Ver 2022-02-24T16:55:48Z nikolaus Stat-New >Verbesserung
 明天早晨 明天早晨 [ming2 tian1 zao3 chen2] /morgen früh (Adv)/
 
+# ID-m03XT8E
+# Ver 2026-12-25T21:37:50Z nikolaus Stat-New >Neu
+工團主義 工团主义 [gong1 tuan2 zhu3 yi4] /Syndikalismus (S, Pol)/
+
 # ID-m03Yl5i
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 克萊門森還原反應 克莱门森还原反应 [ke4 lai2 men2 sen1 huan2 yuan2 fan3 ying4] /Clemmensen-Reduktion (u.E.) (S, Chem)/
@@ -880206,6 +880280,10 @@ x射線研究 x射线研究 [x she4 xian4 yan2 jiu1] /röntgenologische Forschun
 # 德魯伊 德鲁伊 [de2 lu3 yi1] /Druide (Philos)/
 # Ver 2024-08-11T10:04:31Z nikolaus Stat-New >Verbesserung 
 德魯伊 德鲁伊 [de2 lu3 yi1] /Druide (kelt. Elite) (S)/
+
+# ID-m36gW1N
+# Ver 2026-12-25T20:25:16Z nikolaus Stat-New >Neu
+烏巴爾多 乌巴尔多 [wu1 ba1 er3 duo1] /Ubaldo (Eig, Vorn)/
 
 # ID-m36hF3Q
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -972832,7 +972910,9 @@ delta變種病毒 delta变种病毒 [bian4 zhong3 bing4 du2] /Delta Variante (B.
 
 # ID-n66Zk7z
 # Ver 2024-11-14T17:24:38Z nikolaus Stat-New >Neu
-馬尾癥候群 马尾症候群 [ma3 wei3 zheng1 hou4 qun2] /Cauda-Syndrom (S, Med)/
+# 馬尾癥候群 马尾症候群 [ma3 wei3 zheng1 hou4 qun2] /Cauda-Syndrom (S, Med)/
+# Ver 2026-12-25T12:40:45Z nikolaus Stat-New >Verbesserung 
+馬尾癥候群 马尾症候群 [ma3 wei3 zheng1 hou4 qun2] /Cauda-Syndrom, Kauda-Syndrom (S, Med)/
 
 # ID-n67an7w
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -1016288,7 +1016368,9 @@ pH值 pH值 [p H zhi2] /pH-Wert (S, Chem)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 語法 语法 [yu3 fa3] /Grammatik (u.E.) (S, Sprachw)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-語法 语法 [yu3 fa3] /Grammatik (S, Sprachw)/
+# 語法 语法 [yu3 fa3] /Grammatik (S, Sprachw)/
+# Ver 2026-12-25T21:47:58Z nikolaus Stat-New >Verbesserung 
+語法 语法 [yu3 fa3] /Grammatik (S, Sprachw)/Syntax (S, EDV)/
 
 # ID-o29gG5i
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
