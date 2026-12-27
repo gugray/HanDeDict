@@ -1,7 +1,7 @@
 ﻿# HanDeDict
 # Kollaborativ entwickeltes, freies chinesisch-deutsches Wörterbuch
 # Veröffentlicht von Gábor L Ugray
-# Datenstand: 2026-12-26T02:30:02Z
+# Datenstand: 2026-12-27T02:30:01Z
 #
 # Lizenz: CC-BY-SA 3.0
 # https://creativecommons.org/licenses/by-sa/3.0/deed.de
@@ -24155,6 +24155,10 @@ VDSL網絡 VDSL网络 [V D S L wang3 luo4] /VDSL-Netz (S, EDV)/
 # ID-a33lv0m
 # Ver 2021-10-31T12:06:55Z nikolaus Stat-Verif 004>4000+ neue Einträge
 晬 晬 [zui4] /erster Geburtstag eines Kindes (S)/
+
+# ID-a33lz1L
+# Ver 2026-12-26T10:38:38Z nikolaus Stat-New >Neu
+鰻魚種群 鳗鱼种群 [man2 yu2 zhong3 qun2] /Aalbestand, Aalpopulation, Aalvorkommen (S, Zool)/
 
 # ID-a33mj7u
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -153434,6 +153438,10 @@ CNN國際新聞網絡 CNN国际新闻网络 [C N N guo2 ji4 xin1 wen2 wang3 luo4
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 膠粘裝訂 胶粘装订 [jiao1 nian2 zhuang1 ding4] /Klebebindung (S)/
 
+# ID-c17xF0i
+# Ver 2026-12-26T09:54:40Z nikolaus Stat-New >Neu
+鑽葉漆姑草 钻叶漆姑草 [zuan1 ye4 qi1 gu1 cao3] /Pfriemen-Mastkraut, Sternmoos (lat: Sagina subulata) (S, Bot)/
+
 # ID-c17zc7f
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 用左手的運動員 用左手的运动员 [yong4 zuo3 shou3 de5 yun4 dong4 yuan2] /Linkshänder (u.E.) (S)/
@@ -176331,6 +176339,10 @@ y坐標 y坐标 [y zuo4 biao1] /y-Koordinate (S, Math)/
 # 大和國 大和国 [da4 he4 guo2] /Provinz Yamato (u.E.) (Gesch)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 大和國 大和国 [da4 he4 guo2] /Provinz Yamato (Gesch)/
+
+# ID-c49PL1s
+# Ver 2026-12-26T09:58:57Z nikolaus Stat-New >Neu
+頂冰花屬 顶冰花属 [ding3 bing1 hua1 shu3] /Goldsterne, Gelbsterne (lat: Gagea) (S, Bot)/
 
 # ID-c49Qj2y
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -258163,7 +258175,9 @@ US地產抵押危機 US地产抵押危机 [U S di4 chan3 di3 ya1 wei1 ji1] /US-H
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 縱向打孔滾筒 纵向打孔滚筒 [zong4 xiang4 da3 kong3 gun3 tong3] /Längsperforierzylinder/
 # Ver 2022-03-29T10:16:11Z nikolaus Stat-New >Wortart
-縱向打孔滾筒 纵向打孔滚筒 [zong4 xiang4 da3 kong3 gun3 tong3] /Längsperforierzylinder (S)/
+# 縱向打孔滾筒 纵向打孔滚筒 [zong4 xiang4 da3 kong3 gun3 tong3] /Längsperforierzylinder (S)/
+# Ver 2026-12-26T08:49:18Z nikolaus Stat-New >Verbesserung
+縱向打孔滾筒 纵向打孔滚筒 [zong4 xiang4 da3 kong3 gun3 tong3] /Längsperforierzylinder (S, Druckw)/
 
 # ID-d65az5H
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
@@ -264915,7 +264929,9 @@ US地產抵押危機 US地产抵押危机 [U S di4 chan3 di3 ya1 wei1 ji1] /US-H
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 畫筆 画笔 [hua4 bi3] /Pinsel (zum Malen) (S)/
 # Ver 2023-11-13T09:25:22Z nikolaus Stat-New >Verbesserung 
-畫筆 画笔 [hua4 bi3] /Pinsel (zum Malen) (S, Kunst)/
+# 畫筆 画笔 [hua4 bi3] /Pinsel (zum Malen) (S, Kunst)/
+# Ver 2026-12-26T12:32:33Z nikolaus Stat-New >Verbesserung 
+畫筆 画笔 [hua4 bi3] /Pinsel (zum Malen) (S, Kunst)/Zeichenstift, Malstift (S, Kunst)/
 
 # ID-d74LZ2Y
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
@@ -272371,7 +272387,9 @@ US地產抵押危機 US地产抵押危机 [U S di4 chan3 di3 ya1 wei1 ji1] /US-H
 
 # ID-d84Hr4W
 # Ver 2026-12-24T15:14:07Z nikolaus Stat-New >Neu
-輕浮的人 轻浮的人 [qing1 fu2 de5 ren2] /Leichtfuß, Liftikus (S)/
+# 輕浮的人 轻浮的人 [qing1 fu2 de5 ren2] /Leichtfuß, Liftikus (S)/
+# Ver 2026-12-26T08:02:55Z nikolaus Stat-New >Fehler
+輕浮的人 轻浮的人 [qing1 fu2 de5 ren2] /Leichtfuß, Luftikus (S)/
 
 # ID-d84HQ1G
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -322790,6 +322808,12 @@ X電容 X电容 [X dian4 rong2] /X-Kondensator (S, Tech)/
 # 性感帶 性感带 [xing4 gan3 dai4] /Erogene Zone (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 性感帶 性感带 [xing4 gan3 dai4] /Erogene Zone (S)/
+
+# ID-e54tl9U
+# Ver 2026-12-26T18:55:11Z nikolaus Stat-New >Neu
+# 顱骨測量學 颅骨测量学 [lu2 gu3 ce4 liang4 xue2] /Schädelvermessung, Kraniometrie (S)/
+# Ver 2026-12-26T18:58:25Z nikolaus Stat-New >Verbesserung
+顱骨測量學 颅骨测量学 [lu2 gu3 ce4 liang4 xue2] /Schädelvermessung, Kraniometrie (S, Anat)/
 
 # ID-e54uv5M
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -391224,7 +391248,9 @@ V形皮帶傳動 V形皮带传动 [V xing2 pi2 dai4 chuan2 dong4] /Keilriemenant
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 彩色筆 彩色笔 [cai3 se4 bi3] /Buntstift (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-彩色筆 彩色笔 [cai3 se4 bi3] /Buntstift (S)/
+# 彩色筆 彩色笔 [cai3 se4 bi3] /Buntstift (S)/
+# Ver 2026-12-26T12:33:31Z nikolaus Stat-New >Verbesserung 
+彩色筆 彩色笔 [cai3 se4 bi3] /Buntstift, Farbstift (S, Kunst)/
 
 # ID-f51fR0v
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
@@ -405381,7 +405407,9 @@ Ct機 Ct机 [C t ji1] /Computertomograph, CT (S, Med, Tech)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 調試標尺 调试标尺 [diao4 shi4 biao1 chi3] /Einrichteskala/
 # Ver 2022-03-30T12:03:17Z nikolaus Stat-New >Wortart
-調試標尺 调试标尺 [diao4 shi4 biao1 chi3] /Einrichteskala (S)/
+# 調試標尺 调试标尺 [diao4 shi4 biao1 chi3] /Einrichteskala (S)/
+# Ver 2026-12-26T15:08:46Z nikolaus Stat-New >Verbesserung
+調試標尺 调试标尺 [diao4 shi4 biao1 chi3] /Einrichteskala, Einstelllineal (S, Tech)/
 
 # ID-f70Oj0I
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -425460,6 +425488,10 @@ A計劃 A计划 [A ji4 hua4] /Der Superfighter (Film)/
 # Ver 2025-10-27T09:31:42Z nikolaus Stat-New >Verbesserung
 平衡法 平衡法 [ping2 heng2 fa3] /Ausschlagsverfahren (S, Tech)/
 
+# ID-f99co2q
+# Ver 2026-12-26T09:25:37Z nikolaus Stat-New >Neu
+第三星族恆星 第三星族恒星 [di4 san1 xing1 zu2 heng2 xing1] /Population-III-Sterne (S, Astron)/
+
 # ID-f99cG5e
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 遇上 遇上 [yu4 shang4] /treffen (u.E.) (V)/
@@ -436517,6 +436549,10 @@ v形皮帶 V形皮带 [v xing2 pi2 dai4] /Keilriemen (S, Tech)/
 # ID-g13Go6v
 # Ver 2021-10-31T12:06:55Z nikolaus Stat-Verif 004>4000+ neue Einträge
 蛁 蛁 [diao1] /Pomponia maculatiocollis (S)/
+
+# ID-g13GL4U
+# Ver 2026-12-26T18:36:43Z nikolaus Stat-New >Neu 
+顱蓋 颅盖 [lu2 gai4] /Schädelkappe (S, Anat)/
 
 # ID-g13GN8g
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -539424,6 +539460,10 @@ B級 B级 [B ji2] /B-Klasse (S)/
 # Ver 2023-11-27T08:47:20Z nikolaus Stat-New >Wortart 
 相互滲透 相互渗透 [xiang1 hu4 shen4 tou4] /gegenseitige Durchdringung (S)/
 
+# ID-h57YM7E
+# Ver 2026-12-26T09:26:38Z nikolaus Stat-New >Verbesserung 
+星族 星族 [xing1 zu2] /Sternpopulation (S, Astron)/
+
 # ID-h57YN9q
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 火花 火花 [huo3 hua1] /Funke, aufkeimen lassen, entfachen (u.E.) (S)/
@@ -542262,7 +542302,9 @@ B級 B级 [B ji2] /B-Klasse (S)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 顱相學 颅相学 [lu2 xiang1 xue2] /Phrenologie (u.E.) (S, Psych)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-顱相學 颅相学 [lu2 xiang1 xue2] /Phrenologie (S, Psych)/
+# 顱相學 颅相学 [lu2 xiang1 xue2] /Phrenologie (S, Psych)/
+# Ver 2026-12-26T19:01:19Z nikolaus Stat-New >verbesserung
+顱相學 颅相学 [lu2 xiang1 xue2] /Phrenologie, Schädellehre (S, Psych)/
 
 # ID-h61FD1N
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -569411,6 +569453,10 @@ BP機 BP机 [B P ji1] /Piepser (S)/
 # 九龍城 九龙城 [jiu3 long2 cheng2] /Kowloon City ( Bezirk von Hongkong ) (u.E.) (Eig, Geo)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 九龍城 九龙城 [jiu3 long2 cheng2] /Kowloon City (Bezirk von Hongkong) (Eig, Geo)/
+
+# ID-h99Ur0Y
+# Ver 2026-12-26T09:56:53Z nikolaus Stat-New >Neu
+綿棗兒屬 绵枣儿属 [mian2 zao3 er2 shu3] /Blausterne (lat: Scilla) (S, Bot)/
 
 # ID-h99Vj8S
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -610322,6 +610368,10 @@ X射線譜學 X射线谱学 [X she4 xian4 pu3 xue2] /Röntgenspektroskopie (S, P
 # 博物 博物 [bo2 wu4] /Naturkunde (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 博物 博物 [bo2 wu4] /Naturkunde (S)/
+
+# ID-i56yO0i
+# Ver 2026-12-26T10:02:47Z nikolaus Stat-New >Neu
+昏星 昏星 [hun1 xing1] /Abendstern (meist Venus) (S, Astron)/
 
 # ID-i56zr7U
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -694204,6 +694254,10 @@ R剋 R克 [R ke4] /Ronnagramm (Symbol Rg, Gewichtseinheit) (S, Phys)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 白壁无瑕 白壁无瑕 [bai2 bi4 wei1 xia2] /makellos (Adj)/vollkommen (Adj)/
 
+# ID-j73ih4j
+# Ver 2026-12-26T12:16:48Z nikolaus Stat-New >Neu
+繪圖平麵 绘图平面 [hui4 tu2 ping2 mian4] /Zeichenebene (S, Math)/
+
 # ID-j73im7A
 # Ver 2020-03-12T01:07:48Z Hustensaft Stat-New >http://www.ctrans.org/search.php?word=%E8%B0%83%E8%BD%AC&opts=&optext=%E4%B8%AD%E5%9B%BD%E8%AA%9E%E5%89%8D%E6%96%B9%E4%B8%80%E8%87%B4
 # 調轉 调转 [diao4 zhuan3] /die Richtung wechseln,/die Arbeit wechseln/
@@ -702386,7 +702440,9 @@ A片 A片 [A pian4] /Pornofilm, Film für Erwachsene (A=Adults) (S, Film)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 鮑爾油潤滑 鲍尔油润滑 [bao4 er3 you2 run4 hua2] /Bauerölschmierung (u.E.) (S, Tech)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-鮑爾油潤滑 鲍尔油润滑 [bao4 er3 you2 run4 hua2] /Bauerölschmierung (S, Tech)/
+# 鮑爾油潤滑 鲍尔油润滑 [bao4 er3 you2 run4 hua2] /Bauerölschmierung (S, Tech)/
+# Ver 2026-12-26T14:57:49Z nikolaus Stat-New >Verbesserung
+鮑爾油潤滑 鲍尔油润滑 [bao4 er3 you2 run4 hua2] /Bauer Ölschmierung (S, Tech)/
 
 # ID-j85jD3A
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -709469,7 +709525,9 @@ AD轉換器 AD转换器 [A D zhuan3 huan4 qi4] /AD-Wandler (S, Tech)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # BB式機組 BB式机组 [B B shi4 ji1 zu3] /Gummi-gegen-Gummi-Druckeinheit (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-BB式機組 BB式机组 [B B shi4 ji1 zu3] /Gummi-gegen-Gummi-Druckeinheit (S)/
+# BB式機組 BB式机组 [B B shi4 ji1 zu3] /Gummi-gegen-Gummi-Druckeinheit (S)/
+# Ver 2026-12-26T08:39:11Z nikolaus Stat-New >Verbesserung
+BB式機組 BB式机组 [B B shi4 ji1 zu3] /Gummi-gegen-Gummi-Druckeinheit (S, Druckw)/(Blanket-to-Blanket-System)/
 
 # ID-j95lL1O
 # Ver 2026-03-21T09:18:01Z nikolaus Stat-New >Neu
@@ -725840,6 +725898,10 @@ I型印刷機組 I型印刷机组 [I xing2 yin4 shua4 ji1 zu3] /I-Druckwerk (S, 
 # 底單 底单 [di3 dan1] /Beleg, Quittung (u.E.) (S, Wirtsch)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 底單 底单 [di3 dan1] /Beleg, Quittung (S, Wirtsch)/
+
+# ID-k17Sj8y
+# Ver 2026-12-26T09:45:32Z nikolaus Stat-New >Neu
+沃爾夫拉葉星 沃尔夫拉叶星 [wo4 er3 fu1 la1 ye4 xing1] /Wolf-Rayet-Sterne, WR-Sterne (S, Astron)/
 
 # ID-k17SZ6d
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -803215,6 +803277,10 @@ U池 U池 [U chi2] /Halfpipe (S)/
 # Ver 2021-10-31T12:06:55Z nikolaus Stat-Verif 004>4000+ neue Einträge
 嚉 嚉 [duo1] /alte Variante von 咄[duo1] (X)/
 
+# ID-l27KM9a
+# Ver 2026-12-26T18:25:17Z nikolaus Stat-New >Neu
+滅蟲人員 灭虫人员 [mie4 chong2 ren2 yuan2] /Kammerjäger, Schädlingsbekämpfer (S)/
+
 # ID-l27KS6m
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 歡宴 欢宴 [huan1 yan4] /Festgelage (u.E.) (S)/
@@ -852006,7 +852072,11 @@ DE匯流排開啟 DE汇流排开启 [D E hui4 liu2 pai2 kai1 qi3] /DE-Schiene of
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 腰果 腰果 [yao1 guo3] /Cashewnuss (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-腰果 腰果 [yao1 guo3] /Cashewnuss (S)/
+# 腰果 腰果 [yao1 guo3] /Cashewnuss (S)/
+# Ver 2026-12-26T15:03:20Z nikolaus Stat-New >Verbesserung
+# 腰果 腰果 [yao1 guo3] /Cashewnuss (S, Ess)/
+# Ver 2026-12-26T15:06:13Z nikolaus Stat-New >Verbesserung
+腰果 腰果 [yao1 guo3] /Cashewnuss (S, Ess)/Cashewbaum (lat: Anacardium occidentale) (S, Bot)/
 
 # ID-l95Tl5m
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -881854,6 +881924,10 @@ x射線研究 x射线研究 [x she4 xian4 yan2 jiu1] /röntgenologische Forschun
 # 王國之心 王国之心 [wang2 guo2 zhi1 xin1] /Kingdom Hearts/
 # Ver 2023-12-09T13:47:27Z nikolaus Stat-New >Verbesserung 
 王國之心 王国之心 [wang2 guo2 zhi1 xin1] /Kingdom Hearts (Video) (Spiel)/
+
+# ID-m38sM2N
+# Ver 2026-12-26T16:28:08Z nikolaus Stat-New >Neu 
+實際音高 实际音高 [shi2 ji4 yin1 gao1] /Kammerton (A 440 Hz) (S, Mus)/
 
 # ID-m38sR8J
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
@@ -912743,6 +912817,10 @@ QR快速剝離效應 QR快速剥离效应 [Q R kuai4 su4 bo1 li2 xiao4 ying4] /Q
 # 自由軟件 自由软件 [zi4 you2 ruan3 jian4] /Freie Software (S)/
 # Ver 2025-05-20T15:28:56Z nikolaus Stat-New >Verbesserung 
 自由軟件 自由软件 [zi4 you2 ruan3 jian4] /Freie Software (S, EDV)/
+
+# ID-m82TQ1F
+# Ver 2026-12-26T12:13:00Z nikolaus Stat-New >Neu
+繪圖工具 绘图工具 [hui4 tu2 gong1 ju4] /Zeichengerät, Zeichenutensil, Zeichenwerkzeig (S)/
 
 # ID-m82Uw8U
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -947055,7 +947133,9 @@ CD播放機 CD播放机 [C D bo1 fang4 ji1] /CD-Player (S)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 損害 损害 [sun3 hai4] /beeinträchtigen, schaden, schädigen, verletzen, Schaden zufügen (u.E.) (V)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-損害 损害 [sun3 hai4] /beeinträchtigen, schaden, schädigen, verletzen, Schaden zufügen (V)/
+# 損害 损害 [sun3 hai4] /beeinträchtigen, schaden, schädigen, verletzen, Schaden zufügen (V)/
+# Ver 2026-12-26T18:32:46Z nikolaus Stat-New >Verbesserung 
+損害 损害 [sun3 hai4] /beeinträchtigen, schaden, schädigen, verletzen, Schaden zufügen (V)/Schädigung (S)/
 
 # ID-n31Bo6s
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -972850,7 +972930,9 @@ delta變種病毒 delta变种病毒 [bian4 zhong3 bing4 du2] /Delta Variante (B.
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 害處 害处 [hai4 chu4] /Nachteil, Schaden (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-害處 害处 [hai4 chu4] /Nachteil, Schaden (S)/
+# 害處 害处 [hai4 chu4] /Nachteil, Schaden (S)/
+# Ver 2026-12-26T18:29:28Z nikolaus Stat-New >Verbesserung 
+害處 害处 [hai4 chu4] /Nachteil, Schaden, Schäden (S)/
 
 # ID-n66VO8W
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -986500,7 +986582,9 @@ DA匯流排閉合 DA汇流排闭合 [D A hui4 liu2 pai2 bi4 he2] /DA-Schiene ges
 # Ver 2022-11-06T08:25:20Z nikolaus Stat-New >Verbesserung
 # 傷害 伤害 [shang1 hai4] /Leid, Unheil (S)/Verletzung (S)/Voreingenommenheit (S)/schaden, schädigen (V)/schmerzen (V)/verletzen (V)/verletzt (Adj)/verwunden (V)/beleidigend (Adj)/
 # Ver 2025-12-17T21:49:15Z nikolaus Stat-New >Verbesserung
-傷害 伤害 [shang1 hai4] /Leid, Unheil (S)/Verletzung (S, Med)/Voreingenommenheit (S)/schaden, schädigen (V)/schmerzen (V)/verletzen (V)/verletzt (Adj)/verwunden (V)/beleidigend (Adj)/
+# 傷害 伤害 [shang1 hai4] /Leid, Unheil (S)/Verletzung (S, Med)/Voreingenommenheit (S)/schaden, schädigen (V)/schmerzen (V)/verletzen (V)/verletzt (Adj)/verwunden (V)/beleidigend (Adj)/
+# Ver 2026-12-26T18:31:57Z nikolaus Stat-New >Verbesserung 
+傷害 伤害 [shang1 hai4] /Leid, Unheil, Schädigung (S)/Verletzung (S, Med)/Voreingenommenheit (S)/schaden, schädigen (V)/schmerzen (V)/verletzen (V)/verletzt (Adj)/verwunden (V)/beleidigend (Adj)/
 
 # ID-n85Lq2I
 # Ver 2026-03-30T19:58:39Z nikolaus Stat-New >Neu
@@ -1056767,7 +1056851,9 @@ X射線光電子光譜學 X射线光电子光谱学 [X she4 xian4 guang1 dian4 z
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 概率 概率 [gai4 lü4] /Wahrscheinlichkeit (S)/
 # Ver 2019-11-30T15:29:44Z nikolaus Stat-New >mathematischer Begriff
-概率 概率 [gai4 lü4] /Wahrscheinlichkeit (S, Math)/
+# 概率 概率 [gai4 lü4] /Wahrscheinlichkeit (S, Math)/
+# Ver 2026-12-26T13:42:59Z nikolaus Stat-New >Verbesserung 
+概率 概率 [gai4 lü4] /Wahrscheinlichkeit (S, Math)/wahrscheinlich (Adj, Math)/
 
 # ID-o86Fb6m
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -1063053,7 +1063139,9 @@ X射線光電子光譜學 X射线光电子光谱学 [X she4 xian4 guang1 dian4 z
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 扁針針排 扁针针排 [bian3 zhen1 zhen1 pai2] /Flachnadelstreifen (u.E.) (S, Tech)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-扁針針排 扁针针排 [bian3 zhen1 zhen1 pai2] /Flachnadelstreifen (S, Tech)/
+# 扁針針排 扁针针排 [bian3 zhen1 zhen1 pai2] /Flachnadelstreifen (S, Tech)/
+# Ver 2026-12-26T15:11:54Z nikolaus Stat-New >Verbesserung
+扁針針排 扁针针排 [bian3 zhen1 zhen1 pai2] /flache Nadelreihe (S, Tech)/
 
 # ID-o95fx4w
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
