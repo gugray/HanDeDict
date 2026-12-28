@@ -1,7 +1,7 @@
 ﻿# HanDeDict
 # Kollaborativ entwickeltes, freies chinesisch-deutsches Wörterbuch
 # Veröffentlicht von Gábor L Ugray
-# Datenstand: 2026-12-27T02:30:01Z
+# Datenstand: 2026-12-28T02:30:01Z
 #
 # Lizenz: CC-BY-SA 3.0
 # https://creativecommons.org/licenses/by-sa/3.0/deed.de
@@ -4756,7 +4756,9 @@ DNA測試 DNA测试 [D N A ce4 shi4] /DNA-Test (S, Med)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 傳真機 传真机 [chuan2 zhen1 ji1] /Faxmaschine (u.E.) (S, EDV)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-傳真機 传真机 [chuan2 zhen1 ji1] /Faxmaschine (S, EDV)/
+# 傳真機 传真机 [chuan2 zhen1 ji1] /Faxmaschine (S, EDV)/
+# Ver 2026-12-27T08:26:28Z nikolaus Stat-New >Verbesserung 
+傳真機 传真机 [chuan2 zhen1 ji1] /Faxmaschine, Faxgerät (S, EDV)/
 
 # ID-a06Ej1W
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -7461,7 +7463,9 @@ DNA測試 DNA测试 [D N A ce4 shi4] /DNA-Test (S, Med)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 彩色電視機 彩色电视机 [cai3 se4 dian4 shi4 ji1] /Farbfernseher (S)/
 # Ver 2026-11-03T16:34:16Z nikolaus Stat-New >Verbesserung 
-彩色電視機 彩色电视机 [cai3 se4 dian4 shi4 ji1] /Farbfernseher (S, Tech)/
+# 彩色電視機 彩色电视机 [cai3 se4 dian4 shi4 ji1] /Farbfernseher (S, Tech)/
+# Ver 2026-12-27T08:23:05Z nikolaus Stat-New >Verbesserung 
+彩色電視機 彩色电视机 [cai3 se4 dian4 shi4 ji1] /Farbfernseher, Farbfernsehgerät (S, Tech)/
 
 # ID-a10xH2Z
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -33003,7 +33007,9 @@ BB式滾筒結構 BB式滚筒结构 [B B shi4 gun3 tong3 jie2 gou4] /Gummigummi 
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 和聲 和声 [he2 sheng1] /Harmonik (u.E.) (S, Mus)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-和聲 和声 [he2 sheng1] /Harmonik (S, Mus)/
+# 和聲 和声 [he2 sheng1] /Harmonik (S, Mus)/
+# Ver 2026-12-27T22:01:35Z nikolaus Stat-New >Verbesserung 
+和聲 和声 [he2 sheng1] /Harmonik, Harmonielehre (S, Mus)/
 
 # ID-a45MW3c
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -55954,7 +55960,9 @@ U盤 U盘 [U pan2] /Memory stick (S, EDV)/USB-Stick (S, EDV)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 計時員 计时员 [ji4 shi2 yuan2] /Zeitmesser (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-計時員 计时员 [ji4 shi2 yuan2] /Zeitmesser (S)/
+# 計時員 计时员 [ji4 shi2 yuan2] /Zeitmesser (S)/
+# Ver 2026-12-27T09:23:22Z nikolaus Stat-New >Verbesserung 
+計時員 计时员 [ji4 shi2 yuan2] /Zeitmesser (S, Tech)/
 
 # ID-a78oL1w
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -87083,7 +87091,9 @@ X線 X线 [X xian4] /Röntgenstrahl, Röntgenstrahlung (S, Med)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 協調 协调 [xie2 tiao2] /harmonisieren (V)/in Einklang, harmonisch, koordiniert, abgestimmt (V)/
 # Ver 2020-09-19T14:14:25Z nikolaus Stat-New >Verbesserung 
-協調 协调 [xie2 tiao2] /harmonisieren (V)/im Einklang (S) /harmonisch, koordiniert, abgestimmt (Adj)/
+# 協調 协调 [xie2 tiao2] /harmonisieren (V)/im Einklang (S) /harmonisch, koordiniert, abgestimmt (Adj)/
+# Ver 2026-12-27T22:04:41Z nikolaus Stat-New >Verbesserung 
+協調 协调 [xie2 tiao2] /harmonisieren (V)/im Einklang (S)/Harmonisierung (S)/harmonisch, koordiniert, abgestimmt (Adj)/
 
 # ID-b22mG7M
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -175696,6 +175706,10 @@ mm地面以上 mm地面以上 [m m di4 mian4 yi3 shang4] /mm Höhe über Boden (
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 粒 粒 [li4] /Korn; Körnchen (S)/ZEW für kleine runde Dinge (Zähl)/
 
+# ID-c48Vl1e
+# Ver 2026-12-27T09:19:31Z nikolaus Stat-New >Neu 
+備用機 备用机 [bei4 yong4 ji1] /Ersatzgerät, Zweitgerät, Reservegerät (S, Tech)/
+
 # ID-c48Vq4X
 # Ver 2023-10-21T16:11:55Z nikolaus Stat-New >Neu
 成功故事 成功故事 [cheng2 gong1 gu4 shi4] /Erfolgsgeschichte (S)/
@@ -178906,7 +178920,9 @@ y坐標 y坐标 [y zuo4 biao1] /y-Koordinate (S, Math)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 計時器 计时器 [ji4 shi2 qi4] /Küchenwecker (u.E.) (S)/Zeitmesser (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-計時器 计时器 [ji4 shi2 qi4] /Küchenwecker (S)/Zeitmesser (S)/
+# 計時器 计时器 [ji4 shi2 qi4] /Küchenwecker (S)/Zeitmesser (S)/
+# Ver 2026-12-27T09:22:04Z nikolaus Stat-New >Verbesserung 
+計時器 计时器 [ji4 shi2 qi4] /Küchenwecker (S, Tech)/Zeitmesser, Zeitmessgerät (S, Tech)/
 
 # ID-c53yM4K
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -224053,6 +224069,10 @@ CCI計算機控制油墨裝置 CCI计算机控制油墨装置 [C C I ji4 suan4 j
 # Ver 2025-11-14T09:59:45Z nikolaus Stat-New >Verbesserung
 在線顯影機 在线显影机 [zai4 xian4 xian3 ying3 ji1] /Online-Entwicklungsmaschine (Foto) (S, Tech)/
 
+# ID-d16Qc0f
+# Ver 2026-12-27T17:35:31Z nikolaus Stat-New >Neu
+淡水豚 淡水豚 [dan4 shui3 tun2] /Süßwasserdelfin, Flussdelfin (S, Zool)/
+
 # ID-d16Rj3W
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 鬆獅犬 松狮犬 [song1 shi1 quan3] /Chow-Chow  < chin. Hund &gt (u.E.) (S, Bio)/
@@ -256255,6 +256275,10 @@ US地產抵押危機 US地产抵押危机 [U S di4 chan3 di3 ya1 wei1 ji1] /US-H
 # Ver 2021-11-20T09:33:47Z nikolaus Stat-New >Wortart
 鑲 镶 [xiang1] /auslegen, einlegen (V)/einschließen, lagern (V)/Grat (S)/
 
+# ID-d62jN3Y
+# Ver 2026-12-27T13:20:34Z nikolaus Stat-New >Neu
+阿貝爾環 阿贝尔环 [a1 bei4 er3 huan2] /abelscher Ring (S, Math)/
+
 # ID-d62kF1X
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 走神 走神 [zou3 shen2] /Geistesabwesenheit (u.E.) (S)/
@@ -264125,6 +264149,10 @@ US地產抵押危機 US地产抵押危机 [U S di4 chan3 di3 ya1 wei1 ji1] /US-H
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 特別津貼 特别津贴 [te4 bie2 jin1 tie1] /Sondervergütung (S)/
 
+# ID-d73vN3L
+# Ver 2026-12-27T21:52:32Z nikolaus Stat-New >Neu
+交沸石 交沸石 [jiao1 fei4 shi2] /Harmotom (Mineral), Andreasbergolith, Kreuzzeolith (S, Geol)/
+
 # ID-d73wm6o
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 文法家 文法家 [wen2 fa3 jia1] /Grammatiker (u.E.) (S)/
@@ -265198,6 +265226,10 @@ US地產抵押危機 US地产抵押危机 [U S di4 chan3 di3 ya1 wei1 ji1] /US-H
 # 舅父 舅父 [jiu4 fu4] /Onkel (mütterlicherseits) (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 舅父 舅父 [jiu4 fu4] /Onkel (mütterlicherseits) (S)/
+
+# ID-d75eK2z
+# Ver 2026-12-27T13:52:41Z nikolaus Stat-New >Neu
+管式空氣預熱器 管式空气预热器 [guan3 shi4 kong1 qi4 yu4 re4 qi4] /Röhrenluvo, Röhrenluftvorwärmer (S, Tech)/
 
 # ID-d75fb9i
 # Ver 2025-01-14T21:09:24Z nikolaus Stat-New >Neu
@@ -269700,6 +269732,10 @@ US地產抵押危機 US地产抵押危机 [U S di4 chan3 di3 ya1 wei1 ji1] /US-H
 # 路易·康 路易·康 [lu4 yi4 · kang1] /Louis Kahn  < Architekt &gt (u.E.) (Eig, Pers, 1901 - 1974)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 路易·康 路易·康 [lu4 yi4 · kang1] /Louis Kahn (Architekt) (Eig, Pers, 1901 - 1974)/
+
+# ID-d81ip1K
+# Ver 2026-12-27T17:54:24Z nikolaus Stat-New >Neu
+河流下游 河流下游 [he2 liu2 xia4 you2] /Flussunterlauf (S, Geo)/
 
 # ID-d81iw1x
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -305525,6 +305561,10 @@ GOOGLE的容量為1G的郵箱 GOOGLE的容量为1G的邮箱 [G O O G L E de5 ron
 # Ver 2025-11-23T12:05:52Z nikolaus Stat-New >Verbesserung
 使用費 使用费 [shi3 yong4 fei4] /Gebrauchsvergütung (S, Rechtsw)/
 
+# ID-e30TW4U
+# Ver 2026-12-27T13:18:35Z nikolaus Stat-New >Neu
+交換環 交换环 [jiao1 huan4 huan2] /kommutativer Ring (S, Math)/
+
 # ID-e30UD4S
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 載入史冊 载入史册 [zai4 ru4 shi3 ce4] /in die Geschichte eingehen (u.E.)/
@@ -318701,6 +318741,10 @@ X電容 X电容 [X dian4 rong2] /X-Kondensator (S, Tech)/
 # Ver 2020-06-07T11:50:41Z nikolaus Stat-New >Verbesserung 
 仰慕 仰慕 [yang3 mu4] /bewundern (V)/
 
+# ID-e48YV7A
+# Ver 2026-12-27T14:00:33Z nikolaus Stat-New >Neu
+管蟲 管虫 [guan3 chong2] /Röhrenwurm, Röhrenwürmer (S, Zool)/
+
 # ID-e48ZE8c
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
 # 噯 嗳 [ai3] /nein! nicht doch! <abwehrend, ablehnend, zurückweisend&gt (Int)/
@@ -323922,6 +323966,10 @@ X電容 X电容 [X dian4 rong2] /X-Kondensator (S, Tech)/
 # 四千一百七十一 四千一百七十一 [si4 qian1 yi1 bai3 qi1 shi2 yi1] /4171 (viertausendeinhunderteinundsiebzig) (u.E.)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 四千一百七十一 四千一百七十一 [si4 qian1 yi1 bai3 qi1 shi2 yi1] /4171 (viertausendeinhunderteinundsiebzig)/
+
+# ID-e55Ty4i
+# Ver 2026-12-27T17:26:06Z nikolaus Stat-New >Neu
+河鱸 河鲈 [he2 lu2] /Flussbarsch (lat: Perca fluviatilis) (S, Zool)/(ugs) Kretzer, Schratze (S, Zool)/
 
 # ID-e55Ua8U
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -343517,7 +343565,9 @@ A柱 A柱 [A zhu4] /A-Säule (S, Kfz)/
 # Ver 2022-01-07T15:09:41Z nikolaus Stat-New >Wortart
 # 下游 下游 [xia4 you2] /flussabwärts (Adv)/Downstream (Chem)/
 # Ver 2025-09-16T08:33:17Z nikolaus Stat-New >Verbesserung
-下游 下游 [xia4 you2] /flussabwärts, flussab (Adv)/Unterlauf (eines Flusses) (S, Geo)/
+# 下游 下游 [xia4 you2] /flussabwärts, flussab (Adv)/Unterlauf (eines Flusses) (S, Geo)/
+# Ver 2026-12-27T17:55:30Z nikolaus Stat-New >Verbesserung 
+下游 下游 [xia4 you2] /flussabwärts, flussab (Adv)/Unterlauf, Flussunterlauf (S, Geo)/
 
 # ID-e84jE3g
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -392734,7 +392784,9 @@ V形皮帶傳動 V形皮带传动 [V xing2 pi2 dai4 chuan2 dong4] /Keilriemenant
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 鱺 鲡 [li2] /Aal (S, Bio)/
 # Ver 2020-01-11T10:50:38Z nikolaus Stat-New >Verbesserung
-鱺 鲡 [li2] /Aal (S, Zool)/
+# 鱺 鲡 [li2] /Aal (S, Zool)/
+# Ver 2026-12-27T17:18:25Z nikolaus Stat-New >Verbesserung 
+鱺 鲡 [li2] /verwendet in 鳗鲡[man2 li2] (X)/
 
 # ID-f53tX6C
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
@@ -397762,7 +397814,9 @@ X光散射 X光散射 [X guang1 san4 she4] /Röntgenbeugung, Röntgenstreuung (S
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 河汊 河汊 [he2 cha4] /Flussarm, Flussverzweigung (S)/
 # Ver 2025-11-20T10:22:09Z nikolaus Stat-New >Verbesserung
-河汊 河汊 [he2 cha4] /Flussarm, Flussverzweigung (S, Geo)/
+# 河汊 河汊 [he2 cha4] /Flussarm, Flussverzweigung (S, Geo)/
+# Ver 2026-12-27T17:40:30Z nikolaus Stat-New >Verbesserung 
+河汊 河汊 [he2 cha4] /Flussarm, Flussverzweigung (S, Geo)/Flussgabelung (S, Geo)/
 
 # ID-f60jq3e
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -404254,7 +404308,9 @@ Ct機 Ct机 [C t ji1] /Computertomograph, CT (S, Med, Tech)/
 # Ver 2020-06-10T20:51:51Z nikolaus Stat-New >Verbesserung 
 # 憂悶 忧闷 [you1 men4] /Kummer, Gram (V)/bekümmert, sorgenvoll (Adj)/
 # Ver 2022-11-26T14:42:16Z nikolaus Stat-New >Verbesserung
-憂悶 忧闷 [you1 men4] /Kummer, Gram (S)/bekümmert, sorgenvoll (Adj)/
+# 憂悶 忧闷 [you1 men4] /Kummer, Gram (S)/bekümmert, sorgenvoll (Adj)/
+# Ver 2026-12-27T21:42:05Z nikolaus Stat-New >Verbesserung 
+憂悶 忧闷 [you1 men4] /Kummer, Gram (S,  Pdych)/(alt) Harm (S)/bekümmert, sorgenvoll (Adj)/
 
 # ID-f69oy0N
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -408767,7 +408823,9 @@ Ct機 Ct机 [C t ji1] /Computertomograph, CT (S, Med, Tech)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 彩電 彩电 [cai3 dian4] /Farbfernsehen (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-彩電 彩电 [cai3 dian4] /Farbfernsehen (S)/
+# 彩電 彩电 [cai3 dian4] /Farbfernsehen (S)/
+# Ver 2026-12-27T08:24:23Z nikolaus Stat-New >Verbesserung 
+彩電 彩电 [cai3 dian4] /Farbfernsehen, Farbfernsehgerät (S, Tech)/
 
 # ID-f75FE8f
 # Ver 2026-01-19T09:53:24Z nikolaus Stat-New >Neu
@@ -449000,7 +449058,9 @@ v形皮帶 V形皮带 [v xing2 pi2 dai4] /Keilriemen (S, Tech)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 熒光管 荧光管 [ying2 guang1 guan3] /Leuchtstoffröhre (u.E.) (S, Tech)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-熒光管 荧光管 [ying2 guang1 guan3] /Leuchtstoffröhre (S, Tech)/
+# 熒光管 荧光管 [ying2 guang1 guan3] /Leuchtstoffröhre (S, Tech)/
+# Ver 2026-12-27T14:03:06Z nikolaus Stat-New >Verbesserung 
+熒光管 荧光管 [ying2 guang1 guan3] /Leuchtstoffröhre, Röhrenlampe (S, Tech)/
 
 # ID-g31JE3v
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -459009,7 +459069,9 @@ H型印刷機組 H型印刷机组 [H xing2 yin4 shua4 ji1 zu3] /H-Druckwerk (S, 
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 無害 无害 [wu2 hai4] /harmlos, unverfänglich/Arglosigkeit (S)/Unschuld (S)/
 # Ver 2021-12-25T14:43:39Z nikolaus Stat-New >Wortart
-無害 无害 [wu2 hai4] /harmlos, unverfänglich (Adj)/Arglosigkeit (S)/Unschuld (S)/
+# 無害 无害 [wu2 hai4] /harmlos, unverfänglich (Adj)/Arglosigkeit (S)/Unschuld (S)/
+# Ver 2026-12-27T21:43:58Z nikolaus Stat-New >Verbesserung 
+無害 无害 [wu2 hai4] /harmlos, unverfänglich (Adj)/Harmlosigkeit (S)/Arglosigkeit (S)/Unschuld (S)/
 
 # ID-g45DH7l
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -465185,7 +465247,9 @@ H型印刷機組 H型印刷机组 [H xing2 yin4 shua4 ji1 zu3] /H-Druckwerk (S, 
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 血壓計 血压计 [xie3 ya1 ji4] /Blutdruckmesser (S)/
 # Ver 2023-01-10T17:44:27Z nikolaus Stat-New >Verbesserung 
-血壓計 血压计 [xie3 ya1 ji4] /Blutdruckmesser (S, Med)/
+# 血壓計 血压计 [xie3 ya1 ji4] /Blutdruckmesser (S, Med)/
+# Ver 2026-12-27T08:58:54Z nikolaus Stat-New >Erweiterung
+血壓計 血压计 [xie3 ya1 ji4] /Blutdruckmesser, Blutdruckmessgerät (S, Med)/
 
 # ID-g53Tr9Q
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -504176,7 +504240,9 @@ UV幅射器 UV幅射器 [U V fu2 she4 qi4] /UV-Strahler (S, Tech)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 搖枕弔 摇枕吊 [yao2 zhen3 diao4] /Knochen (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-搖枕弔 摇枕吊 [yao2 zhen3 diao4] /Knochen (S)/
+# 搖枕弔 摇枕吊 [yao2 zhen3 diao4] /Knochen (S)/
+# Ver 2026-12-27T14:48:26Z nikolaus Stat-New >Verbesserung 
+搖枕弔 摇枕吊 [yao2 zhen3 diao4] /Wiegenpendel (S, Tech)/
 
 # ID-h07FY5R
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -517212,7 +517278,9 @@ B級 B级 [B ji2] /B-Klasse (S)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 數碼彩電 数码彩电 [shu4 ma5 cai3 dian4] /Digital TV,  digitales Fernsehen, digitales Farbfernsehen (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-數碼彩電 数码彩电 [shu4 ma5 cai3 dian4] /Digital TV, digitales Fernsehen, digitales Farbfernsehen (S)/
+# 數碼彩電 数码彩电 [shu4 ma5 cai3 dian4] /Digital TV, digitales Fernsehen, digitales Farbfernsehen (S)/
+# Ver 2026-12-27T08:22:29Z nikolaus Stat-New >Verbesserung 
+數碼彩電 数码彩电 [shu4 ma5 cai3 dian4] /Digital TV, digitales Fernsehen, digitales Farbfernsehen (S, Tech)/
 
 # ID-h26Bj4o
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -541102,7 +541170,9 @@ B級 B级 [B ji2] /B-Klasse (S)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 制藥企業 制药企业 [zhi4 yao4 qi3 ye4] /Pharmabetrieb (u.E.) (S, Wirtsch)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-制藥企業 制药企业 [zhi4 yao4 qi3 ye4] /Pharmabetrieb (S, Wirtsch)/
+# 制藥企業 制药企业 [zhi4 yao4 qi3 ye4] /Pharmabetrieb (S, Wirtsch)/
+# Ver 2026-12-27T22:09:17Z nikolaus Stat-New >Verbesserung 
+制藥企業 制药企业 [zhi4 yao4 qi3 ye4] /Pharmabetrieb, Pharmafirma (S, Wirtsch)/
 
 # ID-h59Yc9t
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -551010,7 +551080,9 @@ DE匯流排拉緊 DE汇流排拉紧 [D E hui4 liu2 pai2 la1 jin3] /DE-Schiene ge
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 閃光燈 闪光灯 [shan3 guang1 deng1] /Blinker (u.E.) (S, Tech)/Blitz (u.E.) (S)/Blitzlampe (u.E.) (S)/Blitzlicht (u.E.) (S)/Flash (u.E.) (S)/Leuchte (u.E.) (S)/Leuchten (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-閃光燈 闪光灯 [shan3 guang1 deng1] /Blinker (S, Tech)/Blitz (S)/Blitzlampe (S)/Blitzlicht (S)/Flash (S)/Leuchte (S)/Leuchten (S)/
+# 閃光燈 闪光灯 [shan3 guang1 deng1] /Blinker (S, Tech)/Blitz (S)/Blitzlampe (S)/Blitzlicht (S)/Flash (S)/Leuchte (S)/Leuchten (S)/
+# Ver 2026-12-27T08:02:53Z nikolaus Stat-New >Verbesserung 
+閃光燈 闪光灯 [shan3 guang1 deng1] /Blinker (S, Tech)/Blitz, Blitzlampe (S)/Blitzlicht, Blitzgerät (S)/Flash (S)/Leuchte (S)/Leuchten (S)/
 
 # ID-h74au8T
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -578314,7 +578386,9 @@ N乙酰神經氨酸 N乙酰神经氨酸 [N yi3 xian1 shen2 jing1 an1 suan1] /N-A
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 鑽孔器 钻孔器 [zuan1 kong3 qi4] /Bohrer (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-鑽孔器 钻孔器 [zuan1 kong3 qi4] /Bohrer (S)/
+# 鑽孔器 钻孔器 [zuan1 kong3 qi4] /Bohrer (S)/
+# Ver 2026-12-27T09:02:11Z nikolaus Stat-New >Verbesserung 
+鑽孔器 钻孔器 [zuan1 kong3 qi4] /Bohrer, Bohrgerät (S, Tech)/
 
 # ID-i12vx3P
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -583217,6 +583291,10 @@ N乙酰神經氨酸 N乙酰神经氨酸 [N yi3 xian1 shen2 jing1 an1 suan1] /N-A
 # ID-i19fr6u
 # Ver 2021-10-31T12:06:55Z nikolaus Stat-Verif 004>4000+ neue Einträge
 秬 秬 [ju4] /schwarze Hirse (S, Ess)/
+
+# ID-i19fK1g
+# Ver 2026-12-27T21:54:57Z nikolaus Stat-New >Neu
+哈馬丹風 哈马丹风 [ha1 ma3 dan1 feng1] /Harmattan (trockener Saharawind) (S, Met)/
 
 # ID-i19fR9W
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -593501,7 +593579,9 @@ Y染色體 Y染色体 [Y ran3 se4 ti3] /Y-Chromosom (S, Bio)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 結膜 结膜 [jie2 mo4] /Bindehaut (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-結膜 结膜 [jie2 mo4] /Bindehaut (S)/
+# 結膜 结膜 [jie2 mo4] /Bindehaut (S)/
+# Ver 2026-12-27T10:57:55Z nikolaus Stat-New >Verbesserung
+結膜 结膜 [jie2 mo4] /Bindehaut (lat: Conjunctiva) (S, Anat)/
 
 # ID-i33AO8B
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
@@ -615603,7 +615683,9 @@ ccd電荷耦合器件照相機 CCD电荷耦合器件照相机 [c c d dian4 he2 o
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 充電器 充电器 [chong1 dian4 qi4] /Ladegerät/
 # Ver 2024-02-20T08:14:16Z nikolaus Stat-New >Verbesserung 
-充電器 充电器 [chong1 dian4 qi4] /Ladegerät (S, Tech)/
+# 充電器 充电器 [chong1 dian4 qi4] /Ladegerät (S, Tech)/
+# Ver 2026-12-27T08:54:44Z nikolaus Stat-New >Verbesserung 
+充電器 充电器 [chong1 dian4 qi4] /Ladegerät, Aufladegerät (S, Tech)/
 
 # ID-i63ZW2y
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -615822,6 +615904,10 @@ ccd電荷耦合器件照相機 CCD电荷耦合器件照相机 [c c d dian4 he2 o
 # 通孔 通孔 [tong1 kong3] /Durchgangsbohrung, Durchgangsloch (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 通孔 通孔 [tong1 kong3] /Durchgangsbohrung, Durchgangsloch (S)/
+
+# ID-i64kz2T
+# Ver 2026-12-27T17:44:43Z nikolaus Stat-New >Neu 
+河流名稱 河流名称 [he2 liu2 ming2 cheng1] /Name des Flusses, Flussname (S)/
 
 # ID-i64kD6v
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -630997,7 +631083,9 @@ CAS號 CAS号 [C A S hao4] /CAS-Nummer (S, Chem)/Chemical Abstract Services Chem
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 鰻鱺 鳗鲡 [man2 li2] /Aal, Flussaal (Eig, Geo)/
 # Ver 2020-01-11T10:49:02Z nikolaus Stat-New >Verbesserung
-鰻鱺 鳗鲡 [man2 li2] /Aal, Flussaal (S, Zool)/
+# 鰻鱺 鳗鲡 [man2 li2] /Aal, Flussaal (S, Zool)/
+# Ver 2026-12-27T17:20:42Z nikolaus Stat-New >Verbesserung 
+鰻鱺 鳗鲡 [man2 li2] /Aal, Aale (S, Zool)/Flussaal, Flussaale (S, Zool)/
 
 # ID-i85ZR8T
 # Ver 2023-10-30T21:04:57Z nikolaus Stat-New >Neu
@@ -640051,7 +640139,9 @@ IT系統經紀師 IT系统经纪师 [I T xi4 tong3 jing1 ji4 shi1] /IT-Systemkau
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 彩色電視 彩色电视 [cai3 se4 dian4 shi4] /Farbfernsehen (u.E.) (S, Tech)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-彩色電視 彩色电视 [cai3 se4 dian4 shi4] /Farbfernsehen (S, Tech)/
+# 彩色電視 彩色电视 [cai3 se4 dian4 shi4] /Farbfernsehen (S, Tech)/
+# Ver 2026-12-27T08:21:59Z nikolaus Stat-New >Verbesserung 
+彩色電視 彩色电视 [cai3 se4 dian4 shi4] /Farbfernsehen, Farbfernsehgerät (S, Tech)/
 
 # ID-i98yI6B
 # Ver 2021-10-31T12:06:55Z nikolaus Stat-Verif 004>4000+ neue Einträge
@@ -656481,7 +656571,9 @@ V型腱鞘炎 V型腱鞘炎 [V xing2 jian4 qiao4 yan2] /V-Phlegmone (eitrische E
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 上游 上游 [shang4 you2] /Oberlauf (S)/
 # Ver 2025-03-17T14:53:46Z BiGF00T Stat-New >neue Bedeutung
-上游 上游 [shang4 you2] /Oberlauf (S)/Upstream (S, EDV)/
+# 上游 上游 [shang4 you2] /Oberlauf (S)/Upstream (S, EDV)/
+# Ver 2026-12-27T17:52:57Z nikolaus Stat-New >Verbesserung 
+上游 上游 [shang4 you2] /Oberlauf, Flussoberlauf (S, Geo)/Upstream (S, EDV)/
 
 # ID-j21lm7X
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -677456,6 +677548,10 @@ X光照片 X光照片 [X guang1 zhao4 pian4] /Röntgenaufnahme (S)/
 # Ver 2021-01-23T14:25:28Z nikolaus Stat-New >Verbesserung
 儉 俭 [jian3] /einfach, bedürfnislos (Adj)/beherrscht (Adj)/
 
+# ID-j50gT3Q
+# Ver 2026-12-27T13:55:21Z nikolaus Stat-New >Neu
+管狀水準泡 管状水准泡 [guan3 zhuang4 shui3 zhun3 pao4] /Röhrenlibelle (S, Tech)/
+
 # ID-j50hz1N
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 上帝也瘋狂 上帝也疯狂 [shang4 di4 ye3 feng1 kuang2] /Populous (u.E.)/
@@ -691499,6 +691595,10 @@ R剋 R克 [R ke4] /Ronnagramm (Symbol Rg, Gewichtseinheit) (S, Phys)/
 # 公開銷售 公开销售 [gong1 kai1 xiao1 shou4] /Auktion (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 公開銷售 公开销售 [gong1 kai1 xiao1 shou4] /Auktion (S)/
+
+# ID-j69kw8z
+# Ver 2026-12-27T09:16:58Z nikolaus Stat-New >Neu
+副機 副机 [fu4 ji1] /Nebengerät, Zweitgerät (S, Tech)/
 
 # ID-j69kO2R
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -754466,6 +754566,10 @@ ANSI標準代號 ANSI标准代号 [A N S I biao1 zhun3 dai4 hao4] /ANSI-Code (S,
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 感觸 感触 [gan3 chu4] /(sensorisches) Gefühl (S)/Eindrücke (S)/
 
+# ID-k59kV7p
+# Ver 2026-12-27T14:10:09Z nikolaus Stat-New >Neu
+隆頭蛛科 隆头蛛科 [long2 tou2 zhu1 ke1] /Röhrenspinnen (lat: Eresidae) (S, Zool)/
+
 # ID-k59lj2g
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 車爾尼雪夫斯基 车尔尼雪夫斯基 [che1 er3 ni2 xue3 fu1 si1 ji1] /Nikolai Gawrilowitsch Tschernyschewski (u.E.) (Eig, Pers, 1828 - 1889)/
@@ -756275,6 +756379,10 @@ ANSI標準代號 ANSI标准代号 [A N S I biao1 zhun3 dai4 hao4] /ANSI-Code (S,
 # 在室內 在室内 [zai4 shi4 nei4] /innen/
 # Ver 2021-12-19T09:25:07Z nikolaus Stat-New >Wortart
 在室內 在室内 [zai4 shi4 nei4] /innen (Adv)/
+
+# ID-k61KS8y
+# Ver 2026-12-27T17:49:28Z nikolaus Stat-New >Neu
+河輪 河轮 [he2 lun2] /Flussfahrt (S, Naut)/
 
 # ID-k61KV7P
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -772714,7 +772822,9 @@ CRT陰極射線管曝光機 CRT阴极射线管曝光机 [C R T yin1 ji2 she4 xia
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 鸌形目 鹱形目 [hu4 xing2 mu4] /Röhrennasen/
 # Ver 2024-07-20T15:08:09Z nikolaus Stat-New >Verbesserung 
-鸌形目 鹱形目 [hu4 xing2 mu4] /Röhrennasen (Procellariiformes) (S, Zool)/
+# 鸌形目 鹱形目 [hu4 xing2 mu4] /Röhrennasen (Procellariiformes) (S, Zool)/
+# Ver 2026-12-27T14:09:09Z nikolaus Stat-New >Verbesserung 
+鸌形目 鹱形目 [hu4 xing2 mu4] /Röhrennasen (lat: Procellariiformes) (S, Zool)/
 
 # ID-k84xc5N
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -841297,7 +841407,9 @@ CRT電子搶 CRT电子抢 [C R T dian4 zi3 qiang3] /Kathodenstrahlröhre (S, Tec
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 長骨 长骨 [chang2 gu3] /langer Knochen (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-長骨 长骨 [chang2 gu3] /langer Knochen (S)/
+# 長骨 长骨 [chang2 gu3] /langer Knochen (S)/
+# Ver 2026-12-27T14:04:52Z nikolaus Stat-New >Verbesserung 
+長骨 长骨 [chang2 gu3] /langer Knochen, Röhrenknochen (S, Anat)/
 
 # ID-l80Mv1g
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -858646,7 +858758,9 @@ DE匯流排開啟 DE汇流排开启 [D E hui4 liu2 pai2 kai1 qi3] /DE-Schiene of
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 慼 戚 [qi1] /Gram, Kummer (u.E.) (S)/beschämt (u.E.) (Adj)/Qi (u.E.) (Eig, Fam)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-慼 戚 [qi1] /Gram, Kummer (S)/beschämt (Adj)/Qi (Eig, Fam)/
+# 慼 戚 [qi1] /Gram, Kummer (S)/beschämt (Adj)/Qi (Eig, Fam)/
+# Ver 2026-12-27T21:40:24Z nikolaus Stat-New >Verbesserung 
+慼 戚 [qi1] /Gram, Kummer (S, Psych)/(alt) Harm (S)/beschämt (Adj)/Qi (Eig, Fam)/
 
 # ID-m05kS1N
 # Ver 2024-08-17T07:27:50Z nikolaus Stat-New >Verbesserung 
@@ -861798,7 +861912,9 @@ DAX指數 DAX指数 [D A X zhi3 shu4] /DAX (S)/Deutsche Aktienindex (S, Wirtsch)
 # Ver 2022-02-04T15:01:58Z nikolaus Stat-New >Verbesserung
 # 手風琴 手风琴 [shou3 feng1 qin2] /Akkordeon (S, Mus)/Ziehharmonika (S, Mus)/
 # Ver 2026-03-08T13:34:11Z nikolaus Stat-New >Verbesserung
-手風琴 手风琴 [shou3 feng1 qin2] /Akkordeon (Musikinstrument) (S, Mus)/Ziehharmonika (S, Mus)/
+# 手風琴 手风琴 [shou3 feng1 qin2] /Akkordeon (Musikinstrument) (S, Mus)/Ziehharmonika (S, Mus)/
+# Ver 2026-12-27T21:48:18Z nikolaus Stat-New >Verbesserung 
+手風琴 手风琴 [shou3 feng1 qin2] /Akkordeon (Musikinstrument) (S, Mus)/Harmonika, Handharmonika (S, Mus)/Ziehharmonika (S, Mus)/
 
 # ID-m09Tb4a
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -890890,7 +891006,9 @@ EP油脂 EP油脂 [E P you2 zhi1] /EP-Fett (EP extreme pressure) (S)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 氙氣閃光燈 氙气闪光灯 [xian1 qi4 shan3 guang1 deng1] /Xenonblitz(licht) (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-氙氣閃光燈 氙气闪光灯 [xian1 qi4 shan3 guang1 deng1] /Xenonblitz(licht) (S)/
+# 氙氣閃光燈 氙气闪光灯 [xian1 qi4 shan3 guang1 deng1] /Xenonblitz(licht) (S)/
+# Ver 2026-12-27T08:04:39Z nikolaus Stat-New >Verbesserung 
+氙氣閃光燈 氙气闪光灯 [xian1 qi4 shan3 guang1 deng1] /Xenonblitz, Xenonblitzlicht (S, Tech)/
 
 # ID-m52ki7D
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -892503,6 +892621,10 @@ LG集團 LG集团 [L G ji2 tuan2] /L.G. Mart Co. Ltd. (Org, Wirtsch)/
 # ID-m54qU8R
 # Ver 2021-10-31T12:06:55Z nikolaus Stat-Verif 004>4000+ neue Einträge
 鐸 铎 [duo2] /große alte Glocke (S)/Duo (Eig, Fam)/
+
+# ID-m54ra8q
+# Ver 2026-12-27T22:13:27Z nikolaus Stat-New >Neu
+毒石 毒石 [du2 shi2] /Giftstein, Pharmakolith (S, Geol)/
 
 # ID-m54rM8H
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -912820,7 +912942,9 @@ QR快速剝離效應 QR快速剥离效应 [Q R kuai4 su4 bo1 li2 xiao4 ying4] /Q
 
 # ID-m82TQ1F
 # Ver 2026-12-26T12:13:00Z nikolaus Stat-New >Neu
-繪圖工具 绘图工具 [hui4 tu2 gong1 ju4] /Zeichengerät, Zeichenutensil, Zeichenwerkzeig (S)/
+# 繪圖工具 绘图工具 [hui4 tu2 gong1 ju4] /Zeichengerät, Zeichenutensil, Zeichenwerkzeig (S)/
+# Ver 2026-12-27T07:31:20Z nikolaus Stat-New >Fehler
+繪圖工具 绘图工具 [hui4 tu2 gong1 ju4] /Zeichengerät, Zeichenutensil, Zeichenwerkzeug (S)/
 
 # ID-m82Uw8U
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -935348,6 +935472,10 @@ DVD播放機 DVD播放机 [D V D bo1 fang4 ji1] /DVD-Player, DVD-Spieler (S, Tec
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 教育委員會 教育委员会 [jiao4 yu5 wei3 yuan2 hui4] /Bildungskommission, Schulbehörde (S)/
 
+# ID-n15ch3K
+# Ver 2026-12-27T08:38:05Z nikolaus Stat-New >Neu
+借用設備 借用设备 [jie4 yong4 she4 bei4] /Leihgerät (S)/
+
 # ID-n15cH9f
 # Ver 2019-12-17T15:58:52Z nikolaus Stat-New >CEDICT Übersetzung aus dem Englischen
 搭 搭 [da1] /bauen, errichten, verbinden (V)/fahren mit (einem Fahrzeug) (V)/nehmen (ein Auto oder Zug) (V)/paarweise anordnen (V)/hinzufügen (V)/
@@ -938307,7 +938435,9 @@ A4幅面 A4幅面 [A 4 fu2 mian4] /Format A4 (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 鸌科 鹱科 [hu4 ke1] /Röhrennasen (Procellariidae) (S)/
 # Ver 2020-06-11T09:13:25Z nikolaus Stat-New >Verbesserung 
-鸌科 鹱科 [hu4 ke1] /Röhrennasen (Procellariidae) (S, Zool)/
+# 鸌科 鹱科 [hu4 ke1] /Röhrennasen (Procellariidae) (S, Zool)/
+# Ver 2026-12-27T14:08:50Z nikolaus Stat-New >Verbesserung 
+鸌科 鹱科 [hu4 ke1] /Röhrennasen (lat: Procellariidae) (S, Zool)/
 
 # ID-n19lb6C
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -948743,7 +948873,9 @@ CD播放機 CD播放机 [C D bo1 fang4 ji1] /CD-Player (S)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 定時器 定时器 [ding4 shi2 qi4] /Zeitmesser (u.E.) (S, Phys)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-定時器 定时器 [ding4 shi2 qi4] /Zeitmesser (S, Phys)/
+# 定時器 定时器 [ding4 shi2 qi4] /Zeitmesser (S, Phys)/
+# Ver 2026-12-27T09:22:43Z nikolaus Stat-New >Verbesserung 
+定時器 定时器 [ding4 shi2 qi4] /Zeitmesser, Zeitmessgerät (S, Phys)/
 
 # ID-n33Ph2G
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -956804,6 +956936,10 @@ USB電纜 USB电缆 [U S B dian4 lan3] /USB-Kabel (S, EDV)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 前線 前线 [qian2 xian4] /Front (S)/
 
+# ID-n44EF4n
+# Ver 2026-12-27T08:30:14Z nikolaus Stat-New >Neu
+健身器材 健身器材 [jian4 shen1 qi4 cai2] /Fitnessgerät (S, Sport)/
+
 # ID-n44Fj3k
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 高盧 高卢 [gao1 lu2] /Gallien (u.E.)/
@@ -958679,6 +958815,10 @@ USB電纜 USB电缆 [U S B dian4 lan3] /USB-Kabel (S, EDV)/
 # 水的質量 水的质量 [shui3 de5 zhi4 liang4] /Wassermassen (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 水的質量 水的质量 [shui3 de5 zhi4 liang4] /Wassermassen (S)/
+
+# ID-n47pt0z
+# Ver 2026-12-27T09:46:44Z nikolaus Stat-New >Neu
+放大機 放大机 [fang4 da4 ji1] /Vergrößerungsgerät (S, Tech)/
 
 # ID-n47pw6X
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -1043977,7 +1044117,9 @@ X檔案 X档案 [X dang3 an4] /Akte X (TV-Serie, "The X-Files") (Film)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 緊身褲 紧身裤 [jin3 shen1 ku4] /Leggings/
 # Ver 2024-01-31T17:22:15Z nikolaus Stat-New >Verbesserung 
-緊身褲 紧身裤 [jin3 shen1 ku4] /Leggings (S)/
+# 緊身褲 紧身裤 [jin3 shen1 ku4] /Leggings (S)/
+# Ver 2026-12-27T14:12:27Z nikolaus Stat-New >Verbesserung 
+緊身褲 紧身裤 [jin3 shen1 ku4] /Leggings, Röhrenhose, Skinny Pants (S)/
 
 # ID-o67qu9x
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -1060957,7 +1061099,9 @@ X射線光電子光譜學 X射线光电子光谱学 [X she4 xian4 guang1 dian4 z
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 分幣 分币 [fen1 bi4] /Groschen (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-分幣 分币 [fen1 bi4] /Groschen (S)/
+# 分幣 分币 [fen1 bi4] /Groschen (S)/
+# Ver 2026-12-27T12:30:42Z nikolaus Stat-New >Verbesserung 
+分幣 分币 [fen1 bi4] /Groschen, Centavo (S)/Cent, Centstück, Pfennig (S)/
 
 # ID-o92sj2L
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -1067975,7 +1068119,9 @@ X射線光電子光譜學 X射线光电子光谱学 [X she4 xian4 guang1 dian4 z
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 武器 武器 [wu3 qi4] /Waffen (S)/
 # Ver 2020-06-09T20:59:51Z nikolaus Stat-New >Verbesserung 
-武器 武器 [wu3 qi4] /Waffen (S, Mil)/
+# 武器 武器 [wu3 qi4] /Waffen (S, Mil)/
+# Ver 2026-12-27T08:34:32Z nikolaus Stat-New >Verbesserung 
+武器 武器 [wu3 qi4] /Waffen, Kriegsgerät (S, Mil)/
 
 # ID-p01NS0P
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -1078843,7 +1078989,9 @@ B超檢查 B超检查 [B chao1 jian3 cha2] /Ultraschall-Untersuchung (S, Med)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 鑽機 钻机 [zuan1 ji5] /Bohranlage (S)/Bohrmaschine (S)/
 # Ver 2024-09-19T15:12:39Z nikolaus Stat-New >Verbesserung 
-鑽機 钻机 [zuan1 ji5] /Bohranlage (S, Tech)/Bohrmaschine (S, Tech)/
+# 鑽機 钻机 [zuan1 ji5] /Bohranlage (S, Tech)/Bohrmaschine (S, Tech)/
+# Ver 2026-12-27T09:03:19Z nikolaus Stat-New >Verbesserung 
+鑽機 钻机 [zuan1 ji5] /Bohranlage (S, Tech)/Bohrmaschine, Bohrgerät (S, Tech)/
 
 # ID-p17bU6i
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
