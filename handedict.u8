@@ -1,7 +1,7 @@
 ﻿# HanDeDict
 # Kollaborativ entwickeltes, freies chinesisch-deutsches Wörterbuch
 # Veröffentlicht von Gábor L Ugray
-# Datenstand: 2026-12-28T02:30:01Z
+# Datenstand: 2026-12-29T02:30:01Z
 #
 # Lizenz: CC-BY-SA 3.0
 # https://creativecommons.org/licenses/by-sa/3.0/deed.de
@@ -23496,6 +23496,10 @@ VDSL網絡 VDSL网络 [V D S L wang3 luo4] /VDSL-Netz (S, EDV)/
 # 七千八百七十一 七千八百七十一 [qi1 qian1 ba1 bai3 qi1 shi2 yi1] /7871 (siebentausendachthunderteinundsiebzig) (u.E.)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 七千八百七十一 七千八百七十一 [qi1 qian1 ba1 bai3 qi1 shi2 yi1] /7871 (siebentausendachthunderteinundsiebzig)/
+
+# ID-a32qu8h
+# Ver 2026-12-28T16:17:41Z nikolaus Stat-New >Neu
+六氯酚 六氯酚 [liu4 lü4 fen1] /Hexachlorophen (S, Chem)/
 
 # ID-a32rO4U
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -50548,6 +50552,10 @@ U盤 U盘 [U pan2] /Memory stick (S, EDV)/USB-Stick (S, EDV)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 六千四百零五 六千四百零五 [liu4 qian1 si4 bai3 ling2 wu3] /6405 (sechstausendvierhundertfünf)/
 
+# ID-a70tY3H
+# Ver 2026-12-28T10:35:51Z nikolaus Stat-New >Neu
+鰻魚籠 鳗鱼笼 [man2 yu2 long2] /Aalreuse (S)/
+
 # ID-a70uA7F
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 徒刑 徒刑 [tu2 xing2] /Freiheitsstrafe (u.E.) (S)/
@@ -69855,7 +69863,9 @@ DE匯流排關閉 DE汇流排关闭 [D E hui4 liu2 pai2 guan1 bi4] /DE-Schiene g
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 麥片 麦片 [mai4 pian4] /Haferflocken/Müsli/
 # Ver 2020-06-02T19:39:04Z nikolaus Stat-New >Verbesserung 
-麥片 麦片 [mai4 pian4] /Haferflocken, Müsli (S, Ess)/
+# 麥片 麦片 [mai4 pian4] /Haferflocken, Müsli (S, Ess)/
+# Ver 2026-12-28T08:22:25Z nikolaus Stat-New >Verbesserung 
+麥片 麦片 [mai4 pian4] /Haferflocken, Müsli, Müesli (Schweiz) (S, Ess)/
 
 # ID-a97rB4r
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -119343,7 +119353,9 @@ x截距 x截距 [x jie2 ju4] /x-Achsenabschnitt (S, Math)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 頂板 顶板 [ding3 ban3] /Hangende, Dach, First/
 # Ver 2023-03-08T09:32:30Z nikolaus Stat-New >Wortart
-頂板 顶板 [ding3 ban3] /Hangende, Dach, First (S)/
+# 頂板 顶板 [ding3 ban3] /Hangende, Dach, First (S)/
+# Ver 2026-12-28T12:19:16Z nikolaus Stat-New >Verbesserung 
+頂板 顶板 [ding3 ban3] /Hangende (S)/Dach, First (S, Arch)/Abakus, Säulenplatte (S, Arch)/
 
 # ID-b68HI7O
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -126483,7 +126495,9 @@ X光吸收光譜 X光吸收光谱 [X guang1 xi1 shou1 guang1 pu3] /Röntgenabsor
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 天棚 天棚 [tian1 peng2] /Sonnendach, Schutzdach vor Sonne (S, Arch)/Sonnenzelt (S, Arch)/Zimmerdecke, Sonnendach (S)/
 # Ver 2024-08-21T16:39:07Z nikolaus Stat-New >Verbesserung 
-天棚 天棚 [tian1 peng2] /Sonnendach, Schutzdach vor Sonne (S, Arch)/Sonnenzelt (S, Arch)/Zimmerdecke, Sonnendach (S, Arch)/
+# 天棚 天棚 [tian1 peng2] /Sonnendach, Schutzdach vor Sonne (S, Arch)/Sonnenzelt (S, Arch)/Zimmerdecke, Sonnendach (S, Arch)/
+# Ver 2026-12-28T17:22:34Z nikolaus Stat-New >Verbesserung 
+天棚 天棚 [tian1 peng2] /Sonnendach, Schutzdach vor Sonne (S, Arch)/Sonnenzelt (S, Arch)/Überdach (S, Arch)/Zimmerdecke, Sonnendach (S, Arch)/
 
 # ID-b79iU8g
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -175612,6 +175626,10 @@ mm地面以上 mm地面以上 [m m di4 mian4 yi3 shang4] /mm Höhe über Boden (
 # Ver 2023-03-15T12:26:04Z nikolaus Stat-New >Verbesserung 
 踜 踜 [leng4] /ausgleiten, ausrutschen (V)/fallen, absinken (V)/stolpern (V)//
 
+# ID-c48Mi8a
+# Ver 2026-12-28T21:01:55Z nikolaus Stat-New >Neu
+雙將 双将 [shuang1 jiang1] /Doppelschach (S, Spiel)/
+
 # ID-c48Of2V
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 山羊絨 山羊绒 [shan1 yang2 rong2] /Kaschmir (u.E.) (S)/
@@ -176525,6 +176543,10 @@ y坐標 y坐标 [y zuo4 biao1] /y-Koordinate (S, Math)/
 # 九千三百六十二 九千三百六十二 [jiu3 qian1 san1 bai3 liu4 shi2 er4] /9362 (neuntausenddreihundertzweiundsechzig) (u.E.)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 九千三百六十二 九千三百六十二 [jiu3 qian1 san1 bai3 liu4 shi2 er4] /9362 (neuntausenddreihundertzweiundsechzig)/
+
+# ID-c50bg9J
+# Ver 2026-12-28T15:41:45Z nikolaus Stat-New >Neu
+未遂事故 未遂事故 [wei4 sui4 shi4 gu4] /Beinaheunfall (S)/
 
 # ID-c50bI8f
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -272119,6 +272141,10 @@ US地產抵押危機 US地产抵押危机 [U S di4 chan3 di3 ya1 wei1 ji1] /US-H
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 七百三十四 七百三十四 [qi1 bai3 san1 shi2 si4] /734 (siebenhundertvierunddreißig)/
 
+# ID-d84lx7H
+# Ver 2026-12-28T15:48:35Z nikolaus Stat-New >Neu
+輻射事故 辐射事故 [fu2 she4 shi4 gu4] /Strahlenunfall (S)/
+
 # ID-d84mb1I
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 蟄 蛰 [zhe2] /überwintern (u.E.)/
@@ -280554,7 +280580,9 @@ n階行列式 n阶行列式 [n jie1 hang2 lie4 shi4] /Determinante der Ordnung n
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 頂板下沉 顶板下沉 [ding3 ban3 xia4 chen2] /Dachsenkung (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-頂板下沉 顶板下沉 [ding3 ban3 xia4 chen2] /Dachsenkung (S)/
+# 頂板下沉 顶板下沉 [ding3 ban3 xia4 chen2] /Dachsenkung (S)/
+# Ver 2026-12-28T12:19:42Z nikolaus Stat-New >Verbesserung 
+頂板下沉 顶板下沉 [ding3 ban3 xia4 chen2] /Dachsenkung (S, Arch)/
 
 # ID-d95XW2l
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -281904,6 +281932,10 @@ n階行列式 n阶行列式 [n jie1 hang2 lie4 shi4] /Determinante der Ordnung n
 # ID-d97Gl1d
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
 加成率 加成率 [jia1 cheng2 lü4] /Aufschlag (in Prozent) (S)/
+
+# ID-d97Gz9z
+# Ver 2026-12-28T10:50:42Z nikolaus Stat-New >Neu
+綿䲁科 绵鳚科 [mian2 wei4 ke1] /Aalmuttern (lat: Zoarcidae) (S, Zool)/
 
 # ID-d97GA8A
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -288021,7 +288053,9 @@ n階行列式 n阶行列式 [n jie1 hang2 lie4 shi4] /Determinante der Ordnung n
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 車頂 车顶 [che1 ding3] /Wagendach, Verdeck (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-車頂 车顶 [che1 ding3] /Wagendach, Verdeck (S)/
+# 車頂 车顶 [che1 ding3] /Wagendach, Verdeck (S)/
+# Ver 2026-12-28T16:59:57Z nikolaus Stat-New >Verbesserung 
+車頂 车顶 [che1 ding3] /Autodach (S, Kfz)/Wagendach, Verdeck (S, Kfz)/
 
 # ID-e06rH9m
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -302017,7 +302051,9 @@ GOOGLE的容量為1G的郵箱 GOOGLE的容量为1G的邮箱 [G O O G L E de5 ron
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 保付代理 保付代理 [bao3 fu4 dai4 li3] /Factoring/
 # Ver 2024-01-15T13:29:25Z nikolaus Stat-New >Verbesserung 
-保付代理 保付代理 [bao3 fu4 dai4 li3] /Factoring (Wirtsch)/
+# 保付代理 保付代理 [bao3 fu4 dai4 li3] /Factoring (Wirtsch)/
+# Ver 2026-12-28T15:28:47Z nikolaus Stat-New >Verbesserung 
+保付代理 保付代理 [bao3 fu4 dai4 li3] /Factoring (S, Wirtsch)/
 
 # ID-e25zp0y
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -304618,6 +304654,10 @@ GOOGLE的容量為1G的郵箱 GOOGLE的容量为1G的邮箱 [G O O G L E de5 ron
 # 黃金樹 黄金树 [huang2 jin1 shu4] /Catalpa speciosa (S, Bio)/
 # Ver 2025-04-20T08:01:33Z nikolaus Stat-New >Verbesserung 
 黃金樹 黄金树 [huang2 jin1 shu4] /Prächtiger Trompetenbaum (lat: Catalpa speciosa) (S, Bot)/
+
+# ID-e29wM1P
+# Ver 2026-12-28T16:14:28Z nikolaus Stat-New >Neu
+雙氯酚 双氯酚 [shuang1 lü4 fen1] /Dichlorophen (S, Chem)/
 
 # ID-e29yd3n
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -321619,7 +321659,9 @@ X電容 X电容 [X dian4 rong2] /X-Kondensator (S, Tech)/
 
 # ID-e52Ne1m
 # Ver 2026-11-11T14:10:36Z nikolaus Stat-New >Verbesserung
-江鱈 江鳕 [jiang1 xue3] /Quappe, Aalraupe (lat: Lota lota) (S, Zool)/
+# 江鱈 江鳕 [jiang1 xue3] /Quappe, Aalraupe (lat: Lota lota) (S, Zool)/
+# Ver 2026-12-28T10:47:11Z nikolaus Stat-New >Verbesserung 
+江鱈 江鳕 [jiang1 xue3] /Quappe, Aalraupe (lat: Lota lota) (S, Zool)/Aalquappe, Aalrutte (lat: Lota lota) (S, Zool)/
 
 # ID-e52NI5I
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
@@ -355113,6 +355155,10 @@ A柱 A柱 [A zhu4] /A-Säule (S, Kfz)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 活字盤 活字盘 [huo2 zi4 pan2] /Galeere (S)/
 
+# ID-f00iO2f
+# Ver 2026-12-28T10:55:46Z nikolaus Stat-New >Neu
+鰻魚道 鳗鱼道 [man2 yu2 dao4] /Aalpass, Aalkanal (S, Tech)/
+
 # ID-f00jq7Z
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 呂 吕 [lü3] /Lü (Familienname) (u.E.) (Eig, Fam)/
@@ -359433,7 +359479,9 @@ A柱 A柱 [A zhu4] /A-Säule (S, Kfz)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 四面體 四面体 [si4 mian4 ti3] /Tetraeder (S)/
 # Ver 2019-12-12T21:35:43Z nikolaus Stat-New >Verbesserung
-四面體 四面体 [si4 mian4 ti3] /Tetraeder (S, Math)/
+# 四面體 四面体 [si4 mian4 ti3] /Tetraeder (S, Math)/
+# Ver 2026-12-28T17:18:46Z nikolaus Stat-New >Verbesserung 
+四面體 四面体 [si4 mian4 ti3] /Tetraeder, Vierflach (S, Math)/
 
 # ID-f06iU2z
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -377231,6 +377279,10 @@ A柱 A柱 [A zhu4] /A-Säule (S, Kfz)/
 # 冠龍 冠龙 [guan4 long2] /Corythosaurus (Bio)/
 # Ver 2020-04-02T13:02:42Z nikolaus Stat-New >Verbesserung
 冠龍 冠龙 [guan4 long2] /Corythosaurus (S, Zool)/
+
+# ID-f30ZM3D
+# Ver 2026-12-28T10:54:29Z nikolaus Stat-New >Neu
+鰻魚梯 鳗鱼梯 [man2 yu2 ti1] /Aaltreppe, Aalleiter (S, Tech)/
 
 # ID-f31aB1Q
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -396086,6 +396138,10 @@ X光散射 X光散射 [X guang1 san4 she4] /Röntgenbeugung, Röntgenstreuung (S
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 七千二百四十二 七千二百四十二 [qi1 qian1 er4 bai3 si4 shi2 er4] /7242 (siebentausendzweihundertzweiundvierzig)/
 
+# ID-f58jx1Z
+# Ver 2026-12-28T15:36:13Z nikolaus Stat-New >Neu
+滑雪事故 滑雪事故 [hua2 xue3 shi4 gu4] /Skiunfall (S, Sort)/
+
 # ID-f58ks4W
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 做飯 做饭 [zuo4 fan4] /kochen (u.E.) (V)/
@@ -404310,7 +404366,9 @@ Ct機 Ct机 [C t ji1] /Computertomograph, CT (S, Med, Tech)/
 # Ver 2022-11-26T14:42:16Z nikolaus Stat-New >Verbesserung
 # 憂悶 忧闷 [you1 men4] /Kummer, Gram (S)/bekümmert, sorgenvoll (Adj)/
 # Ver 2026-12-27T21:42:05Z nikolaus Stat-New >Verbesserung 
-憂悶 忧闷 [you1 men4] /Kummer, Gram (S,  Pdych)/(alt) Harm (S)/bekümmert, sorgenvoll (Adj)/
+# 憂悶 忧闷 [you1 men4] /Kummer, Gram (S,  Pdych)/(alt) Harm (S)/bekümmert, sorgenvoll (Adj)/
+# Ver 2026-12-28T07:53:52Z nikolaus Stat-New >Verbesserung
+憂悶 忧闷 [you1 men4] /Kummer, Gram (S, Psych)/(alt) Harm (S)/bekümmert, sorgenvoll (Adj)/
 
 # ID-f69oy0N
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -443270,6 +443328,10 @@ v形皮帶 V形皮带 [v xing2 pi2 dai4] /Keilriemen (S, Tech)/
 # Ver 2021-10-31T12:06:55Z nikolaus Stat-Verif 004>4000+ neue Einträge
 醳 醳 [yi4] /edler Wein (S, Ess)/ausgezeichnet werden (V)/
 
+# ID-g23ci6V
+# Ver 2026-12-28T14:06:12Z nikolaus Stat-New >Neu
+代理戰爭 代理战争 [dai4 li3 zhan4 zheng1] /Stellvertreterkrieg (S, Mil)/
+
 # ID-g23cU8n
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 移動 移动 [yi2 dong4] /bewegen, verschieben, wandern (u.E.) (V)/
@@ -479022,6 +479084,10 @@ DNA分析 DNA分析 [D N A fen1 xi1] /DNA-Analyse (S, Med)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 終端用戶 终端用户 [zhong1 duan1 yong4 hu4] /Endbenutzer (S)/
 
+# ID-g73aj4q
+# Ver 2026-12-28T13:22:31Z nikolaus Stat-New >Neu
+西波內人 西波内人 [xi1 bo1 nei4 ren2] /Ciboney-Kultur, Siboney (S, Ethn) /
+
 # ID-g73aI1x
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 提前退休 提前退休 [ti2 qian2 tui4 xiu1] /Frühverrentung (u.E.) (S)/
@@ -482232,6 +482298,10 @@ T恤衫 T恤衫 [T xu4 shan1] /T-Shirt (S)/
 # 五千七百零三 五千七百零三 [wu3 qian1 qi1 bai3 ling2 san1] /5703 (fünftausendsiebenhundertdrei) (u.E.)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 五千七百零三 五千七百零三 [wu3 qian1 qi1 bai3 ling2 san1] /5703 (fünftausendsiebenhundertdrei)/
+
+# ID-g77DT2c
+# Ver 2026-12-28T15:34:41Z nikolaus Stat-New >Neu
+潛水事故 潜水事故 [qian2 shui3 shi4 gu4] /Tauchunfall (S, Med)/
 
 # ID-g77Ea5a
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -506768,6 +506838,10 @@ B級 B级 [B ji2] /B-Klasse (S)/
 # 解放黑奴宣言 解放黑奴宣言 [jie3 fang4 hei1 nu2 xuan1 yan2] /Emanzipations-Proklamation (u.E.) (S, Gesch)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 解放黑奴宣言 解放黑奴宣言 [jie3 fang4 hei1 nu2 xuan1 yan2] /Emanzipations-Proklamation (S, Gesch)/
+
+# ID-h11mK1t
+# Ver 2026-12-28T08:25:55Z nikolaus Stat-New >Neu
+伯奇麥片 伯奇麦片 [bo2 qi2 mai4 pian4] /Bircher-Müsli, Birchermüesli (S, Ess)/
 
 # ID-h11nb8C
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -532100,6 +532174,10 @@ B級 B级 [B ji2] /B-Klasse (S)/
 # Ver 2022-02-03T10:13:05Z nikolaus Stat-New >Verbesserung
 吳 吴 [wu2] /Wu (Provinz in Jiangsu) (Geo)/Wu (Eig, Fam)/
 
+# ID-h47qW1S
+# Ver 2026-12-28T15:44:24Z nikolaus Stat-New >Neu
+反應堆事故 反应堆事故 [fan3 ying1 dui1 shi4 gu4] /Reaktorunfall (S)/
+
 # ID-h47rm6I
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
 撣子 掸子 [dan3 zi3] /Staubtuch (S)/Staubwedel (S)/
@@ -548875,6 +548953,10 @@ DE匯流排拉緊 DE汇流排拉紧 [D E hui4 liu2 pai2 la1 jin3] /DE-Schiene ge
 # 蘇格蘭皇家銀行 苏格兰皇家银行 [su1 ge2 lan2 huang2 jia1 yin2 hang2] /Royal Bank of Scotland/
 # Ver 2021-02-20T22:31:17Z nikolaus Stat-New >Verbesserung
 蘇格蘭皇家銀行 苏格兰皇家银行 [su1 ge2 lan2 huang2 jia1 yin2 hang2] /Royal Bank of Scotland (Org, Wirtsch)/
+
+# ID-h71hH6A
+# Ver 2026-12-28T10:40:19Z nikolaus Stat-New >Neu
+鰻魚捕撈 鳗鱼捕捞 [man2 yu2 bu3 lao1] /Aalfang, Aalfischerei (S)/
 
 # ID-h71id9w
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -623100,6 +623182,10 @@ CD刻錄機 CD刻录机 [C D ke4 lu4 ji1] /CD-Brenner (S, EDV)/
 # Ver 2023-10-20T08:49:57Z nikolaus Stat-New >Verbesserung 
 塞羅拉爾戈省 塞罗拉尔戈省 [sai1 luo2 la1 er3 ge1 xing3] /Cerro Largo (Departamento in Uruguay) (Geo)/
 
+# ID-i74xs2F
+# Ver 2026-12-28T15:37:52Z nikolaus Stat-New >Neu
+狩獵事故 狩猎事故 [shou4 lie4 shi4 gu4] /Jagdunfall (S)/
+
 # ID-i74xL8p
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 數字字母 数字字母 [shu4 zi4 zi4 mu3] /Zahlbuchstabe (a),b) etc.) (u.E.) (S)/
@@ -638054,6 +638140,10 @@ X戰警 X战警 [X zhan4 jing3] /X-Men (Gruppe von Comic-Superhelden) (Eig, Werk
 # 三千四百九十四 三千四百九十四 [san1 qian1 si4 bai3 jiu3 shi2 si4] /3494 (dreitausendvierhundertvierundneunzig) (u.E.)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 三千四百九十四 三千四百九十四 [san1 qian1 si4 bai3 jiu3 shi2 si4] /3494 (dreitausendvierhundertvierundneunzig)/
+
+# ID-i95Du8L
+# Ver 2026-12-28T22:11:49Z nikolaus Stat-New >Neu
+提升井 提升井 [ti2 sheng1 jing3] /Förderschacht (S, Tech)/
 
 # ID-i95DP9u
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -694794,7 +694884,9 @@ R剋 R克 [R ke4] /Ronnagramm (Symbol Rg, Gewichtseinheit) (S, Phys)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 屋頂 屋顶 [wu1 ding3] /Dach (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-屋頂 屋顶 [wu1 ding3] /Dach (S)/
+# 屋頂 屋顶 [wu1 ding3] /Dach (S)/
+# Ver 2026-12-28T12:30:52Z nikolaus Stat-New >Verbesserung 
+屋頂 屋顶 [wu1 ding3] /Dach, Hausdach (S, Arch)/
 
 # ID-j73Pi9V
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -747294,7 +747386,9 @@ B大調 B大调 [B da4 diao4] /H-Dur (S, Mus)/
 # Ver 2017-12-02T08:12:40Z msp Stat-New >Ergänzungen
 # 房間 房间 [fang2 jian1] /Zimmer; Raum; Bsp.: 單人房間 单人房间 -- Einzelzimmer; Bsp.: 雙人房間 双人房间 -- Doppelzimmer; Bsp.: 房間號碼 房间号码 -- Zimmernummer/
 # Ver 2020-01-11T16:09:32Z nikolaus Stat-New >Verbesserung
-房間 房间 [fang2 jian1] /Zimmer; Raum (S); Bsp.: 單人房間 单人房间 -- Einzelzimmer; Bsp.: 雙人房間 双人房间 -- Doppelzimmer; Bsp.: 房間號碼 房间号码 -- Zimmernummer/
+# 房間 房间 [fang2 jian1] /Zimmer; Raum (S); Bsp.: 單人房間 单人房间 -- Einzelzimmer; Bsp.: 雙人房間 双人房间 -- Doppelzimmer; Bsp.: 房間號碼 房间号码 -- Zimmernummer/
+# Ver 2026-12-28T17:03:46Z nikolaus Stat-New >Verbesserung 
+房間 房间 [fang2 jian1] /Zimmer, (alt) Gemach, Raum (S); Bsp.: 單人房間 单人房间 -- Einzelzimmer; Bsp.: 雙人房間 双人房间 -- Doppelzimmer; Bsp.: 房間號碼 房间号码 -- Zimmernummer/
 
 # ID-k49bn4e
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -797796,6 +797890,10 @@ U池 U池 [U chi2] /Halfpipe (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 墨西哥灣暖流 墨西哥湾暖流 [mo4 xi1 ge1 wan1 nuan3 liu2] /Golfstrom (S)/
 
+# ID-l20nI6W
+# Ver 2026-12-28T22:04:27Z nikolaus Stat-New >Neu
+埰光井 采光井 [cai3 guang1 jing3] /Lichtschacht (S, Arch)/
+
 # ID-l20oz5l
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 泉水 泉水 [quan2 shui3] /Quelle (u.E.) (S)/Wasserquelle (u.E.) (S)/
@@ -803483,7 +803581,11 @@ U池 U池 [U chi2] /Halfpipe (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 燕麥片 燕麦片 [yan4 mai4 pian4] /Müsli/
 # Ver 2020-06-03T21:33:30Z nikolaus Stat-New >Verbesserung 
-燕麥片 燕麦片 [yan4 mai4 pian4] /Müsli (S, Ess)/
+# 燕麥片 燕麦片 [yan4 mai4 pian4] /Müsli (S, Ess)/
+# Ver 2026-12-28T08:23:22Z nikolaus Stat-New >Verbesserung 
+# 燕麥片 燕麦片 [yan4 mai4 pian4] /Müsli, Mürsli (S, Ess)/
+# Ver 2026-12-28T08:23:42Z nikolaus Stat-New >Fehler
+燕麥片 燕麦片 [yan4 mai4 pian4] /Müsli, Müesli (S, Ess)/
 
 # ID-l27Pt9O
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -837464,7 +837566,11 @@ n次方根 n次方根 [n ci4 fang1 gen1] /n-te Wurzel (S, Math)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 手套箱 手套箱 [shou3 tao4 xiang1] /Handschuhkasten (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-手套箱 手套箱 [shou3 tao4 xiang1] /Handschuhkasten (S)/
+# 手套箱 手套箱 [shou3 tao4 xiang1] /Handschuhkasten (S)/
+# Ver 2026-12-28T17:06:15Z nikolaus Stat-New >Verbesserung 
+# 手套箱 手套箱 [shou3 tao4 xiang1] /Handschuhkasten (S)/Handachuhfach (S, Kfz)/
+# Ver 2026-12-28T17:06:43Z nikolaus Stat-New >Fehler
+手套箱 手套箱 [shou3 tao4 xiang1] /Handschuhkasten (S)/Handschuhfach (S, Kfz)/
 
 # ID-l75na7x
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -885025,6 +885131,10 @@ EP油脂 EP油脂 [E P you2 zhi1] /EP-Fett (EP extreme pressure) (S)/
 # Ver 2022-03-28T08:16:06Z nikolaus Stat-New >Wortart
 粘細菌 粘细菌 [zhan1 xi1 jun1] /Myxobakterien (S, Bio)/
 
+# ID-m43pi0M
+# Ver 2026-12-28T17:24:53Z nikolaus Stat-New >Neu
+遮雨棚 遮雨棚 [zhe1 yu3 peng2] /Wetterdach, Regendach (S, Arch)/
+
 # ID-m43pk0A
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
 # 股骨 股骨 [gu3 gu3] /Oberschenkelbein (S)/Oberschenkelknochen (S)/
@@ -885536,6 +885646,10 @@ EP油脂 EP油脂 [E P you2 zhi1] /EP-Fett (EP extreme pressure) (S)/
 # 亞茲拉爾 亚兹拉尔 [ya4 zi1 la1 er3] /Azrael/
 # Ver 2022-03-28T08:19:12Z nikolaus Stat-New >Verbesserung
 亞茲拉爾 亚兹拉尔 [ya4 zi1 la1 er3] /Azrael, Engel des Todes, Todesengel (Islam) (Eig, Rel)/
+
+# ID-m44jT8H
+# Ver 2026-12-28T17:14:12Z nikolaus Stat-New >Neu
+單坡屋頂 单坡屋顶 [dan1 po1 wu1 ding3] /Pultdach (S, Arch)/
 
 # ID-m44jW0J
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
@@ -889462,7 +889576,9 @@ EP油脂 EP油脂 [E P you2 zhi1] /EP-Fett (EP extreme pressure) (S)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 活動車頂 活动车顶 [huo2 dong4 che1 ding3] /Schiebedach (?) (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-活動車頂 活动车顶 [huo2 dong4 che1 ding3] /Schiebedach (?) (S)/
+# 活動車頂 活动车顶 [huo2 dong4 che1 ding3] /Schiebedach (?) (S)/
+# Ver 2026-12-28T17:09:59Z nikolaus Stat-New >Verbesserung 
+活動車頂 活动车顶 [huo2 dong4 che1 ding3] /Schiebedach (S, Kfz)/
 
 # ID-m50pr2X
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
@@ -902711,6 +902827,10 @@ CD音樂 CD音乐 [C D yin1 yue4] /Compact Disc (S)/
 # 滾枕 滚枕 [gun3 zhen3] /Zylinderlaufring, Schmitzring (S)/
 # Ver 2025-10-24T07:14:04Z nikolaus Stat-New >Verbesserung
 滾枕 滚枕 [gun3 zhen3] /Zylinderlaufring, Schmitzring (S, Tech)/
+
+# ID-m68Cj8l
+# Ver 2026-12-28T15:46:06Z nikolaus Stat-New >Neu
+核事故 核事故 [he2 shi4 gu4] /Nuklearunfall, Kernunfall (S)/Nuklearkatastrophe (S)/
 
 # ID-m68Cx5B
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -929948,6 +930068,10 @@ Java遠程方法調用 Java远程方法调用 [J a v a yuan3 cheng2 fang1 fa3 di
 # 像素 像素 [xiang4 su4] /Pixel (u.E.) (S, EDV)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 像素 像素 [xiang4 su4] /Pixel (S, EDV)/
+
+# ID-n06SP6J
+# Ver 2026-12-28T17:35:31Z nikolaus Stat-New >Neu
+閃將 闪将 [shan3 jiang1] /Abzugsschach (S, Spiel)/
 
 # ID-n06SW5s
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -990642,6 +990766,10 @@ DA匯流排閉合 DA汇流排闭合 [D A hui4 liu2 pai2 bi4 he2] /DA-Schiene ges
 # Ver 2022-02-25T13:40:39Z nikolaus Stat-New >Wortart
 分攤 分摊 [fen1 tan1] /(Kosten o.ä.) aufteilen (V)/
 
+# ID-n91xC3P
+# Ver 2026-12-28T17:29:02Z nikolaus Stat-New >Neu
+混凝土屋頂 混凝土屋顶 [hun4 ning2 tu3 wu1 ding3] /Betondach (S, Arch)/
+
 # ID-n91xR4t
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 露兜樹目 露兜树目 [lu4 dou1 shu4 mu4] /Schraubenbaumartige (u.E.) (Bio)/
@@ -1000863,7 +1000991,9 @@ IT系統電子工 IT系统电子工 [I T xi4 tong3 dian4 zi3 gong1] /IT-Systemel
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 船舶災難 船舶灾难 [chuan2 bo2 zai1 nan4] /Schiffsunglück (S)/
 # Ver 2026-02-15T17:50:48Z nikolaus Stat-New >Verbesserung 
-船舶災難 船舶灾难 [chuan2 bo2 zai1 nan4] /Schiffsunglück (S, Naut)/
+# 船舶災難 船舶灾难 [chuan2 bo2 zai1 nan4] /Schiffsunglück (S, Naut)/
+# Ver 2026-12-28T15:47:00Z nikolaus Stat-New >Verbesserung 
+船舶災難 船舶灾难 [chuan2 bo2 zai1 nan4] /Schiffsunglück, Schiffsunfall (S, Naut)/
 
 # ID-o06wn5S
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -1003076,6 +1003206,10 @@ X射線天文學 X射线天文学 [X she4 xian4 tian1 wen2 xue2] /Röntgenastron
 # 穿壞 穿坏 [chuan1 huai4] /abtragen (u.E.) (V)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 穿壞 穿坏 [chuan1 huai4] /abtragen (V)/
+
+# ID-o09VZ6v
+# Ver 2026-12-28T17:16:05Z nikolaus Stat-New >Neu
+人字形屋頂 人字形屋顶 [ren2 zi4 xing2 wu1 ding3] /Satteldach (S, Arch)/
 
 # ID-o09WM5s
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -1035027,6 +1035161,10 @@ DM單 DM单 [D M dan1] /Broschüre (S)/Flyer (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 家事 家事 [jia1 shi4] /Hausarbeit (S)/
 
+# ID-o54JM1m
+# Ver 2026-12-28T10:32:34Z nikolaus Stat-New >Neu
+鰻魚湯 鳗鱼汤 [man2 yu2 tang1] /Aalsuppe (S, Ess)/
+
 # ID-o54KV3g
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 修復 修复 [xiu1 fu4] /etw. wieder instandsetzen (u.E.) (V)/reparieren (u.E.) (V)/restaurieren (u.E.) (V)/wiederherstellen (u.E.) (V)/
@@ -1066221,7 +1066359,9 @@ X射線光電子光譜學 X射线光电子光谱学 [X she4 xian4 guang1 dian4 z
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 井筒 井筒 [jing3 tong3] /Schacht (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-井筒 井筒 [jing3 tong3] /Schacht (S)/
+# 井筒 井筒 [jing3 tong3] /Schacht (S)/
+# Ver 2026-12-28T22:09:14Z nikolaus Stat-New >Verbesserung 
+井筒 井筒 [jing3 tong3] /Schacht, Brunnenschacht (S, Arch)/
 
 # ID-o99mw7N
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
