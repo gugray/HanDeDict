@@ -1,7 +1,7 @@
 ﻿# HanDeDict
 # Kollaborativ entwickeltes, freies chinesisch-deutsches Wörterbuch
 # Veröffentlicht von Gábor L Ugray
-# Datenstand: 2026-12-29T02:30:01Z
+# Datenstand: 2026-12-30T02:30:01Z
 #
 # Lizenz: CC-BY-SA 3.0
 # https://creativecommons.org/licenses/by-sa/3.0/deed.de
@@ -212218,6 +212218,10 @@ CCI計算機控制油墨裝置 CCI计算机控制油墨装置 [C C I ji4 suan4 j
 # Ver 2020-07-02T15:48:30Z nikolaus Stat-New >Verbesserung 
 精靈 精灵 [jing1 ling2] /Geist (S)/geistreich, intelligent, gewitzt (Adj)/
 
+# ID-d00iw6s
+# Ver 2026-12-29T08:48:00Z nikolaus Stat-New >Neu
+泉水沼澤 泉水沼泽 [quan2 shui3 zhao3 ze2] /Quellmoor (S, Geo)/
+
 # ID-d00iF2L
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 使人恐慌 使人恐慌 [shi3 ren2 kong3 huang1] /beängstigen (u.E.) (V)/
@@ -253158,6 +253162,10 @@ X射線斷層掃描儀 X射线断层扫描仪 [X she4 xian4 duan4 ceng2 sao4 mia
 # 六百四十三 六百四十三 [liu4 bai3 si4 shi2 san1] /643 (sechshundertdreiundvierzig) (u.E.)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 六百四十三 六百四十三 [liu4 bai3 si4 shi2 san1] /643 (sechshundertdreiundvierzig)/
+
+# ID-d57Mi2k
+# Ver 2026-12-29T08:52:22Z nikolaus Stat-New >Neu
+泥炭沼澤 泥炭沼泽 [ni2 tan4 zhao3 ze2] /Bruchmoor (S, Geo)/
 
 # ID-d57Na9L
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -380602,7 +380610,9 @@ US房地產危機 US房地产危机 [U S fang2 di4 chan3 wei1 ji1] /US-Immobilie
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
 # 鷹 鹰 [ying1] /Adler (S, Bio)/
 # Ver 2020-02-15T08:05:18Z nikolaus Stat-Verif >Verbesserung
-鷹 鹰 [ying1] /Adler (S, Zool)/
+# 鷹 鹰 [ying1] /Adler (S, Zool)/
+# Ver 2026-12-29T07:54:25Z nikolaus Stat-Verif >Verbesserung
+鷹 鹰 [ying1] /Adler, (alt) Aar (S, Zool)/
 
 # ID-f35JW4R
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -382675,6 +382685,10 @@ US房地產危機 US房地产危机 [U S fang2 di4 chan3 wei1 ji1] /US-Immobilie
 # 七千八百九十九 七千八百九十九 [qi1 qian1 ba1 bai3 jiu3 shi2 jiu3] /7899 (siebentausendachthundertneunundneunzig) (u.E.)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 七千八百九十九 七千八百九十九 [qi1 qian1 ba1 bai3 jiu3 shi2 jiu3] /7899 (siebentausendachthundertneunundneunzig)/
+
+# ID-f38Ew5v
+# Ver 2026-12-29T14:31:03Z BiGF00T Stat-New >.
+玉不琢不成器 玉不琢不成器 [yu4 bu4 zhuo2 bu4 cheng2 qi4] /Ohne Übung und Erziehung wird aus Talent nichts. (wörtlich: Ungeschliffene Jade wird kein Gefäß.) (Sprichw)/
 
 # ID-f38Fc6P
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -388003,6 +388017,12 @@ V形皮帶傳動 V形皮带传动 [V xing2 pi2 dai4 chuan2 dong4] /Keilriemenant
 # 掠奪者 掠夺者 [lüe4 duo2 zhe3] /Verderber (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 掠奪者 掠夺者 [lüe4 duo2 zhe3] /Verderber (S)/
+
+# ID-f46rk3k
+# Ver 2026-12-29T11:57:57Z nikolaus Stat-New >Neu
+# 程大位 程大位 [cheng2 da4 wei4] /Cheng Dawei (genannt Rusi, chin. Marhematiker) (Eig, Pers, 1533-1606)/
+# Ver 2026-12-29T15:02:11Z BiGF00T Stat-New >typo
+程大位 程大位 [cheng2 da4 wei4] /Cheng Dawei (genannt Rusi, chin. Mathematiker) (Eig, Pers, 1533-1606)/
 
 # ID-f46rK6o
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
@@ -499104,6 +499124,10 @@ UV幅射器 UV幅射器 [U V fu2 she4 qi4] /UV-Strahler (S, Tech)/
 # 木活字 木活字 [mu4 huo2 zi4] /Holzbuchstaben, Holzschrift (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 木活字 木活字 [mu4 huo2 zi4] /Holzbuchstaben, Holzschrift (S)/
+
+# ID-h00Gd7p
+# Ver 2026-12-29T08:11:01Z nikolaus Stat-New >Neu
+丘澤 丘泽 [qiu1 ze2] /Strangmoor, Aapamoor (S, Geo)/
 
 # ID-h00Gm7d
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -633805,6 +633829,10 @@ T形頭 T形头 [T xing2 tou2] /Hammerkopf (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 巴楚 巴楚 [ba1 chu3] /Bachu (Ort in Xinjiang) (Eig, Geo)/
 
+# ID-i89Lq2s
+# Ver 2026-12-29T08:45:13Z nikolaus Stat-New >Neu
+低位沼澤 低位沼泽 [di1 wei4 zhao3 ze2] /Niedermoor, Flachmoor (S, Geo)/
+
 # ID-i89Lw8F
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 後土禦門天皇 后土御门天皇 [hou4 tu3 yu4 men2 tian1 huang2] /Go-Tsuchimikado (u.E.) (Eig, Pers, 1442 - 1500)/
@@ -647197,7 +647225,9 @@ IT系統經紀師 IT系统经纪师 [I T xi4 tong3 jing1 ji4 shi1] /IT-Systemkau
 # Ver 2022-10-05T19:39:15Z nikolaus Stat-New >Verbesserung 
 # 苔蘚 苔藓 [tai2 xian3] /Moos (S, Bio)/
 # Ver 2025-04-21T20:07:41Z nikolaus Stat-New >Verbesserung 
-苔蘚 苔藓 [tai2 xian3] /Moos (S, Bot)/
+# 苔蘚 苔藓 [tai2 xian3] /Moos (S, Bot)/
+# Ver 2026-12-29T14:13:30Z nikolaus Stat-New >Verbesserung 
+苔蘚 苔藓 [tai2 xian3] /Moos, Moose (S, Bot)/
 
 # ID-j08pZ5r
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -755232,6 +755262,10 @@ ANSI標準代號 ANSI标准代号 [A N S I biao1 zhun3 dai4 hao4] /ANSI-Code (S,
 # Ver 2025-04-22T08:14:31Z nikolaus Stat-Verif >Verbesserung 
 蒪 蒪 [po4] /Myoga, Japanischer Ingwer (lat: Zingiber mioga) (S, Bot)/
 
+# ID-k59Za0f
+# Ver 2026-12-29T08:51:04Z nikolaus Stat-New >Neu
+山地沼澤 山地沼泽 [shan1 de5 zhao3 ze2] /Gebirgsmoor (S, Geo)/
+
 # ID-k59Zj9o
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
 苯丙烯酸 苯丙烯酸 [ben3 bing3 xi1 suan1] /Phenylacrylsäure; Zimtsäure (S, Chem)/
@@ -793498,6 +793532,10 @@ U池 U池 [U chi2] /Halfpipe (S)/
 # Ver 2022-10-31T19:48:17Z BiGF00T Stat-New >Kein Komma vor Leerzeichen.
 宣讀 宣读 [xuan1 du2] /verlesen (V)/bekanntgeben, verkünden (V)/
 
+# ID-l13Xj1P
+# Ver 2026-12-29T08:46:33Z nikolaus Stat-New >Neu
+森林沼澤 森林沼泽 [sen1 lin2 zhao3 ze2] /Waldmoor (S, Geo)/
+
 # ID-l13XL5Z
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 可服務性 可服务性 [ke3 fu2 wu4 xing4] /Betriebsfähigkeit (u.E.) (S)/Gebrauchsfähigkeit (u.E.) (S)/
@@ -796179,6 +796217,10 @@ U池 U池 [U chi2] /Halfpipe (S)/
 # ID-l17QD8e
 # Ver 2025-10-30T16:06:40Z nikolaus Stat-New >Neu
 阿門角 阿门角 [a1 men2 jiao3] /Amen Corner (Musikgruppe) (Eig, Mus)/
+
+# ID-l17QX4Z
+# Ver 2026-12-29T08:49:08Z nikolaus Stat-New >Neu
+石楠沼澤 石楠沼泽 [shi2 nan2 zhao3 ze2] /Heidemoor (S, Geo)/
 
 # ID-l17QZ1d
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -872132,6 +872174,10 @@ D日 D日 [D ri4] /D-Day (S, temp)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 星野桂 星野桂 [xing1 ye3 gui4] /Katsura Hoshino (Eig, Pers, 1980 -)/
 
+# ID-m24pm4S
+# Ver 2026-12-29T09:00:32Z nikolaus Stat-New >Neu
+爪哇莫絲 爪哇莫丝 [zhao3 wa1 mo4 si1] /Javamoos (lat: Taxiphyllum barbieri) (S, Bot)/
+
 # ID-m24pF5S
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 西德州輕質原油公司 西德州轻质原油公司 [xi1 de2 zhou1 qing1 zhi4 yuan2 you2 gong1 si1] /West Texas Intermediate (u.E.) (Org)/
@@ -901808,6 +901854,10 @@ CCD電荷耦合器件照相機 CCD电荷耦合器件照相机 [C C D dian4 he2 o
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 聊天 聊天 [liao2 tian1] /chatten (in Internet) (V, EDV)/plaudern (V)/sich unterhalten (V)/
 
+# ID-m67mg4U
+# Ver 2026-12-29T14:10:13Z nikolaus Stat-New >Neu
+珠蘚屬 珠藓属 [zhu1 xian3 shu3] /Apfelmoose (lat: Bartramia) (S, Bot)/
+
 # ID-m67mq9n
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 摩擦 摩擦 [mo2 ca1] /Abrieb (u.E.) (S)/Reiberei (u.E.) (S)/Reibung (u.E.) (S, Phys)/Reibungswiderstand (u.E.) (S)/reiben (u.E.) (V)/
@@ -916144,6 +916194,10 @@ B小調 B小调 [B xiao3 diao4] /H-Moll (S, Mus)/
 # 劃歸 划归 [hua4 gui1] /angliedern (u.E.) (V)/einverleiben (u.E.) (V)/unterstellen (u.E.) (V)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 劃歸 划归 [hua4 gui1] /angliedern (V)/einverleiben (V)/unterstellen (V)/
+
+# ID-m87uI0q
+# Ver 2026-12-29T14:25:14Z nikolaus Stat-New >Neu
+漢斯莫澤爾 汉斯莫泽尔 [han4 si1 mo4 ze2 er3] /Hans Moser (österr. Schauspieler) (Eig, Pers, 1880-1964)/
 
 # ID-m87vu1j
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -941426,6 +941480,10 @@ A4幅面 A4幅面 [A 4 fu2 mian4] /Format A4 (S)/
 # 武功縣 武功县 [wu3 gong1 xian4] /Kreis Wugong (Provinz Shaanxi, China) (u.E.) (Eig, Geo)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 武功縣 武功县 [wu3 gong1 xian4] /Kreis Wugong (Provinz Shaanxi, China) (Eig, Geo)/
+
+# ID-n23bl9X
+# Ver 2026-12-29T09:06:49Z nikolaus Stat-New >Neu
+金發蘚 金发藓 [jin1 fa1 xian3] /Frauenhaarmoos, Widertonmoos, Goldenes Frauenhaarmoos (lat: Polytrichum commune) (S, Bot)/
 
 # ID-n23bw9Q
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
