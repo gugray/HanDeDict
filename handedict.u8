@@ -1,7 +1,7 @@
 ﻿# HanDeDict
 # Kollaborativ entwickeltes, freies chinesisch-deutsches Wörterbuch
 # Veröffentlicht von Gábor L Ugray
-# Datenstand: 2026-12-30T02:30:01Z
+# Datenstand: 2026-12-31T02:30:01Z
 #
 # Lizenz: CC-BY-SA 3.0
 # https://creativecommons.org/licenses/by-sa/3.0/deed.de
@@ -121299,6 +121299,10 @@ X光吸收光譜 X光吸收光谱 [X guang1 xi1 shou1 guang1 pu3] /Röntgenabsor
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 權威性 权威性 [quan2 wei1 xing4] /maßgebend, maßgeblich; autoritativ; kompetent (Adj)/
 
+# ID-b71Fu8p
+# Ver 2026-12-30T08:34:46Z nikolaus Stat-New >Neu
+阿爾卑斯山脈北麓 阿尔卑斯山脉北麓 [a1 er3 bei1 si1 shan1 mai4 bei3 lu4] /Alpennordseite (S, Geo)/
+
 # ID-b71FB6h
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 斯旺西 斯旺西 [si1 wang4 xi1] /Swansea (u.E.) (Geo)/
@@ -131795,7 +131799,9 @@ M16突擊步槍 M16突击步枪 [M 1 6 tu1 ji1 bu4 qiang1] /M16 Sturmgewehr (S, 
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 傳入 传入 [chuan2 ru4] /einführen (u.E.) (V)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-傳入 传入 [chuan2 ru4] /einführen (V)/
+# 傳入 传入 [chuan2 ru4] /einführen (V)/
+# Ver 2026-12-30T08:18:40Z nikolaus Stat-New >Verbesserung
+傳入 传入 [chuan2 ru4] /einführen, hineinleiten (V)/eingehend (Adj)/Afferenz (S, Med)/
 
 # ID-b86xP9F
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -177432,6 +177438,10 @@ y坐標 y坐标 [y zuo4 biao1] /y-Koordinate (S, Math)/
 # Ver 2025-04-19T21:13:32Z nikolaus Stat-New >Verbesserung 
 果仁兒 果仁儿 [guo3 ren2 r5] /Fruchtkern, Kern (S, Bot)/
 
+# ID-c51iH8l
+# Ver 2026-12-30T08:24:59Z nikolaus Stat-New >Neu
+阿爾卑斯山南麓 阿尔卑斯山南麓 [a1 er3 bei1 si1 shan1 nan2 lu4] /Alpensüdseite (S, Geo)/
+
 # ID-c51jT6D
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 秀山土家族苗族自治縣 秀山土家族苗族自治县 [xiu4 shan1 tu3 jia1 zu2 miao2 zu2 zi4 zhi4 xian4] /Autonomer Kreis Xiushan der Tujia und Miao (regierungsunmittelbare Stadt Chongqing, China) (u.E.) (Eig, Geo)/
@@ -198393,7 +198403,9 @@ x線檢驗 x线检验 [x xian4 jian3 yan4] /Röntgenprüfung (S)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 招貼畫紙 招贴画纸 [zhao1 tie1 hua4 zhi3] /Plakatpapier (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-招貼畫紙 招贴画纸 [zhao1 tie1 hua4 zhi3] /Plakatpapier (S)/
+# 招貼畫紙 招贴画纸 [zhao1 tie1 hua4 zhi3] /Plakatpapier (S)/
+# Ver 2026-12-30T08:15:15Z nikolaus Stat-New >Verbesserung
+招貼畫紙 招贴画纸 [zhao1 tie1 hua4 zhi3] /Plakatpapier (S, Druckw)/
 
 # ID-c80yR7t
 # Ver 2023-10-18T16:33:41Z nikolaus Stat-New >Neu 
@@ -249724,7 +249736,9 @@ X射線斷層掃描儀 X射线断层扫描仪 [X she4 xian4 duan4 ceng2 sao4 mia
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 點貝絲 电贝丝 [dian3 bei4 si1] /elektrische (Bass-)Gitarre (u.E.) (S, Bio)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-點貝絲 电贝丝 [dian3 bei4 si1] /elektrische (Bass-)Gitarre (S, Bio)/
+# 點貝絲 电贝丝 [dian3 bei4 si1] /elektrische (Bass-)Gitarre (S, Bio)/
+# Ver 2026-12-30T11:19:09Z nikolaus Stat-New >Verbesserung
+點貝絲 电贝丝 [dian3 bei4 si1] /elektrische (Bass-)Gitarre (S, Mus)/
 
 # ID-d53jn4a
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -253767,7 +253781,11 @@ X射線斷層掃描儀 X射线断层扫描仪 [X she4 xian4 duan4 ceng2 sao4 mia
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 高山牧場 高山牧场 [gao1 shan1 mu4 chang3] /Alm (S)/
 # Ver 2026-06-19T20:05:45Z nikolaus Stat-New >Verbesserung 
-高山牧場 高山牧场 [gao1 shan1 mu4 chang3] /Alm (S, Agrar)/
+# 高山牧場 高山牧场 [gao1 shan1 mu4 chang3] /Alm (S, Agrar)/
+# Ver 2026-12-30T10:49:03Z nikolaus Stat-New >Verbesserung 
+# 高山牧場 高山牧场 [gao1 shan1 mu4 chang3] /Alm, Alp, Alpe (S, Agrar)/
+# Ver 2026-12-30T10:53:07Z nikolaus Stat-New >Verbesserung 
+高山牧場 高山牧场 [gao1 shan1 mu4 chang3] /Alm, Alp, Alpe (S, Agrar)/Alpweide, Almweide (S, Agrar)/
 
 # ID-d58BU4d
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -436530,6 +436548,10 @@ v形皮帶 V形皮带 [v xing2 pi2 dai4] /Keilriemen (S, Tech)/
 # Ver 2023-06-14T18:49:03Z nikolaus Stat-New >Verbesserung 
 間或時而 间或时而 [jian4 huo4 shi2 er2] /bisweilen, mitunter (Adv)/gelegentlich (Adj)/
 
+# ID-g13td5I
+# Ver 2026-12-30T08:26:30Z nikolaus Stat-New >Neu
+高山雨燕 高山雨燕 [gao1 shan1 yu3 yan4] / Alpensegler (lat: Tachymarptis melba) (S, Zool)/
+
 # ID-g13uI6R
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 軍艦鳥科 军舰鸟科 [jun1 jian4 niao3 ke1] /Fregattvögel (u.E.)/
@@ -437753,6 +437775,10 @@ v形皮帶 V形皮带 [v xing2 pi2 dai4] /Keilriemen (S, Tech)/
 # 墨水 墨水 [mo4 shui3] /Tinte (u.E.) (S)/Tusche (u.E.) (S)/Wissen (u.E.) (S)/Wissen, Bildung <übertragene Bedeutung&gt (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 墨水 墨水 [mo4 shui3] /Tinte (S)/Tusche (S)/Wissen (S)/Wissen, Bildung (übertragene Bedeutung) (S)/
+
+# ID-g15bV0w
+# Ver 2026-12-30T08:11:18Z nikolaus Stat-New >Neu
+仿射軸 仿射轴 [fang3 she4 zhou2] /Affinitätsachse (S, Math)/
 
 # ID-g15cY0B
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -448767,6 +448793,10 @@ v形皮帶 V形皮带 [v xing2 pi2 dai4] /Keilriemen (S, Tech)/
 # ID-g31dx7Z
 # Ver 2025-02-15T15:50:35Z nikolaus Stat-New >Neu
 西斯都 西斯都 [xi1 si1 du1] /Sixtus (Eig, Vorn)/
+
+# ID-g31dP2Z
+# Ver 2026-12-30T10:17:25Z nikolaus Stat-New >Neu
+阿爾卑斯旱獺 阿尔卑斯旱獭 [a1 er3 bei1 si1 han4 ta3] /Alpenmurmeltier (lat: Marmota marmota) (S, Zool)/
 
 # ID-g31eA9W
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -471722,7 +471752,9 @@ O型密封圈 O型密封圈 [O xing2 mi4 feng1 quan1] /O-Ring, o-förmiger Dicht
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 指揮官 指挥官 [zhi3 hui1 guan1] /Befehlshaber (u.E.) (S)/Führer (u.E.) (S)/Kommandeur (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-指揮官 指挥官 [zhi3 hui1 guan1] /Befehlshaber (S)/Führer (S)/Kommandeur (S)/
+# 指揮官 指挥官 [zhi3 hui1 guan1] /Befehlshaber (S)/Führer (S)/Kommandeur (S)/
+# Ver 2026-12-30T11:11:52Z nikolaus Stat-New >Verbesserung
+指揮官 指挥官 [zhi3 hui1 guan1] /Befehlshaber, Kommandant (S)/Führer (S)/Kommandeur (S)/
 
 # ID-g62wt1u
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -476923,6 +476955,10 @@ DNA分析 DNA分析 [D N A fen1 xi1] /DNA-Analyse (S, Med)/
 # Ver 2025-12-22T15:03:58Z nikolaus Stat-New >Verbesserung
 金屬瓶蓋印刷機 金属瓶盖印刷机 [jin1 shu3 ping2 gai4 yin4 shua4 ji1] /Kronkorkendrucker (S, Druckw)/
 
+# ID-g69XP9B
+# Ver 2026-12-30T08:30:00Z nikolaus Stat-New >Neu
+高山報春花 高山报春花 [gao1 shan1 bao4 chun1 hua1] /Alpenschlüsselblume, Aurikel, Alpenaurikel (lat: Primula auricula) (S, Bot)/
+
 # ID-g69XY7M
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 阿克賽欽 阿克赛钦 [a1 ke4 sai4 qin1] /Aksai Chin (u.E.) (Geo)/
@@ -480167,7 +480203,9 @@ T恤衫 T恤衫 [T xu4 shan1] /T-Shirt (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 動脈 动脉 [dong4 mai4] /Arterie (S, Org)/
 # Ver 2024-11-14T17:11:11Z nikolaus Stat-New >Verbesserung 
-動脈 动脉 [dong4 mai4] /Arterie (S, Anat)/
+# 動脈 动脉 [dong4 mai4] /Arterie (S, Anat)/
+# Ver 2026-12-30T17:41:16Z nikolaus Stat-New >Verbesserung
+動脈 动脉 [dong4 mai4] /Arterie, Schlagader (S, Anat)/
 
 # ID-g74wG8H
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -490571,7 +490609,9 @@ UV幅射器 UV幅射器 [U V fu2 she4 qi4] /UV-Strahler (S, Tech)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 矯揉造作 矫揉造作 [jiao3 rou2 zao4 zuo4] /affektiert, gekünstelt, affig, unnatürlich (u.E.) (Adj)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-矯揉造作 矫揉造作 [jiao3 rou2 zao4 zuo4] /affektiert, gekünstelt, affig, unnatürlich (Adj)/
+# 矯揉造作 矫揉造作 [jiao3 rou2 zao4 zuo4] /affektiert, gekünstelt, affig, unnatürlich (Adj)/
+# Ver 2026-12-30T08:20:28Z nikolaus Stat-New >Verbesserung
+矯揉造作 矫揉造作 [jiao3 rou2 zao4 zuo4] /affektiert, gekünstelt, affig, unnatürlich (Adj)/Affigkeit, Getue, Geziertheit (S)/
 
 # ID-g89bT4l
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -525912,7 +525952,9 @@ B級 B级 [B ji2] /B-Klasse (S)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 低音吉他 低音吉他 [di1 yin1 ji2 ta1] /E-Bass (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-低音吉他 低音吉他 [di1 yin1 ji2 ta1] /E-Bass (S)/
+# 低音吉他 低音吉他 [di1 yin1 ji2 ta1] /E-Bass (S)/
+# Ver 2026-12-30T11:18:36Z nikolaus Stat-New >Verbesserung
+低音吉他 低音吉他 [di1 yin1 ji2 ta1] /E-Bass (S, Mus)/
 
 # ID-h38JG2C
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -574872,6 +574914,10 @@ N乙酰神經氨酸 N乙酰神经氨酸 [N yi3 xian1 shen2 jing1 an1 suan1] /N-A
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 寫書 写书 [xie3 shu1] /Buchmachen (S)/
 
+# ID-i07ra6s
+# Ver 2026-12-30T08:23:35Z nikolaus Stat-New >Neu
+阿爾卑斯山水 阿尔卑斯山水 [a1 er3 bei1 si1 shan1 shui3] /Alpenwasser, Wasser aus den Alpen (S)/
+
 # ID-i07rk0s
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 肌腱 肌腱 [ji1 jian4] /Sehnen (u.E.) (S)/
@@ -588143,6 +588189,10 @@ N乙酰神經氨酸 N乙酰神经氨酸 [N yi3 xian1 shen2 jing1 an1 suan1] /N-A
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 液量單位 液量单位 [ye4 liang4 dan1 wei4] /Holzkrug (S)/
 
+# ID-i25HR7L
+# Ver 2026-12-30T17:43:43Z nikolaus Stat-New >Neu
+額頭青筋 额头青筋 [e2 tou2 qing1 jin1] /Stirnader (S, Anat)/
+
 # ID-i25Il6b
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 國際先驅論壇報 国际先驱论坛报 [guo2 ji4 xian1 qu1 lun4 tan2 bao4] /International Herald Tribune (u.E.)/
@@ -588866,6 +588916,10 @@ z截距 z截距 [z jie2 ju4] /z-Achsenabschnitt (S, Math)/
 # 野雞 野鸡 [ye3 ji1] /Fasan, Schnepfe (S, Bio)/Prostituierte, Hure (S)/
 # Ver 2020-06-25T18:14:06Z nikolaus Stat-New >Verbesserung 
 野雞 野鸡 [ye3 ji1] /Fasan, Schnepfe (S, Zool)/Prostituierte, Hure (S)/
+
+# ID-i26Ph5I
+# Ver 2026-12-30T08:14:44Z nikolaus Stat-New >Neu
+藍背海報紙 蓝背海报纸 [lan2 bei4 hai3 bao4 zhi3] /Affichenpapier, Plakatpapier (S, Druckw)/
 
 # ID-i26PY1W
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -730336,6 +730390,10 @@ Ct掃描儀 Ct扫描仪 [C t sao4 miao2 yi2] /Computertomograf, CT, CT-Scanner (
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 套封 套封 [tao4 feng1] /einpacken (V)/
 
+# ID-k23TJ0c
+# Ver 2026-12-30T10:15:23Z nikolaus Stat-New >Neu
+高山旱獺 高山旱獭 [gao1 shan1 han4 ta3] /Hochgebirgsmurmeltier, Alpenmurmeltier (S, Zool)/
+
 # ID-k23Ug3c
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 右肺 右肺 [you4 fei4] /rechter Lungenflügel (u.E.) (S, Med)/
@@ -764097,6 +764155,10 @@ A大調 A大调 [A da4 diao4] /A-Dur (S, Mus)/
 # Ver 2020-02-24T09:44:31Z nikolaus Stat-New >Verbesserung
 植物類型 植物类型 [zhi2 wu4 lei4 xing2] /Pflanzenart (S, Bio)/
 
+# ID-k72zP6s
+# Ver 2026-12-30T20:42:55Z nikolaus Stat-New >Neu
+歐洲梣 欧洲梣 [ou1 zhou1 cen2] /Gemeine Esche, Hohe Esche, Esche (lat: Fraxinus excelsior) (S,Bot)/
+
 # ID-k72zS2T
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 擴充存儲器 扩充存储器 [kuo4 chong1 cun2 chu3 qi4] /Erweiterungsspeicher (u.E.) (S)/
@@ -772991,6 +773053,10 @@ CRT陰極射線管曝光機 CRT阴极射线管曝光机 [C R T yin1 ji2 she4 xia
 # 以前發生 以前发生 [yi3 qian2 fa1 sheng1] /vorherig (u.E.) (Adj)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 以前發生 以前发生 [yi3 qian2 fa1 sheng1] /vorherig (Adj)/
+
+# ID-k84Bi3C
+# Ver 2026-12-30T10:18:54Z nikolaus Stat-New >Neu
+高山牛奶 高山牛奶 [gao1 shan1 niu2 nai3] /Alpenmilch, Hochgebirgs-Kuhmilch (S, Ess)/
 
 # ID-k84Bl5i
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -796134,7 +796200,9 @@ U池 U池 [U chi2] /Halfpipe (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 梣 梣 [cen2] /Esche (S, Bio)/Fraxinus (S, Bio)/
 # Ver 2025-04-06T17:16:54Z nikolaus Stat-New >Verbesserung 
-梣 梣 [cen2] /Esche (Fraxinus excelsior) (S, Bot)/
+# 梣 梣 [cen2] /Esche (Fraxinus excelsior) (S, Bot)/
+# Ver 2026-12-30T17:28:45Z nikolaus Stat-New >Verbesserung
+梣 梣 [cen2] /Esche (lat: Fraxinus excelsior) (S, Bot)/
 
 # ID-l17JA8K
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
@@ -865725,6 +865793,10 @@ DAX指數 DAX指数 [D A X zhi3 shu4] /DAX (S)/Deutsche Aktienindex (S, Wirtsch)
 # 八千四百六十九 八千四百六十九 [ba1 qian1 si4 bai3 liu4 shi2 jiu3] /8469 (achttausendvierhundertneunundsechzig) (u.E.)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 八千四百六十九 八千四百六十九 [ba1 qian1 si4 bai3 liu4 shi2 jiu3] /8469 (achttausendvierhundertneunundsechzig)/
+
+# ID-m15sL9X
+# Ver 2026-12-30T17:21:28Z nikolaus Stat-New >Neu
+酸沼木乃伊 酸沼木乃伊 [suan1 zhao3 mu4 nai3 yi1] /Moorleiche, Sauremoor-Mumie (S)/
 
 # ID-m15to9F
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -936620,6 +936692,10 @@ A4幅面 A4幅面 [A 4 fu2 mian4] /Format A4 (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 間諜衛星 间谍卫星 [jian4 die2 wei4 xing1] /Spionagesatellit (S, Mil)/
 
+# ID-n16vL6O
+# Ver 2026-12-30T08:08:52Z nikolaus Stat-New >Neu
+仿射圖 仿射图 [fang3 she4 tu2] /Affinograph (S, Math)/
+
 # ID-n16vL7N
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
 # 厄瓜多 厄瓜多 [e4 gua1 duo1] /Ecuador (Eig, Geo)/
@@ -1005563,7 +1005639,9 @@ X射線天文學 X射线天文学 [X she4 xian4 tian1 wen2 xue2] /Röntgenastron
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 水羚 水羚 [shui3 ling2] /Wasserbock/
 # Ver 2023-12-02T14:51:52Z nikolaus Stat-New >Wortart 
-水羚 水羚 [shui3 ling2] /Wasserbock (S, Zool)/
+# 水羚 水羚 [shui3 ling2] /Wasserbock (S, Zool)/
+# Ver 2026-12-30T17:15:36Z nikolaus Stat-New >Verbesserung 
+水羚 水羚 [shui3 ling2] /Wasserbock (S, Zool)/Moorantilope (S, Zool)/
 
 # ID-o13gL0J
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
@@ -1008918,6 +1008996,10 @@ X射線天文學 X射线天文学 [X she4 xian4 tian1 wen2 xue2] /Röntgenastron
 # 十二门徒 十二门徒 [shi2 er4 shi3 tu2] /die zwölf Apostel (S, Rel)/
 # Ver 2025-01-17T15:27:41Z nikolaus Stat-New >Verbesserung 
 十二門徒 十二门徒 [shi2 er4 men2 tu2] /die zwölf Apostel (S, Rel)/
+
+# ID-o17Sg4F
+# Ver 2026-12-30T17:23:47Z nikolaus Stat-New >Neu
+花甲科 花甲科 [hua1 jia3 ke1] /Moorweichkäfer (lat: Dascillidae) (S, Zool)/
 
 # ID-o17Su4u
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -1044075,6 +1044157,10 @@ X檔案 X档案 [X dang3 an4] /Akte X (TV-Serie, "The X-Files") (Film)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 技術 技术 [ji4 shu4] /Technik, Technologie (S)/
 
+# ID-o67ac3W
+# Ver 2026-12-30T17:18:13Z nikolaus Stat-New >Neu
+白眼潛鴨 白眼潜鸭 [bai2 yan3 qian2 ya1] /Moorente (lat: Aythya nyroca) (S, Zool)/
+
 # ID-o67aP8d
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 教示 教示 [jiao4 shi4] /Eingebung (u.E.) (S)/
@@ -1074156,6 +1074242,10 @@ B超檢查 B超检查 [B chao1 jian3 cha2] /Ultraschall-Untersuchung (S, Med)/
 # 珠光寶氣 珠光宝气 [zhu1 guang1 bao3 qi4] /reich geschmückt/
 # Ver 2020-06-11T07:13:23Z nikolaus Stat-New >Verbesserung 
 珠光寶氣 珠光宝气 [zhu1 guang1 bao3 qi4] /reich geschmückt (Adj)/
+
+# ID-p09SM4K
+# Ver 2026-12-30T08:32:58Z nikolaus Stat-New >Neu
+環頸鶇 环颈鸫 [huan2 jing3 dong1] /Alpenringdrossel, Ringdrossel (lat: Turdus torquatus) (S, Zool)/
 
 # ID-p09Tb8s
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
