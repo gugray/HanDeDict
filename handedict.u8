@@ -1,7 +1,7 @@
 ﻿# HanDeDict
 # Kollaborativ entwickeltes, freies chinesisch-deutsches Wörterbuch
 # Veröffentlicht von Gábor L Ugray
-# Datenstand: 2026-12-31T02:30:01Z
+# Datenstand: 2027-01-01T02:30:01Z
 #
 # Lizenz: CC-BY-SA 3.0
 # https://creativecommons.org/licenses/by-sa/3.0/deed.de
@@ -367440,7 +367440,9 @@ A柱 A柱 [A zhu4] /A-Säule (S, Kfz)/
 # Ver 2021-10-31T12:06:55Z nikolaus Stat-Verif 004>4000+ neue Einträge
 # 蚖 蚖 [yuan2] /Protura (Erdreich für Sechsfüßler) (S)/Variante von 螈 (X), Salamander (S)/Molch (S)/Triton (S)/
 # Ver 2026-11-11T14:17:33Z nikolaus Stat-Verif >Verbesserung
-蚖 蚖 [yuan2] /Protura (Erdreich für Sechsfüßler) (S)/Variante von 螈 (X), Salamander (S, Zool)/Molch (S, Zool)/Triton (S)/
+# 蚖 蚖 [yuan2] /Protura (Erdreich für Sechsfüßler) (S)/Variante von 螈 (X), Salamander (S, Zool)/Molch (S, Zool)/Triton (S)/
+# Ver 2026-12-31T17:47:03Z nikolaus Stat-Verif >Verbesserung 
+蚖 蚖 [yuan2] /Protura (im Boden lebender, primitiver Sechsfüßer) (S, Zool)/Variante von 螈 (X)/Salamander, Molch (S, Zool)/Triton (S)/
 
 # ID-f17yf4G
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -418247,7 +418249,9 @@ IC扁平管座 IC扁平管座 [I C bian3 ping2 guan3 zuo4] /IC-Flachfassung (S)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 乘用車 乘用车 [cheng2 yong4 che1] /Alltagswagen (u.E.) (S)/Gebrauchtwagen (u.E.) (S)/Personenkraftwagen, Pkw (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-乘用車 乘用车 [cheng2 yong4 che1] /Alltagswagen (S)/Gebrauchtwagen (S)/Personenkraftwagen, Pkw (S)/
+# 乘用車 乘用车 [cheng2 yong4 che1] /Alltagswagen (S)/Gebrauchtwagen (S)/Personenkraftwagen, Pkw (S)/
+# Ver 2026-12-31T20:38:02Z nikolaus Stat-New >Verbesserung
+乘用車 乘用车 [cheng2 yong4 che1] /Alltagswagen (S)/Gebrauchtwagen (S, Kfz)/Personenkraftwagen, Pkw (S, Kfz)/
 
 # ID-f88Ga3l
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -425006,7 +425010,9 @@ A計劃 A计划 [A ji4 hua4] /Der Superfighter (Film)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 二手車 二手车 [er4 shou3 che1] /Gebrauchtwagen (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-二手車 二手车 [er4 shou3 che1] /Gebrauchtwagen (S)/
+# 二手車 二手车 [er4 shou3 che1] /Gebrauchtwagen (S)/
+# Ver 2026-12-31T20:37:11Z nikolaus Stat-New >Verbesserung
+二手車 二手车 [er4 shou3 che1] /Gebrauchtwagen (S, Kfz)/
 
 # ID-f98pc5E
 # Ver 2026-05-18T11:39:08Z nikolaus Stat-New >Neu
@@ -436550,7 +436556,9 @@ v形皮帶 V形皮带 [v xing2 pi2 dai4] /Keilriemen (S, Tech)/
 
 # ID-g13td5I
 # Ver 2026-12-30T08:26:30Z nikolaus Stat-New >Neu
-高山雨燕 高山雨燕 [gao1 shan1 yu3 yan4] / Alpensegler (lat: Tachymarptis melba) (S, Zool)/
+# 高山雨燕 高山雨燕 [gao1 shan1 yu3 yan4] / Alpensegler (lat: Tachymarptis melba) (S, Zool)/
+# Ver 2026-12-31T08:03:54Z nikolaus Stat-New >SpaceT
+高山雨燕 高山雨燕 [gao1 shan1 yu3 yan4] /Alpensegler (lat: Tachymarptis melba) (S, Zool)/
 
 # ID-g13uI6R
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -436558,7 +436566,9 @@ v形皮帶 V形皮带 [v xing2 pi2 dai4] /Keilriemen (S, Tech)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 # 軍艦鳥科 军舰鸟科 [jun1 jian4 niao3 ke1] /Fregattvögel/
 # Ver 2020-02-16T22:15:11Z nikolaus Stat-New >Verbesserung
-軍艦鳥科 军舰鸟科 [jun1 jian4 niao3 ke1] /Fregattvögel (S, Zool)/
+# 軍艦鳥科 军舰鸟科 [jun1 jian4 niao3 ke1] /Fregattvögel (S, Zool)/
+# Ver 2026-12-31T08:08:48Z nikolaus Stat-New >Verbesserung
+軍艦鳥科 军舰鸟科 [jun1 jian4 niao3 ke1] /Fregattvögel (lat: Fregatidae) (S, Zool)/
 
 # ID-g13uK3W
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
@@ -475101,7 +475111,9 @@ DNA分析 DNA分析 [D N A fen1 xi1] /DNA-Analyse (S, Med)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 日珥 日珥 [ri4 er3] /Protuberanz (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-日珥 日珥 [ri4 er3] /Protuberanz (S)/
+# 日珥 日珥 [ri4 er3] /Protuberanz (S)/
+# Ver 2026-12-31T17:35:59Z nikolaus Stat-New >Verbesserung 
+日珥 日珥 [ri4 er3] /Protuberanz (S, Astron)/
 
 # ID-g67ja2K
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -764157,7 +764169,9 @@ A大調 A大调 [A da4 diao4] /A-Dur (S, Mus)/
 
 # ID-k72zP6s
 # Ver 2026-12-30T20:42:55Z nikolaus Stat-New >Neu
-歐洲梣 欧洲梣 [ou1 zhou1 cen2] /Gemeine Esche, Hohe Esche, Esche (lat: Fraxinus excelsior) (S,Bot)/
+# 歐洲梣 欧洲梣 [ou1 zhou1 cen2] /Gemeine Esche, Hohe Esche, Esche (lat: Fraxinus excelsior) (S,Bot)/
+# Ver 2026-12-31T08:05:25Z nikolaus Stat-New >Formatfehler
+歐洲梣 欧洲梣 [ou1 zhou1 cen2] /Gemeine Esche, Hohe Esche, Esche (lat: Fraxinus excelsior) (S, Bot)/
 
 # ID-k72zS2T
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -967064,6 +967078,10 @@ delta變種病毒 delta变种病毒 [bian4 zhong3 bing4 du2] /Delta Variante (B.
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 旋轉開關 旋转开关 [xuan2 zhuan3 kai1 guan1] /Drehschalter (S)/
 
+# ID-n58aR1h
+# Ver 2026-12-31T17:40:10Z nikolaus Stat-New >Neu
+原尾目 原尾目 [yuan2 wei3 mu4] /Beintastler (lat: Protura) (S, Zool)/
+
 # ID-n58bV8D
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 焗 焗 [ju2] /heizen (u.E.) (V)/
@@ -974039,6 +974057,10 @@ delta變種病毒 delta变种病毒 [bian4 zhong3 bing4 du2] /Delta Variante (B.
 # 日本電視劇 日本电视剧 [ri4 ben3 dian4 shi4 ju4] /Japanisches Fernsehdrama/
 # Ver 2022-02-21T10:02:57Z nikolaus Stat-New >Verbesserung
 日本電視劇 日本电视剧 [ri4 ben3 dian4 shi4 ju4] /japanisches Fernsehdrama (S)/
+
+# ID-n68bw9Y
+# Ver 2026-12-31T17:50:20Z nikolaus Stat-New >Neu
+氚核 氚核 [chuan1 he2] /Triton (Atomkern des Tritiums) (S, Phys)/
 
 # ID-n68bJ9S
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
