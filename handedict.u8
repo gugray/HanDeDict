@@ -1,7 +1,7 @@
 ﻿# HanDeDict
 # Kollaborativ entwickeltes, freies chinesisch-deutsches Wörterbuch
 # Veröffentlicht von Gábor L Ugray
-# Datenstand: 2027-01-01T02:30:01Z
+# Datenstand: 2027-01-02T02:30:01Z
 #
 # Lizenz: CC-BY-SA 3.0
 # https://creativecommons.org/licenses/by-sa/3.0/deed.de
@@ -20229,7 +20229,9 @@ PC機 PC机 [P C ji1] /PC (S)/
 # Ver 2020-07-11T13:38:24Z nikolaus Stat-New >Verbesserung 
 # 他人 他人 [ta1 ren2] /andere (Pron), andere Personen (P)/
 # Ver 2021-02-21T23:07:17Z nikolaus Stat-New >Verbesserung
-他人 他人 [ta1 ren2] /andere (Pron), andere Personen (S)/
+# 他人 他人 [ta1 ren2] /andere (Pron), andere Personen (S)/
+# Ver 2027-01-01T17:19:52Z nikolaus Stat-New >Verbesserung 
+他人 他人 [ta1 ren2] /andere (Pron), andere Personen (S)/Mitmenschen (S)/
 
 # ID-a27Tm6d
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -113829,7 +113831,9 @@ IP電話 IP电话 [I P dian4 hua4] /IP-Telefonie (Internet-Protokoll-Telefonie),
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 線人 线人 [xian4 ren2] /Informant (u.E.) (S)/verdeckter Ermittler (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-線人 线人 [xian4 ren2] /Informant (S)/verdeckter Ermittler (S)/
+# 線人 线人 [xian4 ren2] /Informant (S)/verdeckter Ermittler (S)/
+# Ver 2027-01-01T17:13:03Z nikolaus Stat-New >Verbesserung 
+線人 线人 [xian4 ren2] /Informant (S)/verdeckter Ermittler (S)/V-Leute (S)/
 
 # ID-b61iq8r
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -141123,7 +141127,9 @@ MP5衝鋒槍 MP5冲锋枪 [M P 5 chong1 feng1 qiang1] /HK MP5 (Maschinengewehr) 
 
 # ID-c00qj2d
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
-商人 商人 [shang1 ren2] /Händler (S, Wirtsch)/Geschäftsmann (S)/Kaufmann (S, Wirtsch)/
+# 商人 商人 [shang1 ren2] /Händler (S, Wirtsch)/Geschäftsmann (S)/Kaufmann (S, Wirtsch)/
+# Ver 2027-01-01T16:58:54Z nikolaus Stat-Verif >Verbesserung 
+商人 商人 [shang1 ren2] /Händler, Geschäftsleute, Kaufleute (S, Wirtsch)/Geschäftsmann (S)/Kaufmann (S, Wirtsch)/
 
 # ID-c00qn1u
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -229174,7 +229180,9 @@ C柱 C柱 [C zhu4] /C-Säule (S, Kfz)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 救援隊 救援队 [jiu4 yuan2 dui4] /Kraft (u.E.) (S)/Rettung (u.E.) (S)/Rettungskraft (u.E.) (S)/Rettungsteam (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-救援隊 救援队 [jiu4 yuan2 dui4] /Kraft (S)/Rettung (S)/Rettungskraft (S)/Rettungsteam (S)/
+# 救援隊 救援队 [jiu4 yuan2 dui4] /Kraft (S)/Rettung (S)/Rettungskraft (S)/Rettungsteam (S)/
+# Ver 2027-01-01T17:08:53Z nikolaus Stat-New >Verbesserung 
+救援隊 救援队 [jiu4 yuan2 dui4] /Kraft (S)/Rettung (S)/Rettungskraft (S)/Rettungsteam, Rettungsleute (S)/
 
 # ID-d24ik0V
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -273885,7 +273893,9 @@ US地產抵押危機 US地产抵押危机 [U S di4 chan3 di3 ya1 wei1 ji1] /US-H
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 鹿角 鹿角 [lu4 jiao3] /Geweih (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-鹿角 鹿角 [lu4 jiao3] /Geweih (S)/
+# 鹿角 鹿角 [lu4 jiao3] /Geweih (S)/
+# Ver 2027-01-01T09:41:09Z nikolaus Stat-New >Verbesserung
+鹿角 鹿角 [lu4 jiao3] /Geweih, Hirschhorn (S)/
 
 # ID-d86HL5j
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -287718,6 +287728,10 @@ n階行列式 n阶行列式 [n jie1 hang2 lie4 shi4] /Determinante der Ordnung n
 # 方向變化 方向变化 [fang1 xiang4 bian4 hua4] /Richtungsänderung (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 方向變化 方向变化 [fang1 xiang4 bian4 hua4] /Richtungsänderung (S)/
+
+# ID-e05Ts6R
+# Ver 2027-01-01T17:24:18Z nikolaus Stat-New >Neu
+大城市的人 大城市的人 [da4 cheng2 shi4 de5 ren2] /Großstatmensch, Großstadtmenschen, Großstadtbewohner (S, Soz)/
 
 # ID-e05TE5A
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -310324,6 +310338,10 @@ GOOGLE的容量為1G的郵箱 GOOGLE的容量为1G的邮箱 [G O O G L E de5 ron
 # 拜物教 拜物教 [bai4 wu4 jiao4] /Fetischismus (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 拜物教 拜物教 [bai4 wu4 jiao4] /Fetischismus (S)/
+
+# ID-e37EO3d
+# Ver 2027-01-01T09:44:35Z nikolaus Stat-New >Neu
+石鬆屬 石松属 [shi2 song1 shu3] /Bärlappe (lat: Lycopodium) (S, Bot)/
 
 # ID-e37EX6N
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -399474,6 +399492,10 @@ X光散射 X光散射 [X guang1 san4 she4] /Röntgenbeugung, Röntgenstreuung (S
 # Ver 2022-02-08T14:57:13Z nikolaus Stat-New >Wortart
 河蟹 河蟹 [he2 xie4] /Flusskrebs (S, Zool)/(Schimpfwort für korrupte Beamte in China)/Internetzensur (Homophon von 和谐, harmonisieren, Euphemismus für Internetzensur) (S)/
 
+# ID-f62Eg6s
+# Ver 2027-01-01T17:15:55Z nikolaus Stat-New >Neu
+農村人 农村人 [nong2 cun1 ren2] /Landvolk, Landsleute, Landbevölkerung (S, Soz)/
+
 # ID-f62EA3q
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 招遠 招远 [zhao1 yuan3] /Zhaoyuan (Stadt in Shandong) (u.E.) (Eig, Geo)/
@@ -468466,7 +468488,9 @@ IC卡 IC卡 [I C ka3] /Chipkarte (S)/
 
 # ID-g58aL7O
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-Verif 001>Originalversion HanDeDict-Datei
-消防隊 消防队 [xiao1 fang2 dui4] /Feuerwehr (S)/
+# 消防隊 消防队 [xiao1 fang2 dui4] /Feuerwehr (S)/
+# Ver 2027-01-01T16:56:04Z nikolaus Stat-Verif >Verbesserung 
+消防隊 消防队 [xiao1 fang2 dui4] /Feuerwehr, Feuerwehrleute (S)/
 
 # ID-g58bm7I
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -624178,7 +624202,9 @@ CD刻錄機 CD刻录机 [C D ke4 lu4 ji1] /CD-Brenner (S, EDV)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 普通人 普通人 [pu3 tong1 ren2] /der Mann auf der Straße (u.E.) (S)/Durchschnittsbürger (u.E.) (S)/Durchschnittsperson (u.E.) (S)/gewöhnlicher Mensch ( Bürger ) (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-普通人 普通人 [pu3 tong1 ren2] /der Mann auf der Straße (S)/Durchschnittsbürger (S)/Durchschnittsperson (S)/gewöhnlicher Mensch (Bürger) (S)/
+# 普通人 普通人 [pu3 tong1 ren2] /der Mann auf der Straße (S)/Durchschnittsbürger (S)/Durchschnittsperson (S)/gewöhnlicher Mensch (Bürger) (S)/
+# Ver 2027-01-01T17:03:37Z nikolaus Stat-New >Verbesserung 
+普通人 普通人 [pu3 tong1 ren2] /der Mann auf der Straße (S)/Durchschnittsbürger (S, Soz)/Durchschnittsperson (S, Soz)/Privatperson, Privatleute (S)/gewöhnlicher Mensch (Bürger) (S)/
 
 # ID-i75JU0s
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -714893,7 +714919,9 @@ I型印刷機組 I型印刷机组 [I xing2 yin4 shua4 ji1 zu3] /I-Druckwerk (S, 
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 都市人 都市人 [du1 shi4 ren2] /Stadtbewohner (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-都市人 都市人 [du1 shi4 ren2] /Stadtbewohner (S)/
+# 都市人 都市人 [du1 shi4 ren2] /Stadtbewohner (S)/
+# Ver 2027-01-01T17:07:26Z nikolaus Stat-New >Verbesserung 
+都市人 都市人 [du1 shi4 ren2] /Stadtbewohner, Stadtmenschen, Stadtleute (S, Soz)/
 
 # ID-k02mg2F
 # Ver 2025-12-02T16:51:26Z nikolaus Stat-New >Neu
@@ -890196,7 +890224,9 @@ EP油脂 EP油脂 [E P you2 zhi1] /EP-Fett (EP extreme pressure) (S)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 新郎和新娘 新郎和新娘 [xin1 lang2 he2 xin1 niang2] /Brautpaar (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-新郎和新娘 新郎和新娘 [xin1 lang2 he2 xin1 niang2] /Brautpaar (S)/
+# 新郎和新娘 新郎和新娘 [xin1 lang2 he2 xin1 niang2] /Brautpaar (S)/
+# Ver 2027-01-01T16:53:52Z nikolaus Stat-New >Verbesserung 
+新郎和新娘 新郎和新娘 [xin1 lang2 he2 xin1 niang2] /Brautpaar, Brautleute (S)/
 
 # ID-m50TX8l
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -966324,6 +966354,10 @@ delta變種病毒 delta变种病毒 [bian4 zhong3 bing4 du2] /Delta Variante (B.
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
 保密性 保密性 [bao3 mi4 xing4] /Geheimnisschutz (S)/
 
+# ID-n57aC4C
+# Ver 2027-01-01T17:30:38Z nikolaus Stat-New >Neu
+理性的人 理性的人 [li3 xing4 de5 ren2] /Verstandsmensch, (ugs) Begriffsmensch (S, Soz)/
+
 # ID-n57aM8a
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 夫妻 夫妻 [fu1 qi1] /Mann und Frau, Ehepartner, Eheleute, Ehepaar (u.E.) (S)/
@@ -1019504,7 +1019538,9 @@ pH值 pH值 [p H zhi2] /pH-Wert (S, Chem)/
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 私人 私人 [si1 ren2] /Persönlichkeit (u.E.) (S)/persönlich (u.E.) (Adj)/privat (u.E.) (Adj)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-私人 私人 [si1 ren2] /Persönlichkeit (S)/persönlich (Adj)/privat (Adj)/
+# 私人 私人 [si1 ren2] /Persönlichkeit (S)/persönlich (Adj)/privat (Adj)/
+# Ver 2027-01-01T17:05:22Z nikolaus Stat-New >Verbesserung 
+私人 私人 [si1 ren2] /Persönlichkeit (S)/Privatmensch, Privatperson, Privatleute (S)/persönlich (Adj)/privat (Adj)/
 
 # ID-o32TQ9P
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -1056001,7 +1056037,9 @@ X射線光電子光譜學 X射线光电子光谱学 [X she4 xian4 guang1 dian4 z
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 石松 石松 [shi2 song1] /Hirschhorn (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-石松 石松 [shi2 song1] /Hirschhorn (S)/
+# 石松 石松 [shi2 song1] /Hirschhorn (S)/
+# Ver 2027-01-01T09:40:14Z nikolaus Stat-New >Verbesserung
+石松 石松 [shi2 song1] /Bärlapp (lat: Lycopodium) (S, Bot)/
 
 # ID-o84IW4g
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
@@ -1069399,7 +1069437,9 @@ X射線光電子光譜學 X射线光电子光谱学 [X she4 xian4 guang1 dian4 z
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
 # 未婚夫婦 未婚夫妇 [wei4 hun1 fu1 fu4] /Brautpaar (u.E.) (S)/
 # Ver 2016-10-23T15:32:07Z zydeo-robot Stat-New 002>Datenbereinigung
-未婚夫婦 未婚夫妇 [wei4 hun1 fu1 fu4] /Brautpaar (S)/
+# 未婚夫婦 未婚夫妇 [wei4 hun1 fu1 fu4] /Brautpaar (S)/
+# Ver 2027-01-01T16:54:25Z nikolaus Stat-New >Verbesserung 
+未婚夫婦 未婚夫妇 [wei4 hun1 fu1 fu4] /Brautpaar, Brautleute (S)/
 
 # ID-p03ot3f
 # Ver 2011-05-28T01:27:49Z HanDeDict Stat-New 001>Originalversion HanDeDict-Datei
